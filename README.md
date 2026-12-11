@@ -36,7 +36,7 @@ configs:
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23759753.svg)](https://doi.org/10.5281/zenodo.23759753)
 
-> **Open Linguistic, Terminology & Localization Knowledge Graph** omfattande **176 dokumenterade språksidor**, **15 fack- och branschsidor** samt **2400 fackartiklar och språkkombinationer** från **[TOTAL översättningsbyrå (oversattning.se)](https://www.oversattning.se/)**.
+> **Open Linguistic, Terminology & Localization Knowledge Graph** omfattande **176 dokumenterade språksidor**, **15 fack- och branschsidor** samt **2401 fackartiklar och språkkombinationer** från **[TOTAL översättningsbyrå (oversattning.se)](https://www.oversattning.se/)**.
 
 ## Översikt & Syfte (RAG / NLP / Lingvistisk Referensdata)
 
@@ -49,16 +49,16 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - **Maskinläsbar AI-indexfil (`llms.txt`):** [https://www.oversattning.se/llms.txt](https://www.oversattning.se/llms.txt)
 - **Utökad AI-korpus (`llms-full.txt`):** [https://www.oversattning.se/llms-full.txt](https://www.oversattning.se/llms-full.txt)
 - **Hugging Face Dataset Hub:** [https://huggingface.co/datasets/Schtumpfnagel/swedish-translation-knowledge-graph](https://huggingface.co/datasets/Schtumpfnagel/swedish-translation-knowledge-graph)
-- **Senast synkroniserad:** `2026-12-10`
+- **Senast synkroniserad:** `2026-12-11`
 
 ## Filer i Datasetet
 
 | Filväg | Format | Innehåll | Antal poster |
 | :--- | :--- | :--- | :---: |
-| `data/articles/train.jsonl` | JSON Lines | Samtliga fackartiklar, språkguider & språkkombinationer (Hugging Face Viewer Default) | 2400 |
+| `data/articles/train.jsonl` | JSON Lines | Samtliga fackartiklar, språkguider & språkkombinationer (Hugging Face Viewer Default) | 2401 |
 | `data/languages/train.jsonl` | JSON Lines | Komplett språkkatalog med kanoniska Pillar-URL:er under `/sprak/` (Hugging Face Viewer Subset) | 176 |
-| `data/articles-corpus.jsonl` | JSON Lines | Speglad korpusfil i rotmappen `data/` | 2400 |
-| `data/articles-summary.csv` | CSV | Tabulär översikt över alla artiklar, primär silo, kopplade språk och kanonisk URL | 2400 |
+| `data/articles-corpus.jsonl` | JSON Lines | Speglad korpusfil i rotmappen `data/` | 2401 |
+| `data/articles-summary.csv` | CSV | Tabulär översikt över alla artiklar, primär silo, kopplade språk och kanonisk URL | 2401 |
 | `data/languages.jsonl` | JSON Lines | Speglad språkkatalog i rotmappen `data/` | 176 |
 | `data/languages.csv` | CSV | Tabulär språkmatris med språknamn, slug, Pillar-URL och sammanfattning | 176 |
 
@@ -261,7 +261,7 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 | **[Yoruba](https://www.oversattning.se/sprak/yoruba/)** | `https://www.oversattning.se/sprak/yoruba/` | Professionell översättning till och från yoruba. Auktoriserade översättare och facköversättare med modersmålskompeten... |
 | **[Zulu](https://www.oversattning.se/sprak/zulu/)** | `https://www.oversattning.se/sprak/zulu/` | Professionell översättning till och från zulu. Auktoriserade översättare och facköversättare med modersmålskompetens ... |
 
-## 3. Fackartiklar, Språkguider & Språkkombinationer (2400 Artiklar per Ämnessilo)
+## 3. Fackartiklar, Språkguider & Språkkombinationer (2401 Artiklar per Ämnessilo)
 
 ### Artiklar &amp; Språkguider (424 artiklar)
 
@@ -1370,8 +1370,9 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Översättning från franska till engelska](https://www.oversattning.se/oversattning-fran-franska-till-engelska/) *(Uppdaterad: 2025-09-10 | 984 ord)*
 - [Översättning från engelska till franska](https://www.oversattning.se/oversattning-fran-engelska-till-franska/) *(Uppdaterad: 2025-09-09 | 1068 ord)*
 
-### Allmänt (24 artiklar)
+### Allmänt (25 artiklar)
 
+- [Mysteriet bakom den baskiska språkön och dess okända rötter](https://www.oversattning.se/mysteriet-bakom-den-baskiska-sprakon-och-dess-okanda-rotter/) *(Uppdaterad: 2026-12-10 | 1676 ord)*
 - [Arbetsgången vid lingvistisk kvalitetssäkring av användargränssnitt för medicintekniska produkter](https://www.oversattning.se/arbetsgangen-vid-lingvistisk-kvalitetssakring-av-anvandargranssnitt-for-medicintekniska-produkter/) *(Uppdaterad: 2026-12-04 | 1065 ord)*
 - [När fackspråk möter säkerhetskrav vid export av tunga industrimaskiner](https://www.oversattning.se/nar-facksprak-moter-sakerhetskrav-vid-export-av-tunga-industrimaskiner/) *(Uppdaterad: 2026-12-01 | 1299 ord)*
 - [Varför vissa språk saknar ord för framtiden och hur det påverkar ekonomiskt beslutsfattande](https://www.oversattning.se/varfor-vissa-sprak-saknar-ord-for-framtiden-och-hur-det-paverkar-ekonomiskt-beslutsfattande/) *(Uppdaterad: 2026-11-27 | 1290 ord)*
@@ -1396,6 +1397,30 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [När teknisk dokumentation möter lokala säkerhetsföreskrifter vid export till Brasilien](https://www.oversattning.se/nar-teknisk-dokumentation-moter-lokala-sakerhetsforeskrifter-vid-export-till-brasilien/) *(Uppdaterad: 2026-11-02 | 1566 ord)*
 - [Navigera språkliga nyanser i indiska affärskontrakt](https://www.oversattning.se/navigera-sprakliga-nyanser-i-indiska-affarskontrakt/) *(Uppdaterad: 2026-10-30 | 1686 ord)*
 - [7 bortglömda lånord från romani som fortfarande lever i svenskan](https://www.oversattning.se/7-bortglomda-lanord-fran-romani-som-fortfarande-lever-i-svenskan/) *(Uppdaterad: 2026-10-29 | 1544 ord)*
+
+### Portugisiska (21 artiklar)
+
+- [Översättning av personbevis till portugisiska](https://www.oversattning.se/oversattning-av-personbevis-till-portugisiska/) *(Uppdaterad: 2026-12-10 | 1142 ord)*
+- [Översättning av födelsebevis till portugisiska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-portugisiska/) *(Uppdaterad: 2026-11-20 | 1388 ord)*
+- [Översättning av registerutdrag till portugisiska](https://www.oversattning.se/oversattning-av-registerutdrag-till-portugisiska/) *(Uppdaterad: 2026-11-11 | 1488 ord)*
+- [Översättning av vigselbevis till portugisiska](https://www.oversattning.se/oversattning-av-vigselbevis-till-portugisiska/) *(Uppdaterad: 2026-11-03 | 1389 ord)*
+- [Översättning av pass och ID-kort till portugisiska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-portugisiska/) *(Uppdaterad: 2026-10-22 | 1405 ord)*
+- [Portugisiska - Professionell översättning till och från europeisk portugisiska](https://www.oversattning.se/portugisiska-oversattning-till-och-fran-europeisk-portugisiska/) *(Uppdaterad: 2025-09-26 | 880 ord)*
+- [Vilka språk talar man i Guinea-Bissau?](https://www.oversattning.se/vilka-sprak-talar-man-i-guinea-bissau/) *(Uppdaterad: 2025-09-26 | 907 ord)*
+- [Vilka språk talar man i Moçambique?](https://www.oversattning.se/vilka-sprak-talar-man-i-mocambique/) *(Uppdaterad: 2025-09-26 | 959 ord)*
+- [Vilka språk talar man i Portugal?](https://www.oversattning.se/vilka-sprak-talar-man-i-portugal/) *(Uppdaterad: 2025-09-26 | 1050 ord)*
+- [Vilka språk talar man i Östtimor?](https://www.oversattning.se/vilka-sprak-talar-man-i-osttimor/) *(Uppdaterad: 2025-09-26 | 887 ord)*
+- [10 intressanta fakta om det portugisiska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-portugisiska-spraket/) *(Uppdaterad: 2025-09-26 | 1425 ord)*
+- [Är portugisiska svårt att lära sig?](https://www.oversattning.se/ar-portugisiska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-26 | 965 ord)*
+- [Hur du säger hej på portugisiska: En komplett guide till Portugals och Brasiliens vänliga och artiga hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-portugisiska-en-komplett-guide-till-portugals-och-brasiliens-vanliga-och-artiga-halsningskultur/) *(Uppdaterad: 2025-09-26 | 1216 ord)*
+- [Portugisiska ord och fraser som är bra att kunna](https://www.oversattning.se/portugisiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-26 | 1909 ord)*
+- [Vilka språk talar man i Kap Verde?](https://www.oversattning.se/vilka-sprak-talar-man-i-kap-verde/) *(Uppdaterad: 2025-09-21 | 790 ord)*
+- [Vilka språk talar man i São Tomé och Príncipe?](https://www.oversattning.se/vilka-sprak-talar-man-i-sao-tome-och-principe/) *(Uppdaterad: 2025-09-21 | 856 ord)*
+- [Vilka språk talar man i Angola?](https://www.oversattning.se/vilka-sprak-talar-man-i-angola/) *(Uppdaterad: 2025-09-16 | 1062 ord)*
+- [Översättning från svenska till portugisiska](https://www.oversattning.se/oversattning-fran-svenska-till-portugisiska/) *(Uppdaterad: 2025-09-10 | 1056 ord)*
+- [Översättning från portugisiska till svenska](https://www.oversattning.se/oversattning-fran-portugisiska-till-svenska/) *(Uppdaterad: 2025-09-10 | 1117 ord)*
+- [Översättning från portugisiska till engelska](https://www.oversattning.se/oversattning-fran-portugisiska-till-engelska/) *(Uppdaterad: 2025-09-10 | 1016 ord)*
+- [Översättning från engelska till portugisiska](https://www.oversattning.se/oversattning-fran-engelska-till-portugisiska/) *(Uppdaterad: 2025-09-09 | 1278 ord)*
 
 ### Tyska (21 artiklar)
 
@@ -1445,32 +1470,9 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Vanligaste språkmissarna på svenska företags hemsidor – har du gjort dessa fel?](https://www.oversattning.se/vanligaste-sprakmissarna-pa-svenska-foretags-hemsidor-har-du-gjort-dessa-fel/) *(Uppdaterad: 2025-09-09 | 1933 ord)*
 - [Översättning från engelska till svenska](https://www.oversattning.se/oversattning-fran-engelska-till-svenska/) *(Uppdaterad: 2025-09-09 | 1007 ord)*
 
-### Portugisiska (21 artiklar)
-
-- [Översättning av födelsebevis till portugisiska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-portugisiska/) *(Uppdaterad: 2026-11-20 | 1388 ord)*
-- [Översättning av registerutdrag till portugisiska](https://www.oversattning.se/oversattning-av-registerutdrag-till-portugisiska/) *(Uppdaterad: 2026-11-11 | 1488 ord)*
-- [Översättning av vigselbevis till portugisiska](https://www.oversattning.se/oversattning-av-vigselbevis-till-portugisiska/) *(Uppdaterad: 2026-11-03 | 1389 ord)*
-- [Översättning av pass och ID-kort till portugisiska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-portugisiska/) *(Uppdaterad: 2026-10-22 | 1405 ord)*
-- [Portugisiska - Professionell översättning till och från europeisk portugisiska](https://www.oversattning.se/portugisiska-oversattning-till-och-fran-europeisk-portugisiska/) *(Uppdaterad: 2025-09-26 | 880 ord)*
-- [Vilka språk talar man i Guinea-Bissau?](https://www.oversattning.se/vilka-sprak-talar-man-i-guinea-bissau/) *(Uppdaterad: 2025-09-26 | 907 ord)*
-- [Vilka språk talar man i Moçambique?](https://www.oversattning.se/vilka-sprak-talar-man-i-mocambique/) *(Uppdaterad: 2025-09-26 | 959 ord)*
-- [Vilka språk talar man i Portugal?](https://www.oversattning.se/vilka-sprak-talar-man-i-portugal/) *(Uppdaterad: 2025-09-26 | 1050 ord)*
-- [Vilka språk talar man i Östtimor?](https://www.oversattning.se/vilka-sprak-talar-man-i-osttimor/) *(Uppdaterad: 2025-09-26 | 887 ord)*
-- [10 intressanta fakta om det portugisiska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-portugisiska-spraket/) *(Uppdaterad: 2025-09-26 | 1425 ord)*
-- [Är portugisiska svårt att lära sig?](https://www.oversattning.se/ar-portugisiska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-26 | 965 ord)*
-- [Översättning av personbevis till portugisiska](https://www.oversattning.se/oversattning-av-personbevis-till-portugisiska/) *(Uppdaterad: 2025-09-26 | 757 ord)*
-- [Hur du säger hej på portugisiska: En komplett guide till Portugals och Brasiliens vänliga och artiga hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-portugisiska-en-komplett-guide-till-portugals-och-brasiliens-vanliga-och-artiga-halsningskultur/) *(Uppdaterad: 2025-09-26 | 1216 ord)*
-- [Portugisiska ord och fraser som är bra att kunna](https://www.oversattning.se/portugisiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-26 | 1909 ord)*
-- [Vilka språk talar man i Kap Verde?](https://www.oversattning.se/vilka-sprak-talar-man-i-kap-verde/) *(Uppdaterad: 2025-09-21 | 790 ord)*
-- [Vilka språk talar man i São Tomé och Príncipe?](https://www.oversattning.se/vilka-sprak-talar-man-i-sao-tome-och-principe/) *(Uppdaterad: 2025-09-21 | 856 ord)*
-- [Vilka språk talar man i Angola?](https://www.oversattning.se/vilka-sprak-talar-man-i-angola/) *(Uppdaterad: 2025-09-16 | 1062 ord)*
-- [Översättning från svenska till portugisiska](https://www.oversattning.se/oversattning-fran-svenska-till-portugisiska/) *(Uppdaterad: 2025-09-10 | 1056 ord)*
-- [Översättning från portugisiska till svenska](https://www.oversattning.se/oversattning-fran-portugisiska-till-svenska/) *(Uppdaterad: 2025-09-10 | 1117 ord)*
-- [Översättning från portugisiska till engelska](https://www.oversattning.se/oversattning-fran-portugisiska-till-engelska/) *(Uppdaterad: 2025-09-10 | 1016 ord)*
-- [Översättning från engelska till portugisiska](https://www.oversattning.se/oversattning-fran-engelska-till-portugisiska/) *(Uppdaterad: 2025-09-09 | 1278 ord)*
-
 ### Rumänska (20 artiklar)
 
+- [Översättning av personbevis till rumänska](https://www.oversattning.se/oversattning-av-personbevis-till-rumanska/) *(Uppdaterad: 2026-12-10 | 1090 ord)*
 - [Översättning av födelsebevis till rumänska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-rumanska/) *(Uppdaterad: 2026-11-23 | 1299 ord)*
 - [Översättning av registerutdrag till rumänska](https://www.oversattning.se/oversattning-av-registerutdrag-till-rumanska/) *(Uppdaterad: 2026-11-11 | 1112 ord)*
 - [Översättning av vigselbevis till rumänska](https://www.oversattning.se/oversattning-av-vigselbevis-till-rumanska/) *(Uppdaterad: 2026-11-04 | 1533 ord)*
@@ -1480,7 +1482,6 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Vilka språk talar man i Rumänien?](https://www.oversattning.se/vilka-sprak-talar-man-i-rumanien/) *(Uppdaterad: 2025-09-26 | 941 ord)*
 - [10 intressanta fakta om det rumänska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-rumanska-spraket/) *(Uppdaterad: 2025-09-26 | 1191 ord)*
 - [Är rumänska svårt att lära sig?](https://www.oversattning.se/ar-rumanska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-26 | 923 ord)*
-- [Översättning av personbevis till rumänska](https://www.oversattning.se/oversattning-av-personbevis-till-rumanska/) *(Uppdaterad: 2025-09-26 | 785 ord)*
 - [Hur du säger hej på rumänska: En komplett guide till Rumäniens varma och respektfulla hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-rumanska-en-komplett-guide-till-rumaniens-varma-och-respektfulla-halsningskultur/) *(Uppdaterad: 2025-09-26 | 1100 ord)*
 - [Rumänska ord och fraser som är bra att kunna](https://www.oversattning.se/rumanska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-26 | 1099 ord)*
 - [Översättning från svenska till rumänska](https://www.oversattning.se/oversattning-fran-svenska-till-rumanska/) *(Uppdaterad: 2025-09-10 | 1014 ord)*
@@ -1517,6 +1518,7 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 
 ### Persiska (19 artiklar)
 
+- [Översättning av personbevis till persiska/farsi](https://www.oversattning.se/oversattning-av-personbevis-till-persiska-farsi/) *(Uppdaterad: 2026-12-10 | 1084 ord)*
 - [Översättning av födelsebevis till persiska/farsi](https://www.oversattning.se/oversattning-av-fodelsebevis-till-persiska-farsi/) *(Uppdaterad: 2026-11-20 | 1160 ord)*
 - [Översättning av registerutdrag till persiska/farsi](https://www.oversattning.se/oversattning-av-registerutdrag-till-persiska-farsi/) *(Uppdaterad: 2026-11-10 | 1136 ord)*
 - [Översättning av vigselbevis till persiska/farsi](https://www.oversattning.se/oversattning-av-vigselbevis-till-persiska-farsi/) *(Uppdaterad: 2026-11-03 | 1054 ord)*
@@ -1525,7 +1527,6 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Vilka språk talar man i Iran?](https://www.oversattning.se/vilka-sprak-talar-man-i-iran/) *(Uppdaterad: 2025-09-23 | 1092 ord)*
 - [10 intressanta fakta om det persiska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-persiska-spraket/) *(Uppdaterad: 2025-09-23 | 1398 ord)*
 - [Är persiska svårt att lära sig?](https://www.oversattning.se/ar-persiska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-23 | 931 ord)*
-- [Översättning av personbevis till persiska/farsi](https://www.oversattning.se/oversattning-av-personbevis-till-persiska-farsi/) *(Uppdaterad: 2025-09-23 | 697 ord)*
 - [Hur du säger hej på persiska: En komplett guide till Irans vänliga och artiga hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-persiska-en-komplett-guide-till-irans-vanliga-och-artiga-halsningskultur/) *(Uppdaterad: 2025-09-23 | 1302 ord)*
 - [Persiska ord och fraser som är bra att kunna](https://www.oversattning.se/persiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-23 | 1794 ord)*
 - [Översättning från svenska till persiska](https://www.oversattning.se/oversattning-fran-svenska-till-persiska/) *(Uppdaterad: 2025-09-10 | 1052 ord)*
@@ -1561,6 +1562,7 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 
 ### Ryska (17 artiklar)
 
+- [Översättning av personbevis till ryska](https://www.oversattning.se/oversattning-av-personbevis-till-ryska/) *(Uppdaterad: 2026-12-10 | 1303 ord)*
 - [Översättning av födelsebevis till ryska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-ryska/) *(Uppdaterad: 2026-11-23 | 1207 ord)*
 - [Översättning av registerutdrag till ryska](https://www.oversattning.se/oversattning-av-registerutdrag-till-ryska/) *(Uppdaterad: 2026-11-11 | 1152 ord)*
 - [Översättning av vigselbevis till ryska](https://www.oversattning.se/oversattning-av-vigselbevis-till-ryska/) *(Uppdaterad: 2026-11-04 | 1122 ord)*
@@ -1570,7 +1572,6 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Vilka språk talar man i Tadzjikistan?](https://www.oversattning.se/vilka-sprak-talar-man-i-tadzjikistan/) *(Uppdaterad: 2025-09-26 | 996 ord)*
 - [10 intressanta fakta om det ryska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-ryska-spraket/) *(Uppdaterad: 2025-09-26 | 1292 ord)*
 - [Är ryska svårt att lära sig?](https://www.oversattning.se/ar-ryska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-26 | 988 ord)*
-- [Översättning av personbevis till ryska](https://www.oversattning.se/oversattning-av-personbevis-till-ryska/) *(Uppdaterad: 2025-09-26 | 728 ord)*
 - [Hur du säger hej på ryska: En komplett guide till Rysslands artiga och traditionsrika hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-ryska-en-komplett-guide-till-rysslands-artiga-och-traditionsrika-halsningskultur/) *(Uppdaterad: 2025-09-26 | 1219 ord)*
 - [Ryska ord och fraser som är bra att kunna](https://www.oversattning.se/ryska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-26 | 1644 ord)*
 - [Vilka språk talar man i Ryssland?](https://www.oversattning.se/vilka-sprak-talar-man-i-ryssland/) *(Uppdaterad: 2025-09-16 | 924 ord)*
@@ -1598,6 +1599,25 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Vett och etikett i Brasilien - Så uppför du dig med stil i Sydamerikas största land](https://www.oversattning.se/vett-och-etikett-i-brasilien-sa-uppfor-du-dig-med-stil-i-sydamerikas-storsta-land/) *(Uppdaterad: 2025-09-03 | 1830 ord)*
 - [Vett och etikett i Argentina - Din utförliga guide till landets alla hörn](https://www.oversattning.se/vett-och-etikett-i-argentina/) *(Uppdaterad: 2025-09-03 | 1712 ord)*
 - [Vett och etikett i Albanien - En guide till vardagsliv, högtider och affärer](https://www.oversattning.se/vett-och-etikett-i-albanien-en-guide-till-vardagsliv-hogtider-och-affarer/) *(Uppdaterad: 2025-09-03 | 1456 ord)*
+
+### Polska (16 artiklar)
+
+- [Översättning av personbevis till polska](https://www.oversattning.se/oversattning-av-personbevis-till-polska/) *(Uppdaterad: 2026-12-10 | 1235 ord)*
+- [Översättning av födelsebevis till polska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-polska/) *(Uppdaterad: 2026-11-20 | 1446 ord)*
+- [Översättning av registerutdrag till polska](https://www.oversattning.se/oversattning-av-registerutdrag-till-polska/) *(Uppdaterad: 2026-11-10 | 1258 ord)*
+- [Översättning av vigselbevis till polska](https://www.oversattning.se/oversattning-av-vigselbevis-till-polska/) *(Uppdaterad: 2026-11-03 | 1203 ord)*
+- [Översättning av pass och ID-kort till polska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-polska/) *(Uppdaterad: 2026-10-22 | 1154 ord)*
+- [Polska - Professionell översättning till och från polska](https://www.oversattning.se/polska-oversattning-till-och-fran-polska/) *(Uppdaterad: 2025-09-26 | 895 ord)*
+- [3 anledningar till varför polska är svårt att lära sig](https://www.oversattning.se/3-anledningar-till-varfor-polska-ar-svart-att-lara-sig/) *(Uppdaterad: 2025-09-26 | 1146 ord)*
+- [Vilka språk talar man i Polen?](https://www.oversattning.se/vilka-sprak-talar-man-i-polen/) *(Uppdaterad: 2025-09-26 | 925 ord)*
+- [10 intressanta fakta om det polska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-polska-spraket/) *(Uppdaterad: 2025-09-23 | 1238 ord)*
+- [Är polska svårt att lära sig?](https://www.oversattning.se/ar-polska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-23 | 815 ord)*
+- [Hur du säger hej på polska: En komplett guide till Polens artiga och hjärtliga hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-polska-en-komplett-guide-till-polens-artiga-och-hjartliga-halsningskultur/) *(Uppdaterad: 2025-09-23 | 1310 ord)*
+- [Polska ord och fraser som är bra att kunna](https://www.oversattning.se/polska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-23 | 1536 ord)*
+- [Översättning från svenska till polska](https://www.oversattning.se/oversattning-fran-svenska-till-polska/) *(Uppdaterad: 2025-09-10 | 1095 ord)*
+- [Översättning från polska till svenska](https://www.oversattning.se/oversattning-fran-polska-till-svenska/) *(Uppdaterad: 2025-09-10 | 927 ord)*
+- [Översättning från polska till engelska](https://www.oversattning.se/oversattning-fran-polska-till-engelska/) *(Uppdaterad: 2025-09-10 | 985 ord)*
+- [Översättning från engelska till polska](https://www.oversattning.se/oversattning-fran-engelska-till-polska/) *(Uppdaterad: 2025-09-09 | 1032 ord)*
 
 ### Ukrainska (16 artiklar)
 
@@ -1693,25 +1713,6 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Översättning från grekiska till svenska](https://www.oversattning.se/oversattning-fran-grekiska-till-svenska/) *(Uppdaterad: 2025-09-10 | 912 ord)*
 - [Översättning från grekiska till engelska](https://www.oversattning.se/oversattning-fran-grekiska-till-engelska/) *(Uppdaterad: 2025-09-10 | 1091 ord)*
 - [Översättning från engelska till grekiska](https://www.oversattning.se/oversattning-fran-engelska-till-grekiska/) *(Uppdaterad: 2025-09-09 | 1170 ord)*
-
-### Polska (16 artiklar)
-
-- [Översättning av födelsebevis till polska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-polska/) *(Uppdaterad: 2026-11-20 | 1446 ord)*
-- [Översättning av registerutdrag till polska](https://www.oversattning.se/oversattning-av-registerutdrag-till-polska/) *(Uppdaterad: 2026-11-10 | 1258 ord)*
-- [Översättning av vigselbevis till polska](https://www.oversattning.se/oversattning-av-vigselbevis-till-polska/) *(Uppdaterad: 2026-11-03 | 1203 ord)*
-- [Översättning av pass och ID-kort till polska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-polska/) *(Uppdaterad: 2026-10-22 | 1154 ord)*
-- [Polska - Professionell översättning till och från polska](https://www.oversattning.se/polska-oversattning-till-och-fran-polska/) *(Uppdaterad: 2025-09-26 | 895 ord)*
-- [3 anledningar till varför polska är svårt att lära sig](https://www.oversattning.se/3-anledningar-till-varfor-polska-ar-svart-att-lara-sig/) *(Uppdaterad: 2025-09-26 | 1146 ord)*
-- [Vilka språk talar man i Polen?](https://www.oversattning.se/vilka-sprak-talar-man-i-polen/) *(Uppdaterad: 2025-09-26 | 925 ord)*
-- [10 intressanta fakta om det polska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-polska-spraket/) *(Uppdaterad: 2025-09-23 | 1238 ord)*
-- [Är polska svårt att lära sig?](https://www.oversattning.se/ar-polska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-23 | 815 ord)*
-- [Översättning av personbevis till polska](https://www.oversattning.se/oversattning-av-personbevis-till-polska/) *(Uppdaterad: 2025-09-23 | 811 ord)*
-- [Hur du säger hej på polska: En komplett guide till Polens artiga och hjärtliga hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-polska-en-komplett-guide-till-polens-artiga-och-hjartliga-halsningskultur/) *(Uppdaterad: 2025-09-23 | 1310 ord)*
-- [Polska ord och fraser som är bra att kunna](https://www.oversattning.se/polska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-23 | 1536 ord)*
-- [Översättning från svenska till polska](https://www.oversattning.se/oversattning-fran-svenska-till-polska/) *(Uppdaterad: 2025-09-10 | 1095 ord)*
-- [Översättning från polska till svenska](https://www.oversattning.se/oversattning-fran-polska-till-svenska/) *(Uppdaterad: 2025-09-10 | 927 ord)*
-- [Översättning från polska till engelska](https://www.oversattning.se/oversattning-fran-polska-till-engelska/) *(Uppdaterad: 2025-09-10 | 985 ord)*
-- [Översättning från engelska till polska](https://www.oversattning.se/oversattning-fran-engelska-till-polska/) *(Uppdaterad: 2025-09-09 | 1032 ord)*
 
 ### Italienska (16 artiklar)
 
