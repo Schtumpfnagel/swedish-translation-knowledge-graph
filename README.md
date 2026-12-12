@@ -36,7 +36,7 @@ configs:
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23759753.svg)](https://doi.org/10.5281/zenodo.23759753)
 
-> **Open Linguistic, Terminology & Localization Knowledge Graph** omfattande **176 dokumenterade språksidor**, **15 fack- och branschsidor** samt **2401 fackartiklar och språkkombinationer** från **[TOTAL översättningsbyrå (oversattning.se)](https://www.oversattning.se/)**.
+> **Open Linguistic, Terminology & Localization Knowledge Graph** omfattande **176 dokumenterade språksidor**, **15 fack- och branschsidor** samt **2402 fackartiklar och språkkombinationer** från **[TOTAL översättningsbyrå (oversattning.se)](https://www.oversattning.se/)**.
 
 ## Översikt & Syfte (RAG / NLP / Lingvistisk Referensdata)
 
@@ -49,16 +49,16 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - **Maskinläsbar AI-indexfil (`llms.txt`):** [https://www.oversattning.se/llms.txt](https://www.oversattning.se/llms.txt)
 - **Utökad AI-korpus (`llms-full.txt`):** [https://www.oversattning.se/llms-full.txt](https://www.oversattning.se/llms-full.txt)
 - **Hugging Face Dataset Hub:** [https://huggingface.co/datasets/Schtumpfnagel/swedish-translation-knowledge-graph](https://huggingface.co/datasets/Schtumpfnagel/swedish-translation-knowledge-graph)
-- **Senast synkroniserad:** `2026-12-11`
+- **Senast synkroniserad:** `2026-12-12`
 
 ## Filer i Datasetet
 
 | Filväg | Format | Innehåll | Antal poster |
 | :--- | :--- | :--- | :---: |
-| `data/articles/train.jsonl` | JSON Lines | Samtliga fackartiklar, språkguider & språkkombinationer (Hugging Face Viewer Default) | 2401 |
+| `data/articles/train.jsonl` | JSON Lines | Samtliga fackartiklar, språkguider & språkkombinationer (Hugging Face Viewer Default) | 2402 |
 | `data/languages/train.jsonl` | JSON Lines | Komplett språkkatalog med kanoniska Pillar-URL:er under `/sprak/` (Hugging Face Viewer Subset) | 176 |
-| `data/articles-corpus.jsonl` | JSON Lines | Speglad korpusfil i rotmappen `data/` | 2401 |
-| `data/articles-summary.csv` | CSV | Tabulär översikt över alla artiklar, primär silo, kopplade språk och kanonisk URL | 2401 |
+| `data/articles-corpus.jsonl` | JSON Lines | Speglad korpusfil i rotmappen `data/` | 2402 |
+| `data/articles-summary.csv` | CSV | Tabulär översikt över alla artiklar, primär silo, kopplade språk och kanonisk URL | 2402 |
 | `data/languages.jsonl` | JSON Lines | Speglad språkkatalog i rotmappen `data/` | 176 |
 | `data/languages.csv` | CSV | Tabulär språkmatris med språknamn, slug, Pillar-URL och sammanfattning | 176 |
 
@@ -261,7 +261,7 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 | **[Yoruba](https://www.oversattning.se/sprak/yoruba/)** | `https://www.oversattning.se/sprak/yoruba/` | Professionell översättning till och från yoruba. Auktoriserade översättare och facköversättare med modersmålskompeten... |
 | **[Zulu](https://www.oversattning.se/sprak/zulu/)** | `https://www.oversattning.se/sprak/zulu/` | Professionell översättning till och från zulu. Auktoriserade översättare och facköversättare med modersmålskompetens ... |
 
-## 3. Fackartiklar, Språkguider & Språkkombinationer (2401 Artiklar per Ämnessilo)
+## 3. Fackartiklar, Språkguider & Språkkombinationer (2402 Artiklar per Ämnessilo)
 
 ### Artiklar &amp; Språkguider (424 artiklar)
 
@@ -1370,8 +1370,9 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Översättning från franska till engelska](https://www.oversattning.se/oversattning-fran-franska-till-engelska/) *(Uppdaterad: 2025-09-10 | 984 ord)*
 - [Översättning från engelska till franska](https://www.oversattning.se/oversattning-fran-engelska-till-franska/) *(Uppdaterad: 2025-09-09 | 1068 ord)*
 
-### Allmänt (25 artiklar)
+### Allmänt (26 artiklar)
 
+- [10 bortglömda sjötermers inflytande på dagens moderna affärssvenska](https://www.oversattning.se/10-bortglomda-sjotermers-inflytande-pa-dagens-moderna-affarssvenska/) *(Uppdaterad: 2026-12-11 | 1833 ord)*
 - [Mysteriet bakom den baskiska språkön och dess okända rötter](https://www.oversattning.se/mysteriet-bakom-den-baskiska-sprakon-och-dess-okanda-rotter/) *(Uppdaterad: 2026-12-10 | 1676 ord)*
 - [Arbetsgången vid lingvistisk kvalitetssäkring av användargränssnitt för medicintekniska produkter](https://www.oversattning.se/arbetsgangen-vid-lingvistisk-kvalitetssakring-av-anvandargranssnitt-for-medicintekniska-produkter/) *(Uppdaterad: 2026-12-04 | 1065 ord)*
 - [När fackspråk möter säkerhetskrav vid export av tunga industrimaskiner](https://www.oversattning.se/nar-facksprak-moter-sakerhetskrav-vid-export-av-tunga-industrimaskiner/) *(Uppdaterad: 2026-12-01 | 1299 ord)*
@@ -1470,6 +1471,29 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Vanligaste språkmissarna på svenska företags hemsidor – har du gjort dessa fel?](https://www.oversattning.se/vanligaste-sprakmissarna-pa-svenska-foretags-hemsidor-har-du-gjort-dessa-fel/) *(Uppdaterad: 2025-09-09 | 1933 ord)*
 - [Översättning från engelska till svenska](https://www.oversattning.se/oversattning-fran-engelska-till-svenska/) *(Uppdaterad: 2025-09-09 | 1007 ord)*
 
+### Kinesiska (20 artiklar)
+
+- [Översättning av personbevis till kinesiska](https://www.oversattning.se/oversattning-av-personbevis-till-kinesiska/) *(Uppdaterad: 2026-12-11 | 1103 ord)*
+- [Översättning av födelsebevis till kinesiska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-kinesiska/) *(Uppdaterad: 2026-11-19 | 1276 ord)*
+- [Översättning av registerutdrag till kinesiska](https://www.oversattning.se/oversattning-av-registerutdrag-till-kinesiska/) *(Uppdaterad: 2026-11-12 | 1144 ord)*
+- [Översättning av vigselbevis till kinesiska](https://www.oversattning.se/oversattning-av-vigselbevis-till-kinesiska/) *(Uppdaterad: 2026-11-04 | 1203 ord)*
+- [Översättning av pass och ID-kort till kinesiska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-kinesiska/) *(Uppdaterad: 2026-10-26 | 1095 ord)*
+- [Översättning av pass och ID-kort till kroatiska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-kroatiska/) *(Uppdaterad: 2026-10-22 | 1464 ord)*
+- [6 dolda betydelser i kinesiska affärsgåvor och visitkort](https://www.oversattning.se/6-dolda-betydelser-i-kinesiska-affarsgavor-och-visitkort/) *(Uppdaterad: 2026-10-22 | 2161 ord)*
+- [Vilka språk talar man i Singapore?](https://www.oversattning.se/vilka-sprak-talar-man-i-singapore/) *(Uppdaterad: 2025-09-22 | 922 ord)*
+- [Kinesiska - Professionell översättning till och från kinesiska](https://www.oversattning.se/kinesiska-oversattning-till-och-fran-kinesiska/) *(Uppdaterad: 2025-09-21 | 1112 ord)*
+- [Vilka språk talar man i Kina?](https://www.oversattning.se/vilka-sprak-talar-man-i-kina/) *(Uppdaterad: 2025-09-21 | 1001 ord)*
+- [Jing Tsu studerar "systematiseringen" av kinesiskan](https://www.oversattning.se/jing-tsu-studerar-systematiseringen-av-kinesiskan/) *(Uppdaterad: 2025-09-21 | 821 ord)*
+- [10 intressanta fakta om det kinesiska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-kinesiska-spraket/) *(Uppdaterad: 2025-09-21 | 1588 ord)*
+- [Är kinesiska svårt att lära sig?](https://www.oversattning.se/ar-kinesiska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-21 | 650 ord)*
+- [Hur du säger hej på kinesiska: En komplett guide till Kinas artiga och mångfasetterade hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-kinesiska-en-komplett-guide-till-kinas-artiga-och-mangfasetterade-halsningskultur/) *(Uppdaterad: 2025-09-21 | 1199 ord)*
+- [Kinesiska ord och fraser som är bra att kunna](https://www.oversattning.se/kinesiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-21 | 1998 ord)*
+- [Översättning från svenska till kinesiska](https://www.oversattning.se/oversattning-fran-svenska-till-kinesiska/) *(Uppdaterad: 2025-09-10 | 1197 ord)*
+- [Översättning från kinesiska till svenska](https://www.oversattning.se/oversattning-fran-kinesiska-till-svenska/) *(Uppdaterad: 2025-09-10 | 955 ord)*
+- [Översättning från kinesiska till engelska](https://www.oversattning.se/oversattning-fran-kinesiska-till-engelska/) *(Uppdaterad: 2025-09-10 | 1120 ord)*
+- [Översättning från engelska till kinesiska](https://www.oversattning.se/oversattning-fran-engelska-till-kinesiska/) *(Uppdaterad: 2025-09-09 | 984 ord)*
+- [Brist på engelska, kinesiska och arabiska tolkar och översättare i EU](https://www.oversattning.se/brist-pa-engelska-kinesiska-och-arabiska-tolkar-och-oversattare-i-eu/) *(Uppdaterad: 2025-09-06 | 437 ord)*
+
 ### Rumänska (20 artiklar)
 
 - [Översättning av personbevis till rumänska](https://www.oversattning.se/oversattning-av-personbevis-till-rumanska/) *(Uppdaterad: 2026-12-10 | 1090 ord)*
@@ -1492,29 +1516,6 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Översättning från moldaviska till engelska](https://www.oversattning.se/oversattning-fran-moldaviska-till-engelska/) *(Uppdaterad: 2025-09-10 | 908 ord)*
 - [Översättning från engelska till rumänska](https://www.oversattning.se/oversattning-fran-engelska-till-rumanska/) *(Uppdaterad: 2025-09-09 | 1047 ord)*
 - [Översättning från engelska till moldaviska](https://www.oversattning.se/oversattning-fran-engelska-till-moldaviska/) *(Uppdaterad: 2025-09-09 | 1076 ord)*
-
-### Kinesiska (20 artiklar)
-
-- [Översättning av födelsebevis till kinesiska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-kinesiska/) *(Uppdaterad: 2026-11-19 | 1276 ord)*
-- [Översättning av registerutdrag till kinesiska](https://www.oversattning.se/oversattning-av-registerutdrag-till-kinesiska/) *(Uppdaterad: 2026-11-12 | 1144 ord)*
-- [Översättning av vigselbevis till kinesiska](https://www.oversattning.se/oversattning-av-vigselbevis-till-kinesiska/) *(Uppdaterad: 2026-11-04 | 1203 ord)*
-- [Översättning av pass och ID-kort till kinesiska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-kinesiska/) *(Uppdaterad: 2026-10-26 | 1095 ord)*
-- [Översättning av pass och ID-kort till kroatiska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-kroatiska/) *(Uppdaterad: 2026-10-22 | 1464 ord)*
-- [6 dolda betydelser i kinesiska affärsgåvor och visitkort](https://www.oversattning.se/6-dolda-betydelser-i-kinesiska-affarsgavor-och-visitkort/) *(Uppdaterad: 2026-10-22 | 2161 ord)*
-- [Vilka språk talar man i Singapore?](https://www.oversattning.se/vilka-sprak-talar-man-i-singapore/) *(Uppdaterad: 2025-09-22 | 922 ord)*
-- [Kinesiska - Professionell översättning till och från kinesiska](https://www.oversattning.se/kinesiska-oversattning-till-och-fran-kinesiska/) *(Uppdaterad: 2025-09-21 | 1112 ord)*
-- [Vilka språk talar man i Kina?](https://www.oversattning.se/vilka-sprak-talar-man-i-kina/) *(Uppdaterad: 2025-09-21 | 1001 ord)*
-- [Jing Tsu studerar "systematiseringen" av kinesiskan](https://www.oversattning.se/jing-tsu-studerar-systematiseringen-av-kinesiskan/) *(Uppdaterad: 2025-09-21 | 821 ord)*
-- [10 intressanta fakta om det kinesiska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-kinesiska-spraket/) *(Uppdaterad: 2025-09-21 | 1588 ord)*
-- [Är kinesiska svårt att lära sig?](https://www.oversattning.se/ar-kinesiska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-21 | 650 ord)*
-- [Översättning av personbevis till kinesiska](https://www.oversattning.se/oversattning-av-personbevis-till-kinesiska/) *(Uppdaterad: 2025-09-21 | 780 ord)*
-- [Hur du säger hej på kinesiska: En komplett guide till Kinas artiga och mångfasetterade hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-kinesiska-en-komplett-guide-till-kinas-artiga-och-mangfasetterade-halsningskultur/) *(Uppdaterad: 2025-09-21 | 1199 ord)*
-- [Kinesiska ord och fraser som är bra att kunna](https://www.oversattning.se/kinesiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-21 | 1998 ord)*
-- [Översättning från svenska till kinesiska](https://www.oversattning.se/oversattning-fran-svenska-till-kinesiska/) *(Uppdaterad: 2025-09-10 | 1197 ord)*
-- [Översättning från kinesiska till svenska](https://www.oversattning.se/oversattning-fran-kinesiska-till-svenska/) *(Uppdaterad: 2025-09-10 | 955 ord)*
-- [Översättning från kinesiska till engelska](https://www.oversattning.se/oversattning-fran-kinesiska-till-engelska/) *(Uppdaterad: 2025-09-10 | 1120 ord)*
-- [Översättning från engelska till kinesiska](https://www.oversattning.se/oversattning-fran-engelska-till-kinesiska/) *(Uppdaterad: 2025-09-09 | 984 ord)*
-- [Brist på engelska, kinesiska och arabiska tolkar och översättare i EU](https://www.oversattning.se/brist-pa-engelska-kinesiska-och-arabiska-tolkar-och-oversattare-i-eu/) *(Uppdaterad: 2025-09-06 | 437 ord)*
 
 ### Persiska (19 artiklar)
 
@@ -1752,6 +1753,42 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Översättning från japanska till engelska](https://www.oversattning.se/oversattning-fran-japanska-till-engelska/) *(Uppdaterad: 2025-09-10 | 961 ord)*
 - [Översättning från engelska till japanska](https://www.oversattning.se/oversattning-fran-engelska-till-japanska/) *(Uppdaterad: 2025-09-09 | 1149 ord)*
 
+### Lettiska (15 artiklar)
+
+- [Översättning av personbevis till lettiska](https://www.oversattning.se/oversattning-av-personbevis-till-lettiska/) *(Uppdaterad: 2026-12-11 | 1205 ord)*
+- [Översättning av födelsebevis till lettiska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-lettiska/) *(Uppdaterad: 2026-11-18 | 1216 ord)*
+- [Översättning av registerutdrag till lettiska](https://www.oversattning.se/oversattning-av-registerutdrag-till-lettiska/) *(Uppdaterad: 2026-11-11 | 1094 ord)*
+- [Översättning av vigselbevis till lettiska](https://www.oversattning.se/oversattning-av-vigselbevis-till-lettiska/) *(Uppdaterad: 2026-11-03 | 1092 ord)*
+- [Översättning av pass och ID-kort till lettiska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-lettiska/) *(Uppdaterad: 2026-10-22 | 1403 ord)*
+- [Lettiska - Professionell översättning till och från lettiska](https://www.oversattning.se/lettiska-oversattning-till-och-fran-lettiska/) *(Uppdaterad: 2025-09-22 | 681 ord)*
+- [Vilka språk talar man i Lettland?](https://www.oversattning.se/vilka-sprak-talar-man-i-lettland/) *(Uppdaterad: 2025-09-22 | 1078 ord)*
+- [10 intressanta fakta om det lettiska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-lettiska-spraket/) *(Uppdaterad: 2025-09-22 | 1227 ord)*
+- [Är lettiska svårt att lära sig?](https://www.oversattning.se/ar-lettiska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-21 | 843 ord)*
+- [Hur du säger hej på lettiska: En komplett guide till Lettlands artiga och vänliga hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-lettiska-en-komplett-guide-till-lettlands-artiga-och-vanliga-halsningskultur/) *(Uppdaterad: 2025-09-21 | 1303 ord)*
+- [Lettiska ord och fraser som är bra att kunna](https://www.oversattning.se/lettiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-21 | 1309 ord)*
+- [Översättning från svenska till lettiska](https://www.oversattning.se/oversattning-fran-svenska-till-lettiska/) *(Uppdaterad: 2025-09-10 | 995 ord)*
+- [Översättning från lettiska till svenska](https://www.oversattning.se/oversattning-fran-lettiska-till-svenska/) *(Uppdaterad: 2025-09-10 | 949 ord)*
+- [Översättning från lettiska till engelska](https://www.oversattning.se/oversattning-fran-lettiska-till-engelska/) *(Uppdaterad: 2025-09-10 | 1227 ord)*
+- [Översättning från engelska till lettiska](https://www.oversattning.se/oversattning-fran-engelska-till-lettiska/) *(Uppdaterad: 2025-09-09 | 1190 ord)*
+
+### Litauiska (15 artiklar)
+
+- [Översättning av personbevis till litauiska](https://www.oversattning.se/oversattning-av-personbevis-till-litauiska/) *(Uppdaterad: 2026-12-11 | 1388 ord)*
+- [Översättning av födelsebevis till litauiska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-litauiska/) *(Uppdaterad: 2026-11-19 | 1273 ord)*
+- [Översättning av registerutdrag till litauiska](https://www.oversattning.se/oversattning-av-registerutdrag-till-litauiska/) *(Uppdaterad: 2026-11-10 | 1439 ord)*
+- [Översättning av vigselbevis till litauiska](https://www.oversattning.se/oversattning-av-vigselbevis-till-litauiska/) *(Uppdaterad: 2026-11-03 | 1088 ord)*
+- [Översättning av pass och ID-kort till litauiska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-litauiska/) *(Uppdaterad: 2026-10-21 | 1306 ord)*
+- [Hur du säger hej på litauiska: En komplett guide till Litauens artiga och traditionsrika hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-litauiska-en-komplett-guide-till-litauens-artiga-och-traditionsrika-halsningskultur/) *(Uppdaterad: 2026-10-16 | 1457 ord)*
+- [Litauiska - Professionell översättning till och från litauiska](https://www.oversattning.se/litauiska-oversattning-till-och-fran-litauiska/) *(Uppdaterad: 2025-09-22 | 681 ord)*
+- [Vilka språk talar man i Litauen?](https://www.oversattning.se/vilka-sprak-talar-man-i-litauen/) *(Uppdaterad: 2025-09-22 | 963 ord)*
+- [10 intressanta fakta om det litauiska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-litauiska-spraket/) *(Uppdaterad: 2025-09-22 | 1274 ord)*
+- [Är litauiska svårt att lära sig?](https://www.oversattning.se/ar-litauiska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-22 | 801 ord)*
+- [Litauiska ord och fraser som är bra att kunna](https://www.oversattning.se/litauiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-22 | 1652 ord)*
+- [Översättning från svenska till litauiska](https://www.oversattning.se/oversattning-fran-svenska-till-litauiska/) *(Uppdaterad: 2025-09-10 | 1003 ord)*
+- [Översättning från litauiska till svenska](https://www.oversattning.se/oversattning-fran-litauiska-till-svenska/) *(Uppdaterad: 2025-09-10 | 807 ord)*
+- [Översättning från litauiska till engelska](https://www.oversattning.se/oversattning-fran-litauiska-till-engelska/) *(Uppdaterad: 2025-09-10 | 832 ord)*
+- [Översättning från engelska till litauiska](https://www.oversattning.se/oversattning-fran-engelska-till-litauiska/) *(Uppdaterad: 2025-09-09 | 930 ord)*
+
 ### Slovakiska (15 artiklar)
 
 - [Översättning av personbevis till slovakiska](https://www.oversattning.se/oversattning-av-personbevis-till-slovakiska/) *(Uppdaterad: 2026-12-04 | 1387 ord)*
@@ -1914,42 +1951,6 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Översättning från finska till engelska](https://www.oversattning.se/oversattning-fran-finska-till-engelska/) *(Uppdaterad: 2025-09-10 | 917 ord)*
 - [Översättning från engelska till finska](https://www.oversattning.se/oversattning-fran-engelska-till-finska/) *(Uppdaterad: 2025-09-09 | 1296 ord)*
 
-### Litauiska (15 artiklar)
-
-- [Översättning av födelsebevis till litauiska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-litauiska/) *(Uppdaterad: 2026-11-19 | 1273 ord)*
-- [Översättning av registerutdrag till litauiska](https://www.oversattning.se/oversattning-av-registerutdrag-till-litauiska/) *(Uppdaterad: 2026-11-10 | 1439 ord)*
-- [Översättning av vigselbevis till litauiska](https://www.oversattning.se/oversattning-av-vigselbevis-till-litauiska/) *(Uppdaterad: 2026-11-03 | 1088 ord)*
-- [Översättning av pass och ID-kort till litauiska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-litauiska/) *(Uppdaterad: 2026-10-21 | 1306 ord)*
-- [Hur du säger hej på litauiska: En komplett guide till Litauens artiga och traditionsrika hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-litauiska-en-komplett-guide-till-litauens-artiga-och-traditionsrika-halsningskultur/) *(Uppdaterad: 2026-10-16 | 1457 ord)*
-- [Litauiska - Professionell översättning till och från litauiska](https://www.oversattning.se/litauiska-oversattning-till-och-fran-litauiska/) *(Uppdaterad: 2025-09-22 | 681 ord)*
-- [Vilka språk talar man i Litauen?](https://www.oversattning.se/vilka-sprak-talar-man-i-litauen/) *(Uppdaterad: 2025-09-22 | 963 ord)*
-- [10 intressanta fakta om det litauiska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-litauiska-spraket/) *(Uppdaterad: 2025-09-22 | 1274 ord)*
-- [Är litauiska svårt att lära sig?](https://www.oversattning.se/ar-litauiska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-22 | 801 ord)*
-- [Översättning av personbevis till litauiska](https://www.oversattning.se/oversattning-av-personbevis-till-litauiska/) *(Uppdaterad: 2025-09-22 | 919 ord)*
-- [Litauiska ord och fraser som är bra att kunna](https://www.oversattning.se/litauiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-22 | 1652 ord)*
-- [Översättning från svenska till litauiska](https://www.oversattning.se/oversattning-fran-svenska-till-litauiska/) *(Uppdaterad: 2025-09-10 | 1003 ord)*
-- [Översättning från litauiska till svenska](https://www.oversattning.se/oversattning-fran-litauiska-till-svenska/) *(Uppdaterad: 2025-09-10 | 807 ord)*
-- [Översättning från litauiska till engelska](https://www.oversattning.se/oversattning-fran-litauiska-till-engelska/) *(Uppdaterad: 2025-09-10 | 832 ord)*
-- [Översättning från engelska till litauiska](https://www.oversattning.se/oversattning-fran-engelska-till-litauiska/) *(Uppdaterad: 2025-09-09 | 930 ord)*
-
-### Lettiska (15 artiklar)
-
-- [Översättning av födelsebevis till lettiska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-lettiska/) *(Uppdaterad: 2026-11-18 | 1216 ord)*
-- [Översättning av registerutdrag till lettiska](https://www.oversattning.se/oversattning-av-registerutdrag-till-lettiska/) *(Uppdaterad: 2026-11-11 | 1094 ord)*
-- [Översättning av vigselbevis till lettiska](https://www.oversattning.se/oversattning-av-vigselbevis-till-lettiska/) *(Uppdaterad: 2026-11-03 | 1092 ord)*
-- [Översättning av pass och ID-kort till lettiska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-lettiska/) *(Uppdaterad: 2026-10-22 | 1403 ord)*
-- [Lettiska - Professionell översättning till och från lettiska](https://www.oversattning.se/lettiska-oversattning-till-och-fran-lettiska/) *(Uppdaterad: 2025-09-22 | 681 ord)*
-- [Vilka språk talar man i Lettland?](https://www.oversattning.se/vilka-sprak-talar-man-i-lettland/) *(Uppdaterad: 2025-09-22 | 1078 ord)*
-- [10 intressanta fakta om det lettiska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-lettiska-spraket/) *(Uppdaterad: 2025-09-22 | 1227 ord)*
-- [Är lettiska svårt att lära sig?](https://www.oversattning.se/ar-lettiska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-21 | 843 ord)*
-- [Översättning av personbevis till lettiska](https://www.oversattning.se/oversattning-av-personbevis-till-lettiska/) *(Uppdaterad: 2025-09-21 | 790 ord)*
-- [Hur du säger hej på lettiska: En komplett guide till Lettlands artiga och vänliga hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-lettiska-en-komplett-guide-till-lettlands-artiga-och-vanliga-halsningskultur/) *(Uppdaterad: 2025-09-21 | 1303 ord)*
-- [Lettiska ord och fraser som är bra att kunna](https://www.oversattning.se/lettiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-21 | 1309 ord)*
-- [Översättning från svenska till lettiska](https://www.oversattning.se/oversattning-fran-svenska-till-lettiska/) *(Uppdaterad: 2025-09-10 | 995 ord)*
-- [Översättning från lettiska till svenska](https://www.oversattning.se/oversattning-fran-lettiska-till-svenska/) *(Uppdaterad: 2025-09-10 | 949 ord)*
-- [Översättning från lettiska till engelska](https://www.oversattning.se/oversattning-fran-lettiska-till-engelska/) *(Uppdaterad: 2025-09-10 | 1227 ord)*
-- [Översättning från engelska till lettiska](https://www.oversattning.se/oversattning-fran-engelska-till-lettiska/) *(Uppdaterad: 2025-09-09 | 1190 ord)*
-
 ### Maskinöversättning (15 artiklar)
 
 - [Vetenskapsmännen som knäckte Google Översätt för valsång](https://www.oversattning.se/vetenskapsmannen-som-knackte-google-oversatt-for-valsang/) *(Uppdaterad: 2025-09-09 | 2043 ord)*
@@ -1968,6 +1969,23 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Exaktare, mer flytande meningar i Google Translate](https://www.oversattning.se/exaktare-mer-flytande-meningar-i-google-translate/) *(Uppdaterad: 2025-09-06 | 479 ord)*
 - [Allt du behöver veta om Google Översätt](https://www.oversattning.se/allt-du-behover-veta-om-google-oversatt/) *(Uppdaterad: 2025-09-05 | 1495 ord)*
 
+### Mongoliska (14 artiklar)
+
+- [Översättning av personbevis till mongoliska](https://www.oversattning.se/oversattning-av-personbevis-till-mongoliska/) *(Uppdaterad: 2026-12-11 | 1121 ord)*
+- [Översättning av födelsebevis till mongoliska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-mongoliska/) *(Uppdaterad: 2026-11-19 | 1106 ord)*
+- [Översättning av registerutdrag till mongoliska](https://www.oversattning.se/oversattning-av-registerutdrag-till-mongoliska/) *(Uppdaterad: 2026-11-10 | 1118 ord)*
+- [Översättning av vigselbevis till mongoliska](https://www.oversattning.se/oversattning-av-vigselbevis-till-mongoliska/) *(Uppdaterad: 2026-11-02 | 1149 ord)*
+- [Översättning av pass och ID-kort till mongoliska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-mongoliska/) *(Uppdaterad: 2026-10-22 | 1044 ord)*
+- [Mongoliska - Professionell översättning till och från mongoliska](https://www.oversattning.se/mongoliska-oversattning-till-och-fran-mongoliska/) *(Uppdaterad: 2025-09-23 | 656 ord)*
+- [Vilka språk talar man i Mongoliet?](https://www.oversattning.se/vilka-sprak-talar-man-i-mongoliet/) *(Uppdaterad: 2025-09-23 | 970 ord)*
+- [10 intressanta fakta om det mongoliska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-mongoliska-spraket/) *(Uppdaterad: 2025-09-23 | 1150 ord)*
+- [Är mongoliska svårt att lära sig?](https://www.oversattning.se/ar-mongoliska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-23 | 894 ord)*
+- [Hur du säger hej på mongoliska: En komplett guide till Mongoliets vänliga och traditionella hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-mongoliska-en-komplett-guide-till-mongoliets-vanliga-och-traditionella-halsningskultur/) *(Uppdaterad: 2025-09-23 | 1203 ord)*
+- [Mongoliska ord och fraser som är bra att kunna](https://www.oversattning.se/mongoliska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-23 | 1822 ord)*
+- [Översättning från svenska till mongoliska](https://www.oversattning.se/oversattning-fran-svenska-till-mongoliska/) *(Uppdaterad: 2025-09-10 | 993 ord)*
+- [Översättning från mongoliska till svenska](https://www.oversattning.se/oversattning-fran-mongoliska-till-svenska/) *(Uppdaterad: 2025-09-10 | 1000 ord)*
+- [Översättning från mongoliska till engelska](https://www.oversattning.se/oversattning-fran-mongoliska-till-engelska/) *(Uppdaterad: 2025-09-10 | 933 ord)*
+
 ### Kroatiska (14 artiklar)
 
 - [Översättning av födelsebevis till kroatiska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-kroatiska/) *(Uppdaterad: 2026-11-26 | 1377 ord)*
@@ -1984,23 +2002,6 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Översättning från kroatiska till svenska](https://www.oversattning.se/oversattning-fran-kroatiska-till-svenska/) *(Uppdaterad: 2025-09-10 | 1052 ord)*
 - [Översättning från kroatiska till engelska](https://www.oversattning.se/oversattning-fran-kroatiska-till-engelska/) *(Uppdaterad: 2025-09-10 | 965 ord)*
 - [Översättning från engelska till kroatiska](https://www.oversattning.se/oversattning-fran-engelska-till-kroatiska/) *(Uppdaterad: 2025-09-09 | 1276 ord)*
-
-### Mongoliska (14 artiklar)
-
-- [Översättning av födelsebevis till mongoliska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-mongoliska/) *(Uppdaterad: 2026-11-19 | 1106 ord)*
-- [Översättning av registerutdrag till mongoliska](https://www.oversattning.se/oversattning-av-registerutdrag-till-mongoliska/) *(Uppdaterad: 2026-11-10 | 1118 ord)*
-- [Översättning av vigselbevis till mongoliska](https://www.oversattning.se/oversattning-av-vigselbevis-till-mongoliska/) *(Uppdaterad: 2026-11-02 | 1149 ord)*
-- [Översättning av pass och ID-kort till mongoliska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-mongoliska/) *(Uppdaterad: 2026-10-22 | 1044 ord)*
-- [Mongoliska - Professionell översättning till och från mongoliska](https://www.oversattning.se/mongoliska-oversattning-till-och-fran-mongoliska/) *(Uppdaterad: 2025-09-23 | 656 ord)*
-- [Vilka språk talar man i Mongoliet?](https://www.oversattning.se/vilka-sprak-talar-man-i-mongoliet/) *(Uppdaterad: 2025-09-23 | 970 ord)*
-- [10 intressanta fakta om det mongoliska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-mongoliska-spraket/) *(Uppdaterad: 2025-09-23 | 1150 ord)*
-- [Är mongoliska svårt att lära sig?](https://www.oversattning.se/ar-mongoliska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-23 | 894 ord)*
-- [Översättning av personbevis till mongoliska](https://www.oversattning.se/oversattning-av-personbevis-till-mongoliska/) *(Uppdaterad: 2025-09-23 | 912 ord)*
-- [Hur du säger hej på mongoliska: En komplett guide till Mongoliets vänliga och traditionella hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-mongoliska-en-komplett-guide-till-mongoliets-vanliga-och-traditionella-halsningskultur/) *(Uppdaterad: 2025-09-23 | 1203 ord)*
-- [Mongoliska ord och fraser som är bra att kunna](https://www.oversattning.se/mongoliska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-23 | 1822 ord)*
-- [Översättning från svenska till mongoliska](https://www.oversattning.se/oversattning-fran-svenska-till-mongoliska/) *(Uppdaterad: 2025-09-10 | 993 ord)*
-- [Översättning från mongoliska till svenska](https://www.oversattning.se/oversattning-fran-mongoliska-till-svenska/) *(Uppdaterad: 2025-09-10 | 1000 ord)*
-- [Översättning från mongoliska till engelska](https://www.oversattning.se/oversattning-fran-mongoliska-till-engelska/) *(Uppdaterad: 2025-09-10 | 933 ord)*
 
 ### Khmer (14 artiklar)
 
@@ -2021,13 +2022,13 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 
 ### Kurdiska (13 artiklar)
 
+- [Översättning av personbevis till sorani](https://www.oversattning.se/oversattning-av-personbevis-till-sorani/) *(Uppdaterad: 2026-12-11 | 1089 ord)*
 - [Översättning av födelsebevis till sorani](https://www.oversattning.se/oversattning-av-fodelsebevis-till-sorani/) *(Uppdaterad: 2026-11-19 | 1266 ord)*
 - [Översättning av registerutdrag till sorani](https://www.oversattning.se/oversattning-av-registerutdrag-till-sorani/) *(Uppdaterad: 2026-11-13 | 1101 ord)*
 - [Översättning av vigselbevis till sorani](https://www.oversattning.se/oversattning-av-vigselbevis-till-sorani/) *(Uppdaterad: 2026-11-06 | 1088 ord)*
 - [Översättning av pass och ID-kort till sorani](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-sorani/) *(Uppdaterad: 2026-10-28 | 1122 ord)*
 - [10 intressanta fakta om det kurdiska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-kurdiska-spraket/) *(Uppdaterad: 2025-09-21 | 1414 ord)*
 - [Är kurdiska svårt att lära sig?](https://www.oversattning.se/ar-kurdiska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-21 | 956 ord)*
-- [Översättning av personbevis till sorani](https://www.oversattning.se/oversattning-av-personbevis-till-sorani/) *(Uppdaterad: 2025-09-21 | 653 ord)*
 - [Hur du säger hej på kurdiska: En komplett guide till det mångfacetterade hälsningsbruket i Kurdistan](https://www.oversattning.se/hur-du-sager-hej-pa-kurdiska-en-komplett-guide-till-det-mangfacetterade-halsningsbruket-i-kurdistan/) *(Uppdaterad: 2025-09-21 | 1183 ord)*
 - [Kurdiska ord och fraser som är bra att kunna](https://www.oversattning.se/kurdiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-21 | 1360 ord)*
 - [Översättning från svenska till kurdiska](https://www.oversattning.se/oversattning-fran-svenska-till-kurdiska/) *(Uppdaterad: 2025-09-10 | 1029 ord)*
