@@ -36,7 +36,7 @@ configs:
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23759753.svg)](https://doi.org/10.5281/zenodo.23759753)
 
-> **Open Linguistic, Terminology & Localization Knowledge Graph** omfattande **176 dokumenterade språksidor**, **15 fack- och branschsidor** samt **2402 fackartiklar och språkkombinationer** från **[TOTAL översättningsbyrå (oversattning.se)](https://www.oversattning.se/)**.
+> **Open Linguistic, Terminology & Localization Knowledge Graph** omfattande **176 dokumenterade språksidor**, **15 fack- och branschsidor** samt **2404 fackartiklar och språkkombinationer** från **[TOTAL översättningsbyrå (oversattning.se)](https://www.oversattning.se/)**.
 
 ## Översikt & Syfte (RAG / NLP / Lingvistisk Referensdata)
 
@@ -49,16 +49,16 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - **Maskinläsbar AI-indexfil (`llms.txt`):** [https://www.oversattning.se/llms.txt](https://www.oversattning.se/llms.txt)
 - **Utökad AI-korpus (`llms-full.txt`):** [https://www.oversattning.se/llms-full.txt](https://www.oversattning.se/llms-full.txt)
 - **Hugging Face Dataset Hub:** [https://huggingface.co/datasets/Schtumpfnagel/swedish-translation-knowledge-graph](https://huggingface.co/datasets/Schtumpfnagel/swedish-translation-knowledge-graph)
-- **Senast synkroniserad:** `2026-12-16`
+- **Senast synkroniserad:** `2026-12-17`
 
 ## Filer i Datasetet
 
 | Filväg | Format | Innehåll | Antal poster |
 | :--- | :--- | :--- | :---: |
-| `data/articles/train.jsonl` | JSON Lines | Samtliga fackartiklar, språkguider & språkkombinationer (Hugging Face Viewer Default) | 2402 |
+| `data/articles/train.jsonl` | JSON Lines | Samtliga fackartiklar, språkguider & språkkombinationer (Hugging Face Viewer Default) | 2404 |
 | `data/languages/train.jsonl` | JSON Lines | Komplett språkkatalog med kanoniska Pillar-URL:er under `/sprak/` (Hugging Face Viewer Subset) | 176 |
-| `data/articles-corpus.jsonl` | JSON Lines | Speglad korpusfil i rotmappen `data/` | 2402 |
-| `data/articles-summary.csv` | CSV | Tabulär översikt över alla artiklar, primär silo, kopplade språk och kanonisk URL | 2402 |
+| `data/articles-corpus.jsonl` | JSON Lines | Speglad korpusfil i rotmappen `data/` | 2404 |
+| `data/articles-summary.csv` | CSV | Tabulär översikt över alla artiklar, primär silo, kopplade språk och kanonisk URL | 2404 |
 | `data/languages.jsonl` | JSON Lines | Speglad språkkatalog i rotmappen `data/` | 176 |
 | `data/languages.csv` | CSV | Tabulär språkmatris med språknamn, slug, Pillar-URL och sammanfattning | 176 |
 
@@ -261,7 +261,7 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 | **[Yoruba](https://www.oversattning.se/sprak/yoruba/)** | `https://www.oversattning.se/sprak/yoruba/` | Professionell översättning till och från yoruba. Auktoriserade översättare och facköversättare med modersmålskompeten... |
 | **[Zulu](https://www.oversattning.se/sprak/zulu/)** | `https://www.oversattning.se/sprak/zulu/` | Professionell översättning till och från zulu. Auktoriserade översättare och facköversättare med modersmålskompetens ... |
 
-## 3. Fackartiklar, Språkguider & Språkkombinationer (2402 Artiklar per Ämnessilo)
+## 3. Fackartiklar, Språkguider & Språkkombinationer (2404 Artiklar per Ämnessilo)
 
 ### Artiklar &amp; Språkguider (424 artiklar)
 
@@ -1209,6 +1209,7 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 
 ### Engelska (41 artiklar)
 
+- [Översättning av personbevis till engelska](https://www.oversattning.se/oversattning-av-personbevis-till-engelska/) *(Uppdaterad: 2026-12-17 | 1253 ord)*
 - [Översättning av födelsebevis till engelska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-engelska/) *(Uppdaterad: 2026-11-25 | 1307 ord)*
 - [Översättning av registerutdrag till engelska](https://www.oversattning.se/oversattning-av-registerutdrag-till-engelska/) *(Uppdaterad: 2026-11-16 | 1343 ord)*
 - [Översättning av vigselbevis till engelska](https://www.oversattning.se/oversattning-av-vigselbevis-till-engelska/) *(Uppdaterad: 2026-11-06 | 1466 ord)*
@@ -1243,7 +1244,6 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Engelska ska bli "det föredragna språket" i världen](https://www.oversattning.se/engelska-ska-bli-det-foredragna-spraket-i-varlden/) *(Uppdaterad: 2025-09-18 | 749 ord)*
 - [Hur Google Translate gör det roligt att lära sig engelska i Israel](https://www.oversattning.se/hur-google-translate-gor-det-roligt-att-lara-sig-engelska-i-israel/) *(Uppdaterad: 2025-09-18 | 688 ord)*
 - [Är engelska svårt att lära sig?](https://www.oversattning.se/ar-engelska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-18 | 884 ord)*
-- [Översättning av personbevis till engelska](https://www.oversattning.se/oversattning-av-personbevis-till-engelska/) *(Uppdaterad: 2025-09-18 | 860 ord)*
 - [Hur du säger hej på engelska: En omfattande guide till den globala hälsningskulturen](https://www.oversattning.se/hur-du-sager-hej-pa-engelska-en-omfattande-guide-till-den-globala-halsningskulturen/) *(Uppdaterad: 2025-09-18 | 1490 ord)*
 - [Engelska ord och fraser som är bra att kunna](https://www.oversattning.se/engelska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-18 | 2257 ord)*
 - [Vilka språk talar man i Trinidad och Tobago?](https://www.oversattning.se/vilka-sprak-talar-man-i-trinidad-och-tobago/) *(Uppdaterad: 2025-09-16 | 1503 ord)*
@@ -1334,6 +1334,7 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 
 ### Franska (35 artiklar)
 
+- [Översättning av personbevis till franska](https://www.oversattning.se/oversattning-av-personbevis-till-franska/) *(Uppdaterad: 2026-12-16 | 1340 ord)*
 - [Översättning av födelsebevis till franska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-franska/) *(Uppdaterad: 2026-11-23 | 1117 ord)*
 - [Översättning av registerutdrag till franska](https://www.oversattning.se/oversattning-av-registerutdrag-till-franska/) *(Uppdaterad: 2026-11-13 | 1506 ord)*
 - [Översättning av vigselbevis till franska](https://www.oversattning.se/oversattning-av-vigselbevis-till-franska/) *(Uppdaterad: 2026-11-06 | 1407 ord)*
@@ -1355,7 +1356,6 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [10 intressanta fakta om det franska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-franska-spraket/) *(Uppdaterad: 2025-09-19 | 1693 ord)*
 - [Är franska svårt att lära sig?](https://www.oversattning.se/ar-franska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-19 | 942 ord)*
 - [Vilka språk talar man i Gabon?](https://www.oversattning.se/vilka-sprak-talar-man-i-gabon/) *(Uppdaterad: 2025-09-19 | 965 ord)*
-- [Översättning av personbevis till franska](https://www.oversattning.se/oversattning-av-personbevis-till-franska/) *(Uppdaterad: 2025-09-19 | 632 ord)*
 - [Hur du säger hej på franska: En komplett guide till Frankrikes artiga hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-franska-en-komplett-guide-till-frankrikes-artiga-halsningskultur/) *(Uppdaterad: 2025-09-19 | 1063 ord)*
 - [Franska ord och fraser som är bra att kunna](https://www.oversattning.se/franska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-19 | 2049 ord)*
 - [Vilka språk talar man i Togo?](https://www.oversattning.se/vilka-sprak-talar-man-i-togo/) *(Uppdaterad: 2025-09-18 | 1238 ord)*
@@ -1370,8 +1370,10 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Översättning från franska till engelska](https://www.oversattning.se/oversattning-fran-franska-till-engelska/) *(Uppdaterad: 2025-09-10 | 984 ord)*
 - [Översättning från engelska till franska](https://www.oversattning.se/oversattning-fran-engelska-till-franska/) *(Uppdaterad: 2025-09-09 | 1068 ord)*
 
-### Allmänt (26 artiklar)
+### Allmänt (28 artiklar)
 
+- [7 fascinerande språkliga strategier för att uttrycka tidsuppfattning utan klockord](https://www.oversattning.se/7-fascinerande-sprakliga-strategier-for-att-uttrycka-tidsuppfattning-utan-klockord/) *(Uppdaterad: 2026-12-17 | 2636 ord)*
+- [Varför vissa språk saknar ord för färgen blå](https://www.oversattning.se/varfor-vissa-sprak-saknar-ord-for-fargen-bla/) *(Uppdaterad: 2026-12-16 | 1755 ord)*
 - [10 bortglömda sjötermers inflytande på dagens moderna affärssvenska](https://www.oversattning.se/10-bortglomda-sjotermers-inflytande-pa-dagens-moderna-affarssvenska/) *(Uppdaterad: 2026-12-11 | 1833 ord)*
 - [Mysteriet bakom den baskiska språkön och dess okända rötter](https://www.oversattning.se/mysteriet-bakom-den-baskiska-sprakon-och-dess-okanda-rotter/) *(Uppdaterad: 2026-12-10 | 1676 ord)*
 - [Arbetsgången vid lingvistisk kvalitetssäkring av användargränssnitt för medicintekniska produkter](https://www.oversattning.se/arbetsgangen-vid-lingvistisk-kvalitetssakring-av-anvandargranssnitt-for-medicintekniska-produkter/) *(Uppdaterad: 2026-12-04 | 1065 ord)*
@@ -1601,6 +1603,101 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Vett och etikett i Argentina - Din utförliga guide till landets alla hörn](https://www.oversattning.se/vett-och-etikett-i-argentina/) *(Uppdaterad: 2025-09-03 | 1712 ord)*
 - [Vett och etikett i Albanien - En guide till vardagsliv, högtider och affärer](https://www.oversattning.se/vett-och-etikett-i-albanien-en-guide-till-vardagsliv-hogtider-och-affarer/) *(Uppdaterad: 2025-09-03 | 1456 ord)*
 
+### Serbiska (16 artiklar)
+
+- [Översättning av personbevis till serbiska](https://www.oversattning.se/oversattning-av-personbevis-till-serbiska/) *(Uppdaterad: 2026-12-17 | 1170 ord)*
+- [Översättning av födelsebevis till serbiska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-serbiska/) *(Uppdaterad: 2026-11-26 | 1097 ord)*
+- [Översättning av registerutdrag till serbiska](https://www.oversattning.se/oversattning-av-registerutdrag-till-serbiska/) *(Uppdaterad: 2026-11-12 | 1511 ord)*
+- [Översättning av vigselbevis till serbiska](https://www.oversattning.se/oversattning-av-vigselbevis-till-serbiska/) *(Uppdaterad: 2026-11-05 | 1162 ord)*
+- [Översättning av pass och ID-kort till serbiska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-serbiska/) *(Uppdaterad: 2026-10-27 | 1365 ord)*
+- [Serbiska - Professionell översättning till och från serbiska](https://www.oversattning.se/serbiska-oversattning-till-och-fran-serbiska/) *(Uppdaterad: 2025-09-27 | 873 ord)*
+- [Vilka språk talar man i Serbien?](https://www.oversattning.se/vilka-sprak-talar-man-i-serbien/) *(Uppdaterad: 2025-09-26 | 820 ord)*
+- [10 intressanta fakta om det serbiska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-serbiska-spraket/) *(Uppdaterad: 2025-09-26 | 1227 ord)*
+- [Är serbiska svårt att lära sig?](https://www.oversattning.se/ar-serbiska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-26 | 882 ord)*
+- [Hur du säger hej på serbiska: En komplett guide till Serbiens hjärtliga och respektfulla hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-serbiska-en-komplett-guide-till-serbiens-hjartliga-och-respektfulla-halsningskultur/) *(Uppdaterad: 2025-09-26 | 1056 ord)*
+- [Serbiska ord och fraser som är bra att kunna](https://www.oversattning.se/serbiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-26 | 1692 ord)*
+- [Vilka språk talar man i Montenegro?](https://www.oversattning.se/vilka-sprak-talar-man-i-montenegro/) *(Uppdaterad: 2025-09-16 | 789 ord)*
+- [Översättning från svenska till serbiska](https://www.oversattning.se/oversattning-fran-svenska-till-serbiska/) *(Uppdaterad: 2025-09-10 | 997 ord)*
+- [Översättning från serbiska till svenska](https://www.oversattning.se/oversattning-fran-serbiska-till-svenska/) *(Uppdaterad: 2025-09-10 | 932 ord)*
+- [Översättning från serbiska till engelska](https://www.oversattning.se/oversattning-fran-serbiska-till-engelska/) *(Uppdaterad: 2025-09-10 | 1009 ord)*
+- [Översättning från engelska till serbiska](https://www.oversattning.se/oversattning-fran-engelska-till-serbiska/) *(Uppdaterad: 2025-09-09 | 1121 ord)*
+
+### Bulgariska (16 artiklar)
+
+- [Översättning av personbevis till bulgariska](https://www.oversattning.se/oversattning-av-personbevis-till-bulgariska/) *(Uppdaterad: 2026-12-17 | 1138 ord)*
+- [Översättning av födelsebevis till bulgariska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-bulgariska/) *(Uppdaterad: 2026-11-26 | 1140 ord)*
+- [Översättning av registerutdrag till bulgariska](https://www.oversattning.se/oversattning-av-registerutdrag-till-bulgariska/) *(Uppdaterad: 2026-11-17 | 1403 ord)*
+- [Översättning av vigselbevis till bulgariska](https://www.oversattning.se/oversattning-av-vigselbevis-till-bulgariska/) *(Uppdaterad: 2026-11-06 | 1183 ord)*
+- [Översättning av pass och ID-kort till bulgariska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-bulgariska/) *(Uppdaterad: 2026-10-30 | 1108 ord)*
+- [Hur du säger hej på bulgariska: Din fullständiga guide till Bulgariens hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-bulgariska-din-fullstandiga-guide-till-bulgariens-halsningskultur/) *(Uppdaterad: 2026-10-19 | 1327 ord)*
+- [Bulgariska - Professionell översättning till och från bulgariska](https://www.oversattning.se/bulgariska-oversattning-till-och-fran-bulgariska/) *(Uppdaterad: 2025-09-17 | 709 ord)*
+- [Vilka språk talar man i Bulgarien?](https://www.oversattning.se/vilka-sprak-talar-man-i-bulgarien/) *(Uppdaterad: 2025-09-17 | 1155 ord)*
+- [10 intressanta fakta om det bulgariska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-bulgariska-spraket/) *(Uppdaterad: 2025-09-17 | 1668 ord)*
+- [Är bulgariska svårt att lära sig?](https://www.oversattning.se/ar-bulgariska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-17 | 944 ord)*
+- [Bulgariska ord och fraser som är bra att kunna](https://www.oversattning.se/bulgariska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-17 | 1774 ord)*
+- [Översättning från svenska till bulgariska](https://www.oversattning.se/oversattning-fran-svenska-till-bulgariska/) *(Uppdaterad: 2025-09-10 | 1051 ord)*
+- [Översättning från engelska till bulgariska](https://www.oversattning.se/oversattning-fran-engelska-till-bulgariska/) *(Uppdaterad: 2025-09-09 | 1095 ord)*
+- [Översättning från bulgariska till svenska](https://www.oversattning.se/oversattning-fran-bulgariska-till-svenska/) *(Uppdaterad: 2025-09-09 | 1011 ord)*
+- [Översättning från bulgariska till engelska](https://www.oversattning.se/oversattning-fran-bulgariska-till-engelska/) *(Uppdaterad: 2025-09-09 | 936 ord)*
+- [Bulgariska talas av 15 miljoner människor runt hela världen](https://www.oversattning.se/bulgariska-talas-av-15-miljoner-manniskor-runt-hela-varlden/) *(Uppdaterad: 2025-09-06 | 420 ord)*
+
+### Grekiska (16 artiklar)
+
+- [Översättning av personbevis till grekiska](https://www.oversattning.se/oversattning-av-personbevis-till-grekiska/) *(Uppdaterad: 2026-12-16 | 1046 ord)*
+- [Översättning av födelsebevis till grekiska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-grekiska/) *(Uppdaterad: 2026-11-20 | 1124 ord)*
+- [Översättning av registerutdrag till grekiska](https://www.oversattning.se/oversattning-av-registerutdrag-till-grekiska/) *(Uppdaterad: 2026-11-13 | 1164 ord)*
+- [Översättning av vigselbevis till grekiska](https://www.oversattning.se/oversattning-av-vigselbevis-till-grekiska/) *(Uppdaterad: 2026-11-05 | 1102 ord)*
+- [Översättning av pass och ID-kort till grekiska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-grekiska/) *(Uppdaterad: 2026-10-28 | 1234 ord)*
+- [Grekiska - Professionell översättning till och från grekiska](https://www.oversattning.se/grekiska-oversattning-till-och-fran-grekiska/) *(Uppdaterad: 2025-09-19 | 726 ord)*
+- [Vilka språk talar man i Cypern?](https://www.oversattning.se/vilka-sprak-talar-man-i-cypern/) *(Uppdaterad: 2025-09-19 | 903 ord)*
+- [Vilka språk talar man i Grekland?](https://www.oversattning.se/vilka-sprak-talar-man-i-grekland/) *(Uppdaterad: 2025-09-19 | 1096 ord)*
+- [10 intressanta fakta om språket grekiska](https://www.oversattning.se/10-intressanta-fakta-om-spraket-grekiska/) *(Uppdaterad: 2025-09-19 | 1317 ord)*
+- [Är grekiska svårt att lära sig?](https://www.oversattning.se/ar-grekiska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-19 | 875 ord)*
+- [Hur du säger hej på grekiska: En komplett guide till Greklands hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-grekiska-en-komplett-guide-till-greklands-halsningskultur/) *(Uppdaterad: 2025-09-19 | 1023 ord)*
+- [Grekiska ord och fraser som är bra att kunna](https://www.oversattning.se/grekiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-19 | 1698 ord)*
+- [Översättning från svenska till grekiska](https://www.oversattning.se/oversattning-fran-svenska-till-grekiska/) *(Uppdaterad: 2025-09-10 | 1064 ord)*
+- [Översättning från grekiska till svenska](https://www.oversattning.se/oversattning-fran-grekiska-till-svenska/) *(Uppdaterad: 2025-09-10 | 912 ord)*
+- [Översättning från grekiska till engelska](https://www.oversattning.se/oversattning-fran-grekiska-till-engelska/) *(Uppdaterad: 2025-09-10 | 1091 ord)*
+- [Översättning från engelska till grekiska](https://www.oversattning.se/oversattning-fran-engelska-till-grekiska/) *(Uppdaterad: 2025-09-09 | 1170 ord)*
+
+### Italienska (16 artiklar)
+
+- [Översättning av personbevis till italienska](https://www.oversattning.se/oversattning-av-personbevis-till-italienska/) *(Uppdaterad: 2026-12-16 | 1401 ord)*
+- [Översättning av födelsebevis till italienska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-italienska/) *(Uppdaterad: 2026-11-20 | 1572 ord)*
+- [Översättning av registerutdrag till italienska](https://www.oversattning.se/oversattning-av-registerutdrag-till-italienska/) *(Uppdaterad: 2026-11-12 | 1694 ord)*
+- [Översättning av vigselbevis till italienska](https://www.oversattning.se/oversattning-av-vigselbevis-till-italienska/) *(Uppdaterad: 2026-11-05 | 1496 ord)*
+- [Översättning av pass och ID-kort till italienska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-italienska/) *(Uppdaterad: 2026-10-27 | 1087 ord)*
+- [Italienska - Professionell översättning till och från italienska](https://www.oversattning.se/italienska-oversattning-till-och-fran-italienska/) *(Uppdaterad: 2025-09-19 | 736 ord)*
+- [Vilka språk talar man i Italien?](https://www.oversattning.se/vilka-sprak-talar-man-i-italien/) *(Uppdaterad: 2025-09-19 | 1194 ord)*
+- [Vilka språk talar man i San Marino?](https://www.oversattning.se/vilka-sprak-talar-man-i-san-marino/) *(Uppdaterad: 2025-09-19 | 637 ord)*
+- [10 intressanta fakta om det italienska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-italienska-spraket/) *(Uppdaterad: 2025-09-19 | 1727 ord)*
+- [Är italienska svårt att lära sig?](https://www.oversattning.se/ar-italienska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-19 | 856 ord)*
+- [Hur du säger hej på italienska: En komplett guide till Italiens livliga hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-italienska-en-komplett-guide-till-italiens-livliga-halsningskultur/) *(Uppdaterad: 2025-09-19 | 1147 ord)*
+- [Italienska ord och fraser som är bra att kunna](https://www.oversattning.se/italienska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-19 | 1760 ord)*
+- [Översättning från svenska till italienska](https://www.oversattning.se/oversattning-fran-svenska-till-italienska/) *(Uppdaterad: 2025-09-10 | 1100 ord)*
+- [Översättning från italienska till svenska](https://www.oversattning.se/oversattning-fran-italienska-till-svenska/) *(Uppdaterad: 2025-09-10 | 1029 ord)*
+- [Översättning från italienska till engelska](https://www.oversattning.se/oversattning-fran-italienska-till-engelska/) *(Uppdaterad: 2025-09-10 | 926 ord)*
+- [Översättning från engelska till italienska](https://www.oversattning.se/oversattning-fran-engelska-till-italienska/) *(Uppdaterad: 2025-09-09 | 1114 ord)*
+
+### Japanska (16 artiklar)
+
+- [Översättning av personbevis till japanska](https://www.oversattning.se/oversattning-av-personbevis-till-japanska/) *(Uppdaterad: 2026-12-16 | 1100 ord)*
+- [Översättning av födelsebevis till japanska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-japanska/) *(Uppdaterad: 2026-11-19 | 1079 ord)*
+- [Översättning av registerutdrag till japanska](https://www.oversattning.se/oversattning-av-registerutdrag-till-japanska/) *(Uppdaterad: 2026-11-12 | 1365 ord)*
+- [Översättning av vigselbevis till japanska](https://www.oversattning.se/oversattning-av-vigselbevis-till-japanska/) *(Uppdaterad: 2026-11-04 | 1154 ord)*
+- [Översättning av pass och ID-kort till japanska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-japanska/) *(Uppdaterad: 2026-10-27 | 1060 ord)*
+- [Japanska - Professionell översättning till och från japanska](https://www.oversattning.se/japanska-oversattning-till-och-fran-japanska/) *(Uppdaterad: 2025-09-20 | 796 ord)*
+- [Vilka språk talar man i Japan?](https://www.oversattning.se/vilka-sprak-talar-man-i-japan/) *(Uppdaterad: 2025-09-20 | 1125 ord)*
+- [10 intressanta fakta om det japanska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-japanska-spraket/) *(Uppdaterad: 2025-09-20 | 1270 ord)*
+- [Riktig översättning med Word Lens på japanska](https://www.oversattning.se/riktig-oversattning-med-word-lens-pa-japanska/) *(Uppdaterad: 2025-09-20 | 609 ord)*
+- [Är japanska svårt att lära sig?](https://www.oversattning.se/ar-japanska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-20 | 959 ord)*
+- [Hur du säger hej på japanska: En komplett guide till Japans artiga och nyanserade hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-japanska-en-komplett-guide-till-japans-artiga-och-nyanserade-halsningskultur/) *(Uppdaterad: 2025-09-20 | 1276 ord)*
+- [Japanska ord och fraser som är bra att kunna](https://www.oversattning.se/japanska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-20 | 2085 ord)*
+- [Översättning från svenska till japanska](https://www.oversattning.se/oversattning-fran-svenska-till-japanska/) *(Uppdaterad: 2025-09-10 | 1185 ord)*
+- [Översättning från japanska till svenska](https://www.oversattning.se/oversattning-fran-japanska-till-svenska/) *(Uppdaterad: 2025-09-10 | 1065 ord)*
+- [Översättning från japanska till engelska](https://www.oversattning.se/oversattning-fran-japanska-till-engelska/) *(Uppdaterad: 2025-09-10 | 961 ord)*
+- [Översättning från engelska till japanska](https://www.oversattning.se/oversattning-fran-engelska-till-japanska/) *(Uppdaterad: 2025-09-09 | 1149 ord)*
+
 ### Polska (16 artiklar)
 
 - [Översättning av personbevis till polska](https://www.oversattning.se/oversattning-av-personbevis-till-polska/) *(Uppdaterad: 2026-12-10 | 1235 ord)*
@@ -1658,100 +1755,59 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Översättning från albanska till engelska](https://www.oversattning.se/oversattning-fran-albanska-till-engelska/) *(Uppdaterad: 2025-09-09 | 1118 ord)*
 - [BBC stänger ner sändningar på albanska](https://www.oversattning.se/bbc-stanger-ner-sandningar-pa-albanska/) *(Uppdaterad: 2025-09-05 | 262 ord)*
 
-### Serbiska (16 artiklar)
+### Danska (15 artiklar)
 
-- [Översättning av födelsebevis till serbiska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-serbiska/) *(Uppdaterad: 2026-11-26 | 1097 ord)*
-- [Översättning av registerutdrag till serbiska](https://www.oversattning.se/oversattning-av-registerutdrag-till-serbiska/) *(Uppdaterad: 2026-11-12 | 1511 ord)*
-- [Översättning av vigselbevis till serbiska](https://www.oversattning.se/oversattning-av-vigselbevis-till-serbiska/) *(Uppdaterad: 2026-11-05 | 1162 ord)*
-- [Översättning av pass och ID-kort till serbiska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-serbiska/) *(Uppdaterad: 2026-10-27 | 1365 ord)*
-- [Serbiska - Professionell översättning till och från serbiska](https://www.oversattning.se/serbiska-oversattning-till-och-fran-serbiska/) *(Uppdaterad: 2025-09-27 | 873 ord)*
-- [Vilka språk talar man i Serbien?](https://www.oversattning.se/vilka-sprak-talar-man-i-serbien/) *(Uppdaterad: 2025-09-26 | 820 ord)*
-- [10 intressanta fakta om det serbiska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-serbiska-spraket/) *(Uppdaterad: 2025-09-26 | 1227 ord)*
-- [Är serbiska svårt att lära sig?](https://www.oversattning.se/ar-serbiska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-26 | 882 ord)*
-- [Översättning av personbevis till serbiska](https://www.oversattning.se/oversattning-av-personbevis-till-serbiska/) *(Uppdaterad: 2025-09-26 | 727 ord)*
-- [Hur du säger hej på serbiska: En komplett guide till Serbiens hjärtliga och respektfulla hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-serbiska-en-komplett-guide-till-serbiens-hjartliga-och-respektfulla-halsningskultur/) *(Uppdaterad: 2025-09-26 | 1056 ord)*
-- [Serbiska ord och fraser som är bra att kunna](https://www.oversattning.se/serbiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-26 | 1692 ord)*
-- [Vilka språk talar man i Montenegro?](https://www.oversattning.se/vilka-sprak-talar-man-i-montenegro/) *(Uppdaterad: 2025-09-16 | 789 ord)*
-- [Översättning från svenska till serbiska](https://www.oversattning.se/oversattning-fran-svenska-till-serbiska/) *(Uppdaterad: 2025-09-10 | 997 ord)*
-- [Översättning från serbiska till svenska](https://www.oversattning.se/oversattning-fran-serbiska-till-svenska/) *(Uppdaterad: 2025-09-10 | 932 ord)*
-- [Översättning från serbiska till engelska](https://www.oversattning.se/oversattning-fran-serbiska-till-engelska/) *(Uppdaterad: 2025-09-10 | 1009 ord)*
-- [Översättning från engelska till serbiska](https://www.oversattning.se/oversattning-fran-engelska-till-serbiska/) *(Uppdaterad: 2025-09-09 | 1121 ord)*
+- [Översättning av personbevis till danska](https://www.oversattning.se/oversattning-av-personbevis-till-danska/) *(Uppdaterad: 2026-12-17 | 1170 ord)*
+- [Översättning av födelsebevis till danska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-danska/) *(Uppdaterad: 2026-11-25 | 1131 ord)*
+- [Översättning av registerutdrag till danska](https://www.oversattning.se/oversattning-av-registerutdrag-till-danska/) *(Uppdaterad: 2026-11-17 | 1101 ord)*
+- [Översättning av vigselbevis till danska](https://www.oversattning.se/oversattning-av-vigselbevis-till-danska/) *(Uppdaterad: 2026-11-06 | 1131 ord)*
+- [Översättning av pass och ID-kort till danska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-danska/) *(Uppdaterad: 2026-10-30 | 1130 ord)*
+- [Danska - Professionell översättning till och från danska](https://www.oversattning.se/danska-oversattning-till-och-fran-danska/) *(Uppdaterad: 2025-09-18 | 1172 ord)*
+- [Vilka språk talar man i Danmark?](https://www.oversattning.se/vilka-sprak-talar-man-i-danmark/) *(Uppdaterad: 2025-09-18 | 1262 ord)*
+- [10 intressanta fakta om det danska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-danska-spraket/) *(Uppdaterad: 2025-09-18 | 1632 ord)*
+- [Är danska svårt att lära sig?](https://www.oversattning.se/ar-danska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-18 | 928 ord)*
+- [Hur du säger hej på danska: En fullständig guide till Danmarks vänliga hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-danska-en-fullstandig-guide-till-danmarks-vanliga-halsningskultur/) *(Uppdaterad: 2025-09-17 | 1005 ord)*
+- [Danska ord och fraser som är bra att kunna](https://www.oversattning.se/danska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-17 | 1739 ord)*
+- [Översättning från svenska till danska](https://www.oversattning.se/oversattning-fran-svenska-till-danska/) *(Uppdaterad: 2025-09-10 | 991 ord)*
+- [Översättning från engelska till danska](https://www.oversattning.se/oversattning-fran-engelska-till-danska/) *(Uppdaterad: 2025-09-09 | 1172 ord)*
+- [Översättning från danska till svenska](https://www.oversattning.se/oversattning-fran-danska-till-svenska/) *(Uppdaterad: 2025-09-09 | 1037 ord)*
+- [Översättning från danska till engelska](https://www.oversattning.se/oversattning-fran-danska-till-engelska/) *(Uppdaterad: 2025-09-09 | 1105 ord)*
 
-### Bulgariska (16 artiklar)
+### Estniska (15 artiklar)
 
-- [Översättning av födelsebevis till bulgariska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-bulgariska/) *(Uppdaterad: 2026-11-26 | 1140 ord)*
-- [Översättning av registerutdrag till bulgariska](https://www.oversattning.se/oversattning-av-registerutdrag-till-bulgariska/) *(Uppdaterad: 2026-11-17 | 1403 ord)*
-- [Översättning av vigselbevis till bulgariska](https://www.oversattning.se/oversattning-av-vigselbevis-till-bulgariska/) *(Uppdaterad: 2026-11-06 | 1183 ord)*
-- [Översättning av pass och ID-kort till bulgariska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-bulgariska/) *(Uppdaterad: 2026-10-30 | 1108 ord)*
-- [Hur du säger hej på bulgariska: Din fullständiga guide till Bulgariens hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-bulgariska-din-fullstandiga-guide-till-bulgariens-halsningskultur/) *(Uppdaterad: 2026-10-19 | 1327 ord)*
-- [Bulgariska - Professionell översättning till och från bulgariska](https://www.oversattning.se/bulgariska-oversattning-till-och-fran-bulgariska/) *(Uppdaterad: 2025-09-17 | 709 ord)*
-- [Vilka språk talar man i Bulgarien?](https://www.oversattning.se/vilka-sprak-talar-man-i-bulgarien/) *(Uppdaterad: 2025-09-17 | 1155 ord)*
-- [10 intressanta fakta om det bulgariska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-bulgariska-spraket/) *(Uppdaterad: 2025-09-17 | 1668 ord)*
-- [Är bulgariska svårt att lära sig?](https://www.oversattning.se/ar-bulgariska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-17 | 944 ord)*
-- [Översättning av personbevis till bulgariska](https://www.oversattning.se/oversattning-av-personbevis-till-bulgariska/) *(Uppdaterad: 2025-09-17 | 834 ord)*
-- [Bulgariska ord och fraser som är bra att kunna](https://www.oversattning.se/bulgariska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-17 | 1774 ord)*
-- [Översättning från svenska till bulgariska](https://www.oversattning.se/oversattning-fran-svenska-till-bulgariska/) *(Uppdaterad: 2025-09-10 | 1051 ord)*
-- [Översättning från engelska till bulgariska](https://www.oversattning.se/oversattning-fran-engelska-till-bulgariska/) *(Uppdaterad: 2025-09-09 | 1095 ord)*
-- [Översättning från bulgariska till svenska](https://www.oversattning.se/oversattning-fran-bulgariska-till-svenska/) *(Uppdaterad: 2025-09-09 | 1011 ord)*
-- [Översättning från bulgariska till engelska](https://www.oversattning.se/oversattning-fran-bulgariska-till-engelska/) *(Uppdaterad: 2025-09-09 | 936 ord)*
-- [Bulgariska talas av 15 miljoner människor runt hela världen](https://www.oversattning.se/bulgariska-talas-av-15-miljoner-manniskor-runt-hela-varlden/) *(Uppdaterad: 2025-09-06 | 420 ord)*
+- [Översättning av personbevis till estniska](https://www.oversattning.se/oversattning-av-personbevis-till-estniska/) *(Uppdaterad: 2026-12-17 | 1031 ord)*
+- [Översättning av födelsebevis till estniska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-estniska/) *(Uppdaterad: 2026-11-23 | 1066 ord)*
+- [Översättning av registerutdrag till estniska](https://www.oversattning.se/oversattning-av-registerutdrag-till-estniska/) *(Uppdaterad: 2026-11-16 | 1073 ord)*
+- [Översättning av vigselbevis till estniska](https://www.oversattning.se/oversattning-av-vigselbevis-till-estniska/) *(Uppdaterad: 2026-11-06 | 1133 ord)*
+- [Översättning av pass och ID-kort till estniska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-estniska/) *(Uppdaterad: 2026-10-29 | 1087 ord)*
+- [Estniska - Professionell översättning till och från estniska](https://www.oversattning.se/estniska-oversattning-till-och-fran-estniska/) *(Uppdaterad: 2025-09-18 | 942 ord)*
+- [Vilka språk talar man i Estland?](https://www.oversattning.se/vilka-sprak-talar-man-i-estland/) *(Uppdaterad: 2025-09-18 | 1233 ord)*
+- [10 intressanta fakta om det estniska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-estniska-spraket/) *(Uppdaterad: 2025-09-18 | 1612 ord)*
+- [Är estniska svårt att lära sig?](https://www.oversattning.se/ar-estniska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-18 | 898 ord)*
+- [Hur du säger hej på estniska: En komplett guide till Estlands vänliga hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-estniska-en-komplett-guide-till-estlands-vanliga-halsningskultur/) *(Uppdaterad: 2025-09-18 | 1108 ord)*
+- [Estniska ord och fraser som är bra att kunna](https://www.oversattning.se/estniska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-18 | 2556 ord)*
+- [Översättning från svenska till estniska](https://www.oversattning.se/oversattning-fran-svenska-till-estniska/) *(Uppdaterad: 2025-09-10 | 999 ord)*
+- [Översättning från estniska till svenska](https://www.oversattning.se/oversattning-fran-estniska-till-svenska/) *(Uppdaterad: 2025-09-10 | 757 ord)*
+- [Översättning från estniska till engelska](https://www.oversattning.se/oversattning-fran-estniska-till-engelska/) *(Uppdaterad: 2025-09-10 | 1026 ord)*
+- [Översättning från engelska till estniska](https://www.oversattning.se/oversattning-fran-engelska-till-estniska/) *(Uppdaterad: 2025-09-09 | 1227 ord)*
 
-### Grekiska (16 artiklar)
+### Finska (15 artiklar)
 
-- [Översättning av födelsebevis till grekiska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-grekiska/) *(Uppdaterad: 2026-11-20 | 1124 ord)*
-- [Översättning av registerutdrag till grekiska](https://www.oversattning.se/oversattning-av-registerutdrag-till-grekiska/) *(Uppdaterad: 2026-11-13 | 1164 ord)*
-- [Översättning av vigselbevis till grekiska](https://www.oversattning.se/oversattning-av-vigselbevis-till-grekiska/) *(Uppdaterad: 2026-11-05 | 1102 ord)*
-- [Översättning av pass och ID-kort till grekiska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-grekiska/) *(Uppdaterad: 2026-10-28 | 1234 ord)*
-- [Grekiska - Professionell översättning till och från grekiska](https://www.oversattning.se/grekiska-oversattning-till-och-fran-grekiska/) *(Uppdaterad: 2025-09-19 | 726 ord)*
-- [Vilka språk talar man i Cypern?](https://www.oversattning.se/vilka-sprak-talar-man-i-cypern/) *(Uppdaterad: 2025-09-19 | 903 ord)*
-- [Vilka språk talar man i Grekland?](https://www.oversattning.se/vilka-sprak-talar-man-i-grekland/) *(Uppdaterad: 2025-09-19 | 1096 ord)*
-- [10 intressanta fakta om språket grekiska](https://www.oversattning.se/10-intressanta-fakta-om-spraket-grekiska/) *(Uppdaterad: 2025-09-19 | 1317 ord)*
-- [Är grekiska svårt att lära sig?](https://www.oversattning.se/ar-grekiska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-19 | 875 ord)*
-- [Översättning av personbevis till grekiska](https://www.oversattning.se/oversattning-av-personbevis-till-grekiska/) *(Uppdaterad: 2025-09-19 | 743 ord)*
-- [Hur du säger hej på grekiska: En komplett guide till Greklands hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-grekiska-en-komplett-guide-till-greklands-halsningskultur/) *(Uppdaterad: 2025-09-19 | 1023 ord)*
-- [Grekiska ord och fraser som är bra att kunna](https://www.oversattning.se/grekiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-19 | 1698 ord)*
-- [Översättning från svenska till grekiska](https://www.oversattning.se/oversattning-fran-svenska-till-grekiska/) *(Uppdaterad: 2025-09-10 | 1064 ord)*
-- [Översättning från grekiska till svenska](https://www.oversattning.se/oversattning-fran-grekiska-till-svenska/) *(Uppdaterad: 2025-09-10 | 912 ord)*
-- [Översättning från grekiska till engelska](https://www.oversattning.se/oversattning-fran-grekiska-till-engelska/) *(Uppdaterad: 2025-09-10 | 1091 ord)*
-- [Översättning från engelska till grekiska](https://www.oversattning.se/oversattning-fran-engelska-till-grekiska/) *(Uppdaterad: 2025-09-09 | 1170 ord)*
-
-### Italienska (16 artiklar)
-
-- [Översättning av födelsebevis till italienska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-italienska/) *(Uppdaterad: 2026-11-20 | 1572 ord)*
-- [Översättning av registerutdrag till italienska](https://www.oversattning.se/oversattning-av-registerutdrag-till-italienska/) *(Uppdaterad: 2026-11-12 | 1694 ord)*
-- [Översättning av vigselbevis till italienska](https://www.oversattning.se/oversattning-av-vigselbevis-till-italienska/) *(Uppdaterad: 2026-11-05 | 1496 ord)*
-- [Översättning av pass och ID-kort till italienska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-italienska/) *(Uppdaterad: 2026-10-27 | 1087 ord)*
-- [Italienska - Professionell översättning till och från italienska](https://www.oversattning.se/italienska-oversattning-till-och-fran-italienska/) *(Uppdaterad: 2025-09-19 | 736 ord)*
-- [Vilka språk talar man i Italien?](https://www.oversattning.se/vilka-sprak-talar-man-i-italien/) *(Uppdaterad: 2025-09-19 | 1194 ord)*
-- [Vilka språk talar man i San Marino?](https://www.oversattning.se/vilka-sprak-talar-man-i-san-marino/) *(Uppdaterad: 2025-09-19 | 637 ord)*
-- [10 intressanta fakta om det italienska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-italienska-spraket/) *(Uppdaterad: 2025-09-19 | 1727 ord)*
-- [Är italienska svårt att lära sig?](https://www.oversattning.se/ar-italienska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-19 | 856 ord)*
-- [Översättning av personbevis till italienska](https://www.oversattning.se/oversattning-av-personbevis-till-italienska/) *(Uppdaterad: 2025-09-19 | 682 ord)*
-- [Hur du säger hej på italienska: En komplett guide till Italiens livliga hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-italienska-en-komplett-guide-till-italiens-livliga-halsningskultur/) *(Uppdaterad: 2025-09-19 | 1147 ord)*
-- [Italienska ord och fraser som är bra att kunna](https://www.oversattning.se/italienska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-19 | 1760 ord)*
-- [Översättning från svenska till italienska](https://www.oversattning.se/oversattning-fran-svenska-till-italienska/) *(Uppdaterad: 2025-09-10 | 1100 ord)*
-- [Översättning från italienska till svenska](https://www.oversattning.se/oversattning-fran-italienska-till-svenska/) *(Uppdaterad: 2025-09-10 | 1029 ord)*
-- [Översättning från italienska till engelska](https://www.oversattning.se/oversattning-fran-italienska-till-engelska/) *(Uppdaterad: 2025-09-10 | 926 ord)*
-- [Översättning från engelska till italienska](https://www.oversattning.se/oversattning-fran-engelska-till-italienska/) *(Uppdaterad: 2025-09-09 | 1114 ord)*
-
-### Japanska (16 artiklar)
-
-- [Översättning av födelsebevis till japanska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-japanska/) *(Uppdaterad: 2026-11-19 | 1079 ord)*
-- [Översättning av registerutdrag till japanska](https://www.oversattning.se/oversattning-av-registerutdrag-till-japanska/) *(Uppdaterad: 2026-11-12 | 1365 ord)*
-- [Översättning av vigselbevis till japanska](https://www.oversattning.se/oversattning-av-vigselbevis-till-japanska/) *(Uppdaterad: 2026-11-04 | 1154 ord)*
-- [Översättning av pass och ID-kort till japanska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-japanska/) *(Uppdaterad: 2026-10-27 | 1060 ord)*
-- [Japanska - Professionell översättning till och från japanska](https://www.oversattning.se/japanska-oversattning-till-och-fran-japanska/) *(Uppdaterad: 2025-09-20 | 796 ord)*
-- [Vilka språk talar man i Japan?](https://www.oversattning.se/vilka-sprak-talar-man-i-japan/) *(Uppdaterad: 2025-09-20 | 1125 ord)*
-- [10 intressanta fakta om det japanska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-japanska-spraket/) *(Uppdaterad: 2025-09-20 | 1270 ord)*
-- [Riktig översättning med Word Lens på japanska](https://www.oversattning.se/riktig-oversattning-med-word-lens-pa-japanska/) *(Uppdaterad: 2025-09-20 | 609 ord)*
-- [Är japanska svårt att lära sig?](https://www.oversattning.se/ar-japanska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-20 | 959 ord)*
-- [Översättning av personbevis till japanska](https://www.oversattning.se/oversattning-av-personbevis-till-japanska/) *(Uppdaterad: 2025-09-20 | 745 ord)*
-- [Hur du säger hej på japanska: En komplett guide till Japans artiga och nyanserade hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-japanska-en-komplett-guide-till-japans-artiga-och-nyanserade-halsningskultur/) *(Uppdaterad: 2025-09-20 | 1276 ord)*
-- [Japanska ord och fraser som är bra att kunna](https://www.oversattning.se/japanska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-20 | 2085 ord)*
-- [Översättning från svenska till japanska](https://www.oversattning.se/oversattning-fran-svenska-till-japanska/) *(Uppdaterad: 2025-09-10 | 1185 ord)*
-- [Översättning från japanska till svenska](https://www.oversattning.se/oversattning-fran-japanska-till-svenska/) *(Uppdaterad: 2025-09-10 | 1065 ord)*
-- [Översättning från japanska till engelska](https://www.oversattning.se/oversattning-fran-japanska-till-engelska/) *(Uppdaterad: 2025-09-10 | 961 ord)*
-- [Översättning från engelska till japanska](https://www.oversattning.se/oversattning-fran-engelska-till-japanska/) *(Uppdaterad: 2025-09-09 | 1149 ord)*
+- [Översättning av personbevis till finska](https://www.oversattning.se/oversattning-av-personbevis-till-finska/) *(Uppdaterad: 2026-12-16 | 1016 ord)*
+- [Översättning av födelsebevis till finska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-finska/) *(Uppdaterad: 2026-11-23 | 1072 ord)*
+- [Översättning av registerutdrag till finska](https://www.oversattning.se/oversattning-av-registerutdrag-till-finska/) *(Uppdaterad: 2026-11-16 | 1038 ord)*
+- [Översättning av vigselbevis till finska](https://www.oversattning.se/oversattning-av-vigselbevis-till-finska/) *(Uppdaterad: 2026-11-06 | 1084 ord)*
+- [Översättning av pass och ID-kort till finska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-finska/) *(Uppdaterad: 2026-10-29 | 1082 ord)*
+- [Vilka språk talar man i Finland?](https://www.oversattning.se/vilka-sprak-talar-man-i-finland/) *(Uppdaterad: 2025-09-19 | 1283 ord)*
+- [Nytt lyft för Sveriges minoritetsspråk](https://www.oversattning.se/nytt-lyft-for-sveriges-minoritetssprak/) *(Uppdaterad: 2025-09-18 | 707 ord)*
+- [10 intressanta fakta om det finska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-finska-spraket/) *(Uppdaterad: 2025-09-18 | 1239 ord)*
+- [Är finska svårt att lära sig?](https://www.oversattning.se/ar-finska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-18 | 1005 ord)*
+- [Hur du säger hej på finska: En grundlig guide till Finlands hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-finska-en-grundlig-guide-till-finlands-halsningskultur/) *(Uppdaterad: 2025-09-18 | 1046 ord)*
+- [Finska ord och fraser som är bra att kunna](https://www.oversattning.se/finska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-18 | 1561 ord)*
+- [Översättning från svenska till finska](https://www.oversattning.se/oversattning-fran-svenska-till-finska/) *(Uppdaterad: 2025-09-10 | 984 ord)*
+- [Översättning från finska till svenska](https://www.oversattning.se/oversattning-fran-finska-till-svenska/) *(Uppdaterad: 2025-09-10 | 988 ord)*
+- [Översättning från finska till engelska](https://www.oversattning.se/oversattning-fran-finska-till-engelska/) *(Uppdaterad: 2025-09-10 | 917 ord)*
+- [Översättning från engelska till finska](https://www.oversattning.se/oversattning-fran-engelska-till-finska/) *(Uppdaterad: 2025-09-09 | 1296 ord)*
 
 ### Lettiska (15 artiklar)
 
@@ -1896,60 +1952,6 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Översättning från svenska till bosniska](https://www.oversattning.se/oversattning-fran-svenska-till-bosniska/) *(Uppdaterad: 2025-09-10 | 976 ord)*
 - [Översättning från engelska till bosniska](https://www.oversattning.se/oversattning-fran-engelska-till-bosniska/) *(Uppdaterad: 2025-09-09 | 1090 ord)*
 - [Översättning från bosniska till engelska](https://www.oversattning.se/oversattning-fran-bosniska-till-engelska/) *(Uppdaterad: 2025-09-09 | 953 ord)*
-
-### Danska (15 artiklar)
-
-- [Översättning av födelsebevis till danska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-danska/) *(Uppdaterad: 2026-11-25 | 1131 ord)*
-- [Översättning av registerutdrag till danska](https://www.oversattning.se/oversattning-av-registerutdrag-till-danska/) *(Uppdaterad: 2026-11-17 | 1101 ord)*
-- [Översättning av vigselbevis till danska](https://www.oversattning.se/oversattning-av-vigselbevis-till-danska/) *(Uppdaterad: 2026-11-06 | 1131 ord)*
-- [Översättning av pass och ID-kort till danska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-danska/) *(Uppdaterad: 2026-10-30 | 1130 ord)*
-- [Danska - Professionell översättning till och från danska](https://www.oversattning.se/danska-oversattning-till-och-fran-danska/) *(Uppdaterad: 2025-09-18 | 1172 ord)*
-- [Vilka språk talar man i Danmark?](https://www.oversattning.se/vilka-sprak-talar-man-i-danmark/) *(Uppdaterad: 2025-09-18 | 1262 ord)*
-- [10 intressanta fakta om det danska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-danska-spraket/) *(Uppdaterad: 2025-09-18 | 1632 ord)*
-- [Är danska svårt att lära sig?](https://www.oversattning.se/ar-danska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-18 | 928 ord)*
-- [Översättning av personbevis till danska](https://www.oversattning.se/oversattning-av-personbevis-till-danska/) *(Uppdaterad: 2025-09-18 | 870 ord)*
-- [Hur du säger hej på danska: En fullständig guide till Danmarks vänliga hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-danska-en-fullstandig-guide-till-danmarks-vanliga-halsningskultur/) *(Uppdaterad: 2025-09-17 | 1005 ord)*
-- [Danska ord och fraser som är bra att kunna](https://www.oversattning.se/danska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-17 | 1739 ord)*
-- [Översättning från svenska till danska](https://www.oversattning.se/oversattning-fran-svenska-till-danska/) *(Uppdaterad: 2025-09-10 | 991 ord)*
-- [Översättning från engelska till danska](https://www.oversattning.se/oversattning-fran-engelska-till-danska/) *(Uppdaterad: 2025-09-09 | 1172 ord)*
-- [Översättning från danska till svenska](https://www.oversattning.se/oversattning-fran-danska-till-svenska/) *(Uppdaterad: 2025-09-09 | 1037 ord)*
-- [Översättning från danska till engelska](https://www.oversattning.se/oversattning-fran-danska-till-engelska/) *(Uppdaterad: 2025-09-09 | 1105 ord)*
-
-### Estniska (15 artiklar)
-
-- [Översättning av födelsebevis till estniska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-estniska/) *(Uppdaterad: 2026-11-23 | 1066 ord)*
-- [Översättning av registerutdrag till estniska](https://www.oversattning.se/oversattning-av-registerutdrag-till-estniska/) *(Uppdaterad: 2026-11-16 | 1073 ord)*
-- [Översättning av vigselbevis till estniska](https://www.oversattning.se/oversattning-av-vigselbevis-till-estniska/) *(Uppdaterad: 2026-11-06 | 1133 ord)*
-- [Översättning av pass och ID-kort till estniska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-estniska/) *(Uppdaterad: 2026-10-29 | 1087 ord)*
-- [Estniska - Professionell översättning till och från estniska](https://www.oversattning.se/estniska-oversattning-till-och-fran-estniska/) *(Uppdaterad: 2025-09-18 | 942 ord)*
-- [Vilka språk talar man i Estland?](https://www.oversattning.se/vilka-sprak-talar-man-i-estland/) *(Uppdaterad: 2025-09-18 | 1233 ord)*
-- [10 intressanta fakta om det estniska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-estniska-spraket/) *(Uppdaterad: 2025-09-18 | 1612 ord)*
-- [Är estniska svårt att lära sig?](https://www.oversattning.se/ar-estniska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-18 | 898 ord)*
-- [Översättning av personbevis till estniska](https://www.oversattning.se/oversattning-av-personbevis-till-estniska/) *(Uppdaterad: 2025-09-18 | 802 ord)*
-- [Hur du säger hej på estniska: En komplett guide till Estlands vänliga hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-estniska-en-komplett-guide-till-estlands-vanliga-halsningskultur/) *(Uppdaterad: 2025-09-18 | 1108 ord)*
-- [Estniska ord och fraser som är bra att kunna](https://www.oversattning.se/estniska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-18 | 2556 ord)*
-- [Översättning från svenska till estniska](https://www.oversattning.se/oversattning-fran-svenska-till-estniska/) *(Uppdaterad: 2025-09-10 | 999 ord)*
-- [Översättning från estniska till svenska](https://www.oversattning.se/oversattning-fran-estniska-till-svenska/) *(Uppdaterad: 2025-09-10 | 757 ord)*
-- [Översättning från estniska till engelska](https://www.oversattning.se/oversattning-fran-estniska-till-engelska/) *(Uppdaterad: 2025-09-10 | 1026 ord)*
-- [Översättning från engelska till estniska](https://www.oversattning.se/oversattning-fran-engelska-till-estniska/) *(Uppdaterad: 2025-09-09 | 1227 ord)*
-
-### Finska (15 artiklar)
-
-- [Översättning av födelsebevis till finska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-finska/) *(Uppdaterad: 2026-11-23 | 1072 ord)*
-- [Översättning av registerutdrag till finska](https://www.oversattning.se/oversattning-av-registerutdrag-till-finska/) *(Uppdaterad: 2026-11-16 | 1038 ord)*
-- [Översättning av vigselbevis till finska](https://www.oversattning.se/oversattning-av-vigselbevis-till-finska/) *(Uppdaterad: 2026-11-06 | 1084 ord)*
-- [Översättning av pass och ID-kort till finska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-finska/) *(Uppdaterad: 2026-10-29 | 1082 ord)*
-- [Vilka språk talar man i Finland?](https://www.oversattning.se/vilka-sprak-talar-man-i-finland/) *(Uppdaterad: 2025-09-19 | 1283 ord)*
-- [Nytt lyft för Sveriges minoritetsspråk](https://www.oversattning.se/nytt-lyft-for-sveriges-minoritetssprak/) *(Uppdaterad: 2025-09-18 | 707 ord)*
-- [10 intressanta fakta om det finska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-finska-spraket/) *(Uppdaterad: 2025-09-18 | 1239 ord)*
-- [Är finska svårt att lära sig?](https://www.oversattning.se/ar-finska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-18 | 1005 ord)*
-- [Översättning av personbevis till finska](https://www.oversattning.se/oversattning-av-personbevis-till-finska/) *(Uppdaterad: 2025-09-18 | 801 ord)*
-- [Hur du säger hej på finska: En grundlig guide till Finlands hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-finska-en-grundlig-guide-till-finlands-halsningskultur/) *(Uppdaterad: 2025-09-18 | 1046 ord)*
-- [Finska ord och fraser som är bra att kunna](https://www.oversattning.se/finska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-18 | 1561 ord)*
-- [Översättning från svenska till finska](https://www.oversattning.se/oversattning-fran-svenska-till-finska/) *(Uppdaterad: 2025-09-10 | 984 ord)*
-- [Översättning från finska till svenska](https://www.oversattning.se/oversattning-fran-finska-till-svenska/) *(Uppdaterad: 2025-09-10 | 988 ord)*
-- [Översättning från finska till engelska](https://www.oversattning.se/oversattning-fran-finska-till-engelska/) *(Uppdaterad: 2025-09-10 | 917 ord)*
-- [Översättning från engelska till finska](https://www.oversattning.se/oversattning-fran-engelska-till-finska/) *(Uppdaterad: 2025-09-09 | 1296 ord)*
 
 ### Maskinöversättning (15 artiklar)
 
