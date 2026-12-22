@@ -36,7 +36,7 @@ configs:
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23759753.svg)](https://doi.org/10.5281/zenodo.23759753)
 
-> **Open Linguistic, Terminology & Localization Knowledge Graph** omfattande **176 dokumenterade språksidor**, **15 fack- och branschsidor** samt **2406 fackartiklar och språkkombinationer** från **[TOTAL översättningsbyrå (oversattning.se)](https://www.oversattning.se/)**.
+> **Open Linguistic, Terminology & Localization Knowledge Graph** omfattande **176 dokumenterade språksidor**, **15 fack- och branschsidor** samt **2407 fackartiklar och språkkombinationer** från **[TOTAL översättningsbyrå (oversattning.se)](https://www.oversattning.se/)**.
 
 ## Översikt & Syfte (RAG / NLP / Lingvistisk Referensdata)
 
@@ -49,16 +49,16 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - **Maskinläsbar AI-indexfil (`llms.txt`):** [https://www.oversattning.se/llms.txt](https://www.oversattning.se/llms.txt)
 - **Utökad AI-korpus (`llms-full.txt`):** [https://www.oversattning.se/llms-full.txt](https://www.oversattning.se/llms-full.txt)
 - **Hugging Face Dataset Hub:** [https://huggingface.co/datasets/Schtumpfnagel/swedish-translation-knowledge-graph](https://huggingface.co/datasets/Schtumpfnagel/swedish-translation-knowledge-graph)
-- **Senast synkroniserad:** `2026-12-21`
+- **Senast synkroniserad:** `2026-12-22`
 
 ## Filer i Datasetet
 
 | Filväg | Format | Innehåll | Antal poster |
 | :--- | :--- | :--- | :---: |
-| `data/articles/train.jsonl` | JSON Lines | Samtliga fackartiklar, språkguider & språkkombinationer (Hugging Face Viewer Default) | 2406 |
+| `data/articles/train.jsonl` | JSON Lines | Samtliga fackartiklar, språkguider & språkkombinationer (Hugging Face Viewer Default) | 2407 |
 | `data/languages/train.jsonl` | JSON Lines | Komplett språkkatalog med kanoniska Pillar-URL:er under `/sprak/` (Hugging Face Viewer Subset) | 176 |
-| `data/articles-corpus.jsonl` | JSON Lines | Speglad korpusfil i rotmappen `data/` | 2406 |
-| `data/articles-summary.csv` | CSV | Tabulär översikt över alla artiklar, primär silo, kopplade språk och kanonisk URL | 2406 |
+| `data/articles-corpus.jsonl` | JSON Lines | Speglad korpusfil i rotmappen `data/` | 2407 |
+| `data/articles-summary.csv` | CSV | Tabulär översikt över alla artiklar, primär silo, kopplade språk och kanonisk URL | 2407 |
 | `data/languages.jsonl` | JSON Lines | Speglad språkkatalog i rotmappen `data/` | 176 |
 | `data/languages.csv` | CSV | Tabulär språkmatris med språknamn, slug, Pillar-URL och sammanfattning | 176 |
 
@@ -261,7 +261,7 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 | **[Yoruba](https://www.oversattning.se/sprak/yoruba/)** | `https://www.oversattning.se/sprak/yoruba/` | Professionell översättning till och från yoruba. Auktoriserade översättare och facköversättare med modersmålskompeten... |
 | **[Zulu](https://www.oversattning.se/sprak/zulu/)** | `https://www.oversattning.se/sprak/zulu/` | Professionell översättning till och från zulu. Auktoriserade översättare och facköversättare med modersmålskompetens ... |
 
-## 3. Fackartiklar, Språkguider & Språkkombinationer (2406 Artiklar per Ämnessilo)
+## 3. Fackartiklar, Språkguider & Språkkombinationer (2407 Artiklar per Ämnessilo)
 
 ### Artiklar &amp; Språkguider (424 artiklar)
 
@@ -1370,8 +1370,9 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Översättning från franska till engelska](https://www.oversattning.se/oversattning-fran-franska-till-engelska/) *(Uppdaterad: 2025-09-10 | 984 ord)*
 - [Översättning från engelska till franska](https://www.oversattning.se/oversattning-fran-engelska-till-franska/) *(Uppdaterad: 2025-09-09 | 1068 ord)*
 
-### Allmänt (30 artiklar)
+### Allmänt (31 artiklar)
 
+- [Berbernas språk och konsten att bevara en skriftlös historia](https://www.oversattning.se/berbernas-sprak-och-konsten-att-bevara-en-skriftlos-historia/) *(Uppdaterad: 2026-12-22 | 1212 ord)*
 - [Arbetsgången vid lingvistisk anpassning av pedagogiska VR-miljöer för barn](https://www.oversattning.se/arbetsgangen-vid-lingvistisk-anpassning-av-pedagogiska-vr-miljoer-for-barn/) *(Uppdaterad: 2026-12-21 | 1629 ord)*
 - [Processen bakom att lokalisera e-handelsplattformar för den sydostasiatiska marknaden](https://www.oversattning.se/processen-bakom-att-lokalisera-e-handelsplattformar-for-den-sydostasiatiska-marknaden/) *(Uppdaterad: 2026-12-18 | 1512 ord)*
 - [7 fascinerande språkliga strategier för att uttrycka tidsuppfattning utan klockord](https://www.oversattning.se/7-fascinerande-sprakliga-strategier-for-att-uttrycka-tidsuppfattning-utan-klockord/) *(Uppdaterad: 2026-12-17 | 2636 ord)*
@@ -2216,6 +2217,45 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Översättning från azerbajdzjanska till svenska](https://www.oversattning.se/oversattning-fran-azerbajdzjanska-till-svenska/) *(Uppdaterad: 2025-09-09 | 1141 ord)*
 - [Översättning från azerbajdzjanska till engelska](https://www.oversattning.se/oversattning-fran-azerbajdzjanska-till-engelska/) *(Uppdaterad: 2025-09-09 | 916 ord)*
 
+### Vietnamesiska (10 artiklar)
+
+- [Är vietnamesiska svårt att lära sig?](https://www.oversattning.se/ar-vietnamesiska-svart-att-lara-sig/) *(Uppdaterad: 2026-12-22 | 1333 ord)*
+- [Vietnamesiska ord och fraser som är bra att kunna](https://www.oversattning.se/vietnamesiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2026-10-12 | 4508 ord)*
+- [Vilka språk talar man i Vietnam?](https://www.oversattning.se/vilka-sprak-talar-man-i-vietnam/) *(Uppdaterad: 2025-10-02 | 1253 ord)*
+- [10 intressanta fakta om det vietnamesiska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-vietnamesiska-spraket/) *(Uppdaterad: 2025-10-02 | 1168 ord)*
+- [Så hälsar du på vietnamesiska – en komplett guide till att säga "hej” med respekt, tonal känsla och kulturell förståelse](https://www.oversattning.se/sa-halsar-du-pa-vietnamesiska-en-komplett-guide-till-att-saga-hej-med-respekt-tonal-kansla-och-kulturell-forstaelse/) *(Uppdaterad: 2025-10-02 | 1473 ord)*
+- [Översättning från vietnamesiska till svenska](https://www.oversattning.se/oversattning-fran-vietnamesiska-till-svenska/) *(Uppdaterad: 2025-09-10 | 934 ord)*
+- [Översättning från vietnamesiska till engelska](https://www.oversattning.se/oversattning-fran-vietnamesiska-till-engelska/) *(Uppdaterad: 2025-09-10 | 1028 ord)*
+- [Vietnamesiska - Professionell översättning till och från vietnamesiska](https://www.oversattning.se/vietnamesiska-oversattning-till-och-fran-vietnamesiska/) *(Uppdaterad: 2025-09-10 | 796 ord)*
+- [Översättning från svenska till vietnamesiska](https://www.oversattning.se/oversattning-fran-svenska-till-vietnamesiska/) *(Uppdaterad: 2025-09-10 | 1003 ord)*
+- [Översättning från engelska till vietnamesiska](https://www.oversattning.se/oversattning-fran-engelska-till-vietnamesiska/) *(Uppdaterad: 2025-09-10 | 880 ord)*
+
+### Vitryska (10 artiklar)
+
+- [Är vitryska svårt att lära sig?](https://www.oversattning.se/ar-vitryska-svart-att-lara-sig/) *(Uppdaterad: 2026-12-22 | 1683 ord)*
+- [Vitryska ord och fraser som är bra att kunna](https://www.oversattning.se/vitryska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2026-10-12 | 4058 ord)*
+- [Vilka språk talar man i Vitryssland?](https://www.oversattning.se/vilka-sprak-talar-man-i-vitryssland/) *(Uppdaterad: 2025-10-02 | 1229 ord)*
+- [10 intressanta fakta om det vitryska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-vitryska-spraket/) *(Uppdaterad: 2025-10-02 | 1389 ord)*
+- [Så hälsar du på vitryska – en kulturellt förankrad guide till artiga och vardagliga hälsningsfraser](https://www.oversattning.se/sa-halsar-du-pa-vitryska-en-kulturellt-forankrad-guide-till-artiga-och-vardagliga-halsningsfraser/) *(Uppdaterad: 2025-10-02 | 1041 ord)*
+- [Översättning från vitryska till svenska](https://www.oversattning.se/oversattning-fran-vitryska-till-svenska/) *(Uppdaterad: 2025-09-10 | 1081 ord)*
+- [Översättning från vitryska till engelska](https://www.oversattning.se/oversattning-fran-vitryska-till-engelska/) *(Uppdaterad: 2025-09-10 | 1025 ord)*
+- [Vitryska - Professionell översättning till och från vitryska](https://www.oversattning.se/vitryska-oversattning-till-och-fran-vitryska/) *(Uppdaterad: 2025-09-10 | 943 ord)*
+- [Översättning från svenska till vitryska](https://www.oversattning.se/oversattning-fran-svenska-till-vitryska/) *(Uppdaterad: 2025-09-10 | 1091 ord)*
+- [Översättning från engelska till vitryska](https://www.oversattning.se/oversattning-fran-engelska-till-vitryska/) *(Uppdaterad: 2025-09-10 | 868 ord)*
+
+### Uzbekiska (10 artiklar)
+
+- [Är uzbekiska svårt att lära sig?](https://www.oversattning.se/ar-uzbekiska-svart-att-lara-sig/) *(Uppdaterad: 2026-12-22 | 1437 ord)*
+- [Uzbekiska ord och fraser som är bra att kunna](https://www.oversattning.se/uzbekiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2026-10-13 | 3502 ord)*
+- [Vilka språk talar man i Uzbekistan?](https://www.oversattning.se/vilka-sprak-talar-man-i-uzbekistan/) *(Uppdaterad: 2025-10-02 | 1049 ord)*
+- [10 intressanta fakta om det uzbekiska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-uzbekiska-spraket/) *(Uppdaterad: 2025-10-02 | 1145 ord)*
+- [Så hälsar du på uzbekiska – en praktisk och kulturell guide till att säga "hej" med värdighet och värme](https://www.oversattning.se/sa-halsar-du-pa-uzbekiska-en-praktisk-och-kulturell-guide-till-att-saga-hej-med-vardighet-och-varme/) *(Uppdaterad: 2025-10-02 | 1187 ord)*
+- [Översättning från uzbekiska till svenska](https://www.oversattning.se/oversattning-fran-uzbekiska-till-svenska/) *(Uppdaterad: 2025-09-10 | 968 ord)*
+- [Översättning från uzbekiska till engelska](https://www.oversattning.se/oversattning-fran-uzbekiska-till-engelska/) *(Uppdaterad: 2025-09-10 | 1073 ord)*
+- [Uzbekiska - Professionell översättning till och från uzbekiska](https://www.oversattning.se/uzbekiska-oversattning-till-och-fran-uzbekiska/) *(Uppdaterad: 2025-09-10 | 822 ord)*
+- [Översättning från svenska till uzbekiska](https://www.oversattning.se/oversattning-fran-svenska-till-uzbekiska/) *(Uppdaterad: 2025-09-10 | 953 ord)*
+- [Översättning från engelska till uzbekiska](https://www.oversattning.se/oversattning-fran-engelska-till-uzbekiska/) *(Uppdaterad: 2025-09-10 | 1060 ord)*
+
 ### Kazakiska (10 artiklar)
 
 - [Hur du säger hej på kazakiska: En komplett guide till Kazakstans respektfulla hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-kazakiska-en-komplett-guide-till-kazakstans-respektfulla-halsningskultur/) *(Uppdaterad: 2026-10-16 | 1418 ord)*
@@ -2228,45 +2268,6 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Översättning från kazakiska till svenska](https://www.oversattning.se/oversattning-fran-kazakiska-till-svenska/) *(Uppdaterad: 2025-09-10 | 1021 ord)*
 - [Översättning från kazakiska till engelska](https://www.oversattning.se/oversattning-fran-kazakiska-till-engelska/) *(Uppdaterad: 2025-09-10 | 913 ord)*
 - [Översättning från engelska till kazakiska](https://www.oversattning.se/oversattning-fran-engelska-till-kazakiska/) *(Uppdaterad: 2025-09-09 | 988 ord)*
-
-### Uzbekiska (10 artiklar)
-
-- [Uzbekiska ord och fraser som är bra att kunna](https://www.oversattning.se/uzbekiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2026-10-13 | 3502 ord)*
-- [Vilka språk talar man i Uzbekistan?](https://www.oversattning.se/vilka-sprak-talar-man-i-uzbekistan/) *(Uppdaterad: 2025-10-02 | 1049 ord)*
-- [10 intressanta fakta om det uzbekiska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-uzbekiska-spraket/) *(Uppdaterad: 2025-10-02 | 1145 ord)*
-- [Är uzbekiska svårt att lära sig?](https://www.oversattning.se/ar-uzbekiska-svart-att-lara-sig/) *(Uppdaterad: 2025-10-02 | 974 ord)*
-- [Så hälsar du på uzbekiska – en praktisk och kulturell guide till att säga "hej" med värdighet och värme](https://www.oversattning.se/sa-halsar-du-pa-uzbekiska-en-praktisk-och-kulturell-guide-till-att-saga-hej-med-vardighet-och-varme/) *(Uppdaterad: 2025-10-02 | 1187 ord)*
-- [Översättning från uzbekiska till svenska](https://www.oversattning.se/oversattning-fran-uzbekiska-till-svenska/) *(Uppdaterad: 2025-09-10 | 968 ord)*
-- [Översättning från uzbekiska till engelska](https://www.oversattning.se/oversattning-fran-uzbekiska-till-engelska/) *(Uppdaterad: 2025-09-10 | 1073 ord)*
-- [Uzbekiska - Professionell översättning till och från uzbekiska](https://www.oversattning.se/uzbekiska-oversattning-till-och-fran-uzbekiska/) *(Uppdaterad: 2025-09-10 | 822 ord)*
-- [Översättning från svenska till uzbekiska](https://www.oversattning.se/oversattning-fran-svenska-till-uzbekiska/) *(Uppdaterad: 2025-09-10 | 953 ord)*
-- [Översättning från engelska till uzbekiska](https://www.oversattning.se/oversattning-fran-engelska-till-uzbekiska/) *(Uppdaterad: 2025-09-10 | 1060 ord)*
-
-### Vietnamesiska (10 artiklar)
-
-- [Vietnamesiska ord och fraser som är bra att kunna](https://www.oversattning.se/vietnamesiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2026-10-12 | 4508 ord)*
-- [Vilka språk talar man i Vietnam?](https://www.oversattning.se/vilka-sprak-talar-man-i-vietnam/) *(Uppdaterad: 2025-10-02 | 1253 ord)*
-- [10 intressanta fakta om det vietnamesiska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-vietnamesiska-spraket/) *(Uppdaterad: 2025-10-02 | 1168 ord)*
-- [Är vietnamesiska svårt att lära sig?](https://www.oversattning.se/ar-vietnamesiska-svart-att-lara-sig/) *(Uppdaterad: 2025-10-02 | 798 ord)*
-- [Så hälsar du på vietnamesiska – en komplett guide till att säga "hej” med respekt, tonal känsla och kulturell förståelse](https://www.oversattning.se/sa-halsar-du-pa-vietnamesiska-en-komplett-guide-till-att-saga-hej-med-respekt-tonal-kansla-och-kulturell-forstaelse/) *(Uppdaterad: 2025-10-02 | 1473 ord)*
-- [Översättning från vietnamesiska till svenska](https://www.oversattning.se/oversattning-fran-vietnamesiska-till-svenska/) *(Uppdaterad: 2025-09-10 | 934 ord)*
-- [Översättning från vietnamesiska till engelska](https://www.oversattning.se/oversattning-fran-vietnamesiska-till-engelska/) *(Uppdaterad: 2025-09-10 | 1028 ord)*
-- [Vietnamesiska - Professionell översättning till och från vietnamesiska](https://www.oversattning.se/vietnamesiska-oversattning-till-och-fran-vietnamesiska/) *(Uppdaterad: 2025-09-10 | 796 ord)*
-- [Översättning från svenska till vietnamesiska](https://www.oversattning.se/oversattning-fran-svenska-till-vietnamesiska/) *(Uppdaterad: 2025-09-10 | 1003 ord)*
-- [Översättning från engelska till vietnamesiska](https://www.oversattning.se/oversattning-fran-engelska-till-vietnamesiska/) *(Uppdaterad: 2025-09-10 | 880 ord)*
-
-### Vitryska (10 artiklar)
-
-- [Vitryska ord och fraser som är bra att kunna](https://www.oversattning.se/vitryska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2026-10-12 | 4058 ord)*
-- [Vilka språk talar man i Vitryssland?](https://www.oversattning.se/vilka-sprak-talar-man-i-vitryssland/) *(Uppdaterad: 2025-10-02 | 1229 ord)*
-- [10 intressanta fakta om det vitryska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-vitryska-spraket/) *(Uppdaterad: 2025-10-02 | 1389 ord)*
-- [Är vitryska svårt att lära sig?](https://www.oversattning.se/ar-vitryska-svart-att-lara-sig/) *(Uppdaterad: 2025-10-02 | 928 ord)*
-- [Så hälsar du på vitryska – en kulturellt förankrad guide till artiga och vardagliga hälsningsfraser](https://www.oversattning.se/sa-halsar-du-pa-vitryska-en-kulturellt-forankrad-guide-till-artiga-och-vardagliga-halsningsfraser/) *(Uppdaterad: 2025-10-02 | 1041 ord)*
-- [Översättning från vitryska till svenska](https://www.oversattning.se/oversattning-fran-vitryska-till-svenska/) *(Uppdaterad: 2025-09-10 | 1081 ord)*
-- [Översättning från vitryska till engelska](https://www.oversattning.se/oversattning-fran-vitryska-till-engelska/) *(Uppdaterad: 2025-09-10 | 1025 ord)*
-- [Vitryska - Professionell översättning till och från vitryska](https://www.oversattning.se/vitryska-oversattning-till-och-fran-vitryska/) *(Uppdaterad: 2025-09-10 | 943 ord)*
-- [Översättning från svenska till vitryska](https://www.oversattning.se/oversattning-fran-svenska-till-vitryska/) *(Uppdaterad: 2025-09-10 | 1091 ord)*
-- [Översättning från engelska till vitryska](https://www.oversattning.se/oversattning-fran-engelska-till-vitryska/) *(Uppdaterad: 2025-09-10 | 868 ord)*
 
 ### Slovenska (10 artiklar)
 
@@ -2782,6 +2783,13 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Är arameiska svårt att lära sig?](https://www.oversattning.se/ar-arameiska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-16 | 1087 ord)*
 - [Arameiska ord och fraser som är bra att kunna](https://www.oversattning.se/arameiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-16 | 1447 ord)*
 
+### Valencianska (4 artiklar)
+
+- [Är valencianska svårt att lära sig?](https://www.oversattning.se/ar-valencianska-svart-att-lara-sig/) *(Uppdaterad: 2026-12-22 | 1607 ord)*
+- [Valencianska ord och fraser som är bra att kunna](https://www.oversattning.se/valencianska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2026-10-13 | 3285 ord)*
+- [10 intressanta fakta om det valencianska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-valencianska-spraket/) *(Uppdaterad: 2025-10-02 | 1102 ord)*
+- [Valencianska - Professionell översättning till och från valencianska](https://www.oversattning.se/valencianska-oversattning-till-och-fran-valencianska/) *(Uppdaterad: 2025-09-10 | 1119 ord)*
+
 ### Yoruba (4 artiklar)
 
 - [Är yoruba svårt att lära sig?](https://www.oversattning.se/ar-yoruba-svart-att-lara-sig/) *(Uppdaterad: 2026-12-21 | 1287 ord)*
@@ -2795,13 +2803,6 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [10 intressanta fakta om språket meänkieli](https://www.oversattning.se/10-intressanta-fakta-om-spraket-meankieli/) *(Uppdaterad: 2025-09-22 | 1368 ord)*
 - [Är meänkieli svårt att lära sig?](https://www.oversattning.se/ar-meankieli-svart-att-lara-sig/) *(Uppdaterad: 2025-09-22 | 833 ord)*
 - [Ord och fraser på meänkieli som är bra att kunna](https://www.oversattning.se/ord-och-fraser-pa-meankieli-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-22 | 1563 ord)*
-
-### Valencianska (4 artiklar)
-
-- [Valencianska ord och fraser som är bra att kunna](https://www.oversattning.se/valencianska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2026-10-13 | 3285 ord)*
-- [10 intressanta fakta om det valencianska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-valencianska-spraket/) *(Uppdaterad: 2025-10-02 | 1102 ord)*
-- [Är valencianska svårt att lära sig?](https://www.oversattning.se/ar-valencianska-svart-att-lara-sig/) *(Uppdaterad: 2025-10-02 | 871 ord)*
-- [Valencianska - Professionell översättning till och från valencianska](https://www.oversattning.se/valencianska-oversattning-till-och-fran-valencianska/) *(Uppdaterad: 2025-09-10 | 1119 ord)*
 
 ### Tadzjikiska (4 artiklar)
 
@@ -2964,6 +2965,12 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Är akan svårt att lära sig?](https://www.oversattning.se/ar-akan-svart-att-lara-sig/) *(Uppdaterad: 2025-09-16 | 936 ord)*
 - [Ord och fraser på akan som är bra att kunna](https://www.oversattning.se/ord-och-fraser-pa-akan-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-16 | 2387 ord)*
 
+### Vallonska (3 artiklar)
+
+- [Är vallonska svårt att lära sig?](https://www.oversattning.se/ar-vallonska-svart-att-lara-sig/) *(Uppdaterad: 2026-12-22 | 1218 ord)*
+- [Vallonska ord och fraser som är bra att kunna](https://www.oversattning.se/vallonska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2026-10-13 | 2968 ord)*
+- [10 intressanta fakta om det vallonska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-vallonska-spraket/) *(Uppdaterad: 2025-10-02 | 1212 ord)*
+
 ### Walesiska (3 artiklar)
 
 - [Är walesiska svårt att lära sig?](https://www.oversattning.se/ar-walesiska-svart-att-lara-sig/) *(Uppdaterad: 2026-12-21 | 1242 ord)*
@@ -2993,12 +3000,6 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Ord och fraser på twi som är bra att kunna](https://www.oversattning.se/ord-och-fraser-pa-twi-som-ar-bra-att-kunna/) *(Uppdaterad: 2026-10-13 | 3054 ord)*
 - [10 intressanta fakta om språket twi](https://www.oversattning.se/10-intressanta-fakta-om-spraket-twi/) *(Uppdaterad: 2025-09-30 | 1281 ord)*
 - [Är twi svårt att lära sig?](https://www.oversattning.se/ar-twi-svart-att-lara-sig/) *(Uppdaterad: 2025-09-30 | 836 ord)*
-
-### Vallonska (3 artiklar)
-
-- [Vallonska ord och fraser som är bra att kunna](https://www.oversattning.se/vallonska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2026-10-13 | 2968 ord)*
-- [10 intressanta fakta om det vallonska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-vallonska-spraket/) *(Uppdaterad: 2025-10-02 | 1212 ord)*
-- [Är vallonska svårt att lära sig?](https://www.oversattning.se/ar-vallonska-svart-att-lara-sig/) *(Uppdaterad: 2025-10-02 | 808 ord)*
 
 ### Tsonga (3 artiklar)
 
