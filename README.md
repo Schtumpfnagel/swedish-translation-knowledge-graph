@@ -36,7 +36,7 @@ configs:
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23759753.svg)](https://doi.org/10.5281/zenodo.23759753)
 
-> **Open Linguistic, Terminology & Localization Knowledge Graph** omfattande **176 dokumenterade språksidor**, **15 fack- och branschsidor** samt **2409 fackartiklar och språkkombinationer** från **[TOTAL översättningsbyrå (oversattning.se)](https://www.oversattning.se/)**.
+> **Open Linguistic, Terminology & Localization Knowledge Graph** omfattande **176 dokumenterade språksidor**, **15 fack- och branschsidor** samt **2410 fackartiklar och språkkombinationer** från **[TOTAL översättningsbyrå (oversattning.se)](https://www.oversattning.se/)**.
 
 ## Översikt & Syfte (RAG / NLP / Lingvistisk Referensdata)
 
@@ -49,16 +49,16 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - **Maskinläsbar AI-indexfil (`llms.txt`):** [https://www.oversattning.se/llms.txt](https://www.oversattning.se/llms.txt)
 - **Utökad AI-korpus (`llms-full.txt`):** [https://www.oversattning.se/llms-full.txt](https://www.oversattning.se/llms-full.txt)
 - **Hugging Face Dataset Hub:** [https://huggingface.co/datasets/Schtumpfnagel/swedish-translation-knowledge-graph](https://huggingface.co/datasets/Schtumpfnagel/swedish-translation-knowledge-graph)
-- **Senast synkroniserad:** `2026-12-24`
+- **Senast synkroniserad:** `2026-12-25`
 
 ## Filer i Datasetet
 
 | Filväg | Format | Innehåll | Antal poster |
 | :--- | :--- | :--- | :---: |
-| `data/articles/train.jsonl` | JSON Lines | Samtliga fackartiklar, språkguider & språkkombinationer (Hugging Face Viewer Default) | 2409 |
+| `data/articles/train.jsonl` | JSON Lines | Samtliga fackartiklar, språkguider & språkkombinationer (Hugging Face Viewer Default) | 2410 |
 | `data/languages/train.jsonl` | JSON Lines | Komplett språkkatalog med kanoniska Pillar-URL:er under `/sprak/` (Hugging Face Viewer Subset) | 176 |
-| `data/articles-corpus.jsonl` | JSON Lines | Speglad korpusfil i rotmappen `data/` | 2409 |
-| `data/articles-summary.csv` | CSV | Tabulär översikt över alla artiklar, primär silo, kopplade språk och kanonisk URL | 2409 |
+| `data/articles-corpus.jsonl` | JSON Lines | Speglad korpusfil i rotmappen `data/` | 2410 |
+| `data/articles-summary.csv` | CSV | Tabulär översikt över alla artiklar, primär silo, kopplade språk och kanonisk URL | 2410 |
 | `data/languages.jsonl` | JSON Lines | Speglad språkkatalog i rotmappen `data/` | 176 |
 | `data/languages.csv` | CSV | Tabulär språkmatris med språknamn, slug, Pillar-URL och sammanfattning | 176 |
 
@@ -261,7 +261,7 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 | **[Yoruba](https://www.oversattning.se/sprak/yoruba/)** | `https://www.oversattning.se/sprak/yoruba/` | Professionell översättning till och från yoruba. Auktoriserade översättare och facköversättare med modersmålskompeten... |
 | **[Zulu](https://www.oversattning.se/sprak/zulu/)** | `https://www.oversattning.se/sprak/zulu/` | Professionell översättning till och från zulu. Auktoriserade översättare och facköversättare med modersmålskompetens ... |
 
-## 3. Fackartiklar, Språkguider & Språkkombinationer (2409 Artiklar per Ämnessilo)
+## 3. Fackartiklar, Språkguider & Språkkombinationer (2410 Artiklar per Ämnessilo)
 
 ### Artiklar &amp; Språkguider (424 artiklar)
 
@@ -1370,8 +1370,9 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Översättning från franska till engelska](https://www.oversattning.se/oversattning-fran-franska-till-engelska/) *(Uppdaterad: 2025-09-10 | 984 ord)*
 - [Översättning från engelska till franska](https://www.oversattning.se/oversattning-fran-engelska-till-franska/) *(Uppdaterad: 2025-09-09 | 1068 ord)*
 
-### Allmänt (33 artiklar)
+### Allmänt (34 artiklar)
 
+- [Hur påverkar egentligen avsaknaden av grammatisk tid vår syn på sparande?](https://www.oversattning.se/hur-paverkar-egentligen-avsaknaden-av-grammatisk-tid-var-syn-pa-sparande/) *(Uppdaterad: 2026-12-25 | 1257 ord)*
 - [Konsten att översätta dofter och smaker för den globala parfymindustrin](https://www.oversattning.se/konsten-att-oversatta-dofter-och-smaker-for-den-globala-parfymindustrin/) *(Uppdaterad: 2026-12-24 | 1278 ord)*
 - [12 unika drag i maltesiskan som förenar arabisk struktur med latinskt ordförråd](https://www.oversattning.se/12-unika-drag-i-maltesiskan-som-forenar-arabisk-struktur-med-latinskt-ordforrad/) *(Uppdaterad: 2026-12-23 | 2254 ord)*
 - [Berbernas språk och konsten att bevara en skriftlös historia](https://www.oversattning.se/berbernas-sprak-och-konsten-att-bevara-en-skriftlos-historia/) *(Uppdaterad: 2026-12-22 | 1212 ord)*
@@ -1760,6 +1761,24 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Översättning från polska till engelska](https://www.oversattning.se/oversattning-fran-polska-till-engelska/) *(Uppdaterad: 2025-09-10 | 985 ord)*
 - [Översättning från engelska till polska](https://www.oversattning.se/oversattning-fran-engelska-till-polska/) *(Uppdaterad: 2025-09-09 | 1032 ord)*
 
+### Tjeckiska (15 artiklar)
+
+- [Är tjeckiska svårt att lära sig?](https://www.oversattning.se/ar-tjeckiska-svart-att-lara-sig/) *(Uppdaterad: 2026-12-25 | 1714 ord)*
+- [Översättning av personbevis till tjeckiska](https://www.oversattning.se/oversattning-av-personbevis-till-tjeckiska/) *(Uppdaterad: 2026-12-04 | 1184 ord)*
+- [Översättning av födelsebevis till tjeckiska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-tjeckiska/) *(Uppdaterad: 2026-11-26 | 1146 ord)*
+- [Översättning av registerutdrag till tjeckiska](https://www.oversattning.se/oversattning-av-registerutdrag-till-tjeckiska/) *(Uppdaterad: 2026-11-16 | 1432 ord)*
+- [Översättning av vigselbevis till tjeckiska](https://www.oversattning.se/oversattning-av-vigselbevis-till-tjeckiska/) *(Uppdaterad: 2026-11-06 | 1181 ord)*
+- [Översättning av pass och ID-kort till tjeckiska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-tjeckiska/) *(Uppdaterad: 2026-10-30 | 1414 ord)*
+- [Tjeckiska ord och fraser som är bra att kunna](https://www.oversattning.se/tjeckiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2026-10-13 | 3575 ord)*
+- [Tjeckiska - Professionell översättning till och från tjeckiska](https://www.oversattning.se/tjeckiska-professionell-oversattning-till-och-fran-tjeckiska/) *(Uppdaterad: 2025-09-30 | 832 ord)*
+- [Vilka språk talar man i Tjeckien?](https://www.oversattning.se/vilka-sprak-talar-man-i-tjeckien/) *(Uppdaterad: 2025-09-30 | 1048 ord)*
+- [10 intressanta fakta om det tjeckiska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-tjeckiska-spraket/) *(Uppdaterad: 2025-09-30 | 1204 ord)*
+- [Så hälsar du på tjeckiska – lär dig säga "hej" med rätt ton, artighet och känsla](https://www.oversattning.se/sa-halsar-du-pa-tjeckiska-lar-dig-saga-hej-med-ratt-ton-artighet-och-kansla/) *(Uppdaterad: 2025-09-30 | 1278 ord)*
+- [Översättning från tjeckiska till svenska](https://www.oversattning.se/oversattning-fran-tjeckiska-till-svenska/) *(Uppdaterad: 2025-09-10 | 994 ord)*
+- [Översättning från tjeckiska till engelska](https://www.oversattning.se/oversattning-fran-tjeckiska-till-engelska/) *(Uppdaterad: 2025-09-10 | 1094 ord)*
+- [Översättning från svenska till tjeckiska](https://www.oversattning.se/oversattning-fran-svenska-till-tjeckiska/) *(Uppdaterad: 2025-09-10 | 1023 ord)*
+- [Översättning från engelska till tjeckiska](https://www.oversattning.se/oversattning-fran-engelska-till-tjeckiska/) *(Uppdaterad: 2025-09-10 | 1019 ord)*
+
 ### Turkiska (15 artiklar)
 
 - [Är turkiska svårt att lära sig?](https://www.oversattning.se/ar-turkiska-svart-att-lara-sig/) *(Uppdaterad: 2026-12-24 | 1516 ord)*
@@ -1940,24 +1959,6 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Översättning från somaliska till engelska](https://www.oversattning.se/oversattning-fran-somaliska-till-engelska/) *(Uppdaterad: 2025-09-10 | 839 ord)*
 - [Översättning från engelska till somaliska](https://www.oversattning.se/oversattning-fran-engelska-till-somaliska/) *(Uppdaterad: 2025-09-09 | 1037 ord)*
 
-### Tjeckiska (15 artiklar)
-
-- [Översättning av personbevis till tjeckiska](https://www.oversattning.se/oversattning-av-personbevis-till-tjeckiska/) *(Uppdaterad: 2026-12-04 | 1184 ord)*
-- [Översättning av födelsebevis till tjeckiska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-tjeckiska/) *(Uppdaterad: 2026-11-26 | 1146 ord)*
-- [Översättning av registerutdrag till tjeckiska](https://www.oversattning.se/oversattning-av-registerutdrag-till-tjeckiska/) *(Uppdaterad: 2026-11-16 | 1432 ord)*
-- [Översättning av vigselbevis till tjeckiska](https://www.oversattning.se/oversattning-av-vigselbevis-till-tjeckiska/) *(Uppdaterad: 2026-11-06 | 1181 ord)*
-- [Översättning av pass och ID-kort till tjeckiska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-tjeckiska/) *(Uppdaterad: 2026-10-30 | 1414 ord)*
-- [Tjeckiska ord och fraser som är bra att kunna](https://www.oversattning.se/tjeckiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2026-10-13 | 3575 ord)*
-- [Tjeckiska - Professionell översättning till och från tjeckiska](https://www.oversattning.se/tjeckiska-professionell-oversattning-till-och-fran-tjeckiska/) *(Uppdaterad: 2025-09-30 | 832 ord)*
-- [Vilka språk talar man i Tjeckien?](https://www.oversattning.se/vilka-sprak-talar-man-i-tjeckien/) *(Uppdaterad: 2025-09-30 | 1048 ord)*
-- [10 intressanta fakta om det tjeckiska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-tjeckiska-spraket/) *(Uppdaterad: 2025-09-30 | 1204 ord)*
-- [Är tjeckiska svårt att lära sig?](https://www.oversattning.se/ar-tjeckiska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-30 | 983 ord)*
-- [Så hälsar du på tjeckiska – lär dig säga "hej" med rätt ton, artighet och känsla](https://www.oversattning.se/sa-halsar-du-pa-tjeckiska-lar-dig-saga-hej-med-ratt-ton-artighet-och-kansla/) *(Uppdaterad: 2025-09-30 | 1278 ord)*
-- [Översättning från tjeckiska till svenska](https://www.oversattning.se/oversattning-fran-tjeckiska-till-svenska/) *(Uppdaterad: 2025-09-10 | 994 ord)*
-- [Översättning från tjeckiska till engelska](https://www.oversattning.se/oversattning-fran-tjeckiska-till-engelska/) *(Uppdaterad: 2025-09-10 | 1094 ord)*
-- [Översättning från svenska till tjeckiska](https://www.oversattning.se/oversattning-fran-svenska-till-tjeckiska/) *(Uppdaterad: 2025-09-10 | 1023 ord)*
-- [Översättning från engelska till tjeckiska](https://www.oversattning.se/oversattning-fran-engelska-till-tjeckiska/) *(Uppdaterad: 2025-09-10 | 1019 ord)*
-
 ### Maskinöversättning (15 artiklar)
 
 - [Vetenskapsmännen som knäckte Google Översätt för valsång](https://www.oversattning.se/vetenskapsmannen-som-knackte-google-oversatt-for-valsang/) *(Uppdaterad: 2025-09-09 | 2043 ord)*
@@ -2027,6 +2028,22 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Översättning från engelska till khmer](https://www.oversattning.se/oversattning-fran-engelska-till-khmer/) *(Uppdaterad: 2025-09-09 | 1045 ord)*
 - [Översättning från engelska till kambodjanska](https://www.oversattning.se/oversattning-fran-engelska-till-kambodjanska/) *(Uppdaterad: 2025-09-09 | 964 ord)*
 
+### Thailändska (13 artiklar)
+
+- [Är thailändska svårt att lära sig?](https://www.oversattning.se/ar-thailandska-svart-att-lara-sig/) *(Uppdaterad: 2026-12-25 | 1447 ord)*
+- [Thailändska ord och fraser som är bra att kunna](https://www.oversattning.se/thailandska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2026-10-14 | 1512 ord)*
+- [Thailändska - Professionell översättning till och från thai](https://www.oversattning.se/thailandska-oversattning-till-och-fran-thai/) *(Uppdaterad: 2025-09-29 | 731 ord)*
+- [Vilka språk talar man i Thailand?](https://www.oversattning.se/vilka-sprak-talar-man-i-thailand/) *(Uppdaterad: 2025-09-28 | 1048 ord)*
+- [Google översätter webben till thai](https://www.oversattning.se/google-oversatter-webben-till-thai/) *(Uppdaterad: 2025-09-28 | 723 ord)*
+- [10 intressanta fakta om det thailändska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-thailandska-spraket/) *(Uppdaterad: 2025-09-28 | 1139 ord)*
+- [Så hälsar du på thailändska – lär dig säga "hej" med respekt, leende och kulturell fingertoppskänsla](https://www.oversattning.se/sa-halsar-du-pa-thailandska-lar-dig-saga-hej-med-respekt-leende-och-kulturell-fingertoppskansla/) *(Uppdaterad: 2025-09-28 | 1287 ord)*
+- [Översättning från thailändska till svenska](https://www.oversattning.se/oversattning-fran-thailandska-till-svenska/) *(Uppdaterad: 2025-09-10 | 1051 ord)*
+- [Översättning från thailändska till engelska](https://www.oversattning.se/oversattning-fran-thailandska-till-engelska/) *(Uppdaterad: 2025-09-10 | 1186 ord)*
+- [Översättning från thai till svenska](https://www.oversattning.se/oversattning-fran-thai-till-svenska/) *(Uppdaterad: 2025-09-10 | 986 ord)*
+- [Översättning från thai till engelska](https://www.oversattning.se/oversattning-fran-thai-till-engelska/) *(Uppdaterad: 2025-09-10 | 1113 ord)*
+- [Översättning från svenska till thailändska](https://www.oversattning.se/oversattning-fran-svenska-till-thailandska/) *(Uppdaterad: 2025-09-10 | 1082 ord)*
+- [Översättning från engelska till thailändska](https://www.oversattning.se/oversattning-fran-engelska-till-thailandska/) *(Uppdaterad: 2025-09-09 | 1036 ord)*
+
 ### Kurdiska (13 artiklar)
 
 - [Översättning av personbevis till sorani](https://www.oversattning.se/oversattning-av-personbevis-till-sorani/) *(Uppdaterad: 2026-12-11 | 1089 ord)*
@@ -2042,22 +2059,6 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Översättning från kurdiska till svenska](https://www.oversattning.se/oversattning-fran-kurdiska-till-svenska/) *(Uppdaterad: 2025-09-10 | 1102 ord)*
 - [Översättning från kurdiska till engelska](https://www.oversattning.se/oversattning-fran-kurdiska-till-engelska/) *(Uppdaterad: 2025-09-10 | 953 ord)*
 - [Översättning från engelska till kurdiska](https://www.oversattning.se/oversattning-fran-engelska-till-kurdiska/) *(Uppdaterad: 2025-09-09 | 1032 ord)*
-
-### Thailändska (13 artiklar)
-
-- [Thailändska ord och fraser som är bra att kunna](https://www.oversattning.se/thailandska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2026-10-14 | 1512 ord)*
-- [Thailändska - Professionell översättning till och från thai](https://www.oversattning.se/thailandska-oversattning-till-och-fran-thai/) *(Uppdaterad: 2025-09-29 | 731 ord)*
-- [Vilka språk talar man i Thailand?](https://www.oversattning.se/vilka-sprak-talar-man-i-thailand/) *(Uppdaterad: 2025-09-28 | 1048 ord)*
-- [Google översätter webben till thai](https://www.oversattning.se/google-oversatter-webben-till-thai/) *(Uppdaterad: 2025-09-28 | 723 ord)*
-- [10 intressanta fakta om det thailändska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-thailandska-spraket/) *(Uppdaterad: 2025-09-28 | 1139 ord)*
-- [Är thailändska svårt att lära sig?](https://www.oversattning.se/ar-thailandska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-28 | 766 ord)*
-- [Så hälsar du på thailändska – lär dig säga "hej" med respekt, leende och kulturell fingertoppskänsla](https://www.oversattning.se/sa-halsar-du-pa-thailandska-lar-dig-saga-hej-med-respekt-leende-och-kulturell-fingertoppskansla/) *(Uppdaterad: 2025-09-28 | 1287 ord)*
-- [Översättning från thailändska till svenska](https://www.oversattning.se/oversattning-fran-thailandska-till-svenska/) *(Uppdaterad: 2025-09-10 | 1051 ord)*
-- [Översättning från thailändska till engelska](https://www.oversattning.se/oversattning-fran-thailandska-till-engelska/) *(Uppdaterad: 2025-09-10 | 1186 ord)*
-- [Översättning från thai till svenska](https://www.oversattning.se/oversattning-fran-thai-till-svenska/) *(Uppdaterad: 2025-09-10 | 986 ord)*
-- [Översättning från thai till engelska](https://www.oversattning.se/oversattning-fran-thai-till-engelska/) *(Uppdaterad: 2025-09-10 | 1113 ord)*
-- [Översättning från svenska till thailändska](https://www.oversattning.se/oversattning-fran-svenska-till-thailandska/) *(Uppdaterad: 2025-09-10 | 1082 ord)*
-- [Översättning från engelska till thailändska](https://www.oversattning.se/oversattning-fran-engelska-till-thailandska/) *(Uppdaterad: 2025-09-09 | 1036 ord)*
 
 ### Amhariska (13 artiklar)
 
@@ -2077,10 +2078,10 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 
 ### Tigrinska (12 artiklar)
 
+- [Är tigrinska svårt att lära sig?](https://www.oversattning.se/ar-tigrinska-svart-att-lara-sig/) *(Uppdaterad: 2026-12-25 | 1524 ord)*
 - [Tigrinska ord och fraser som är bra att kunna](https://www.oversattning.se/tigrinska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2026-10-13 | 2787 ord)*
 - [Tigrinska - Professionell översättning till och från tigrinja](https://www.oversattning.se/tigrinska-oversattning-till-och-fran-tigrinja/) *(Uppdaterad: 2025-09-30 | 701 ord)*
 - [10 intressanta fakta om det tigrinska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-tigrinska-spraket/) *(Uppdaterad: 2025-09-30 | 1229 ord)*
-- [Är tigrinska svårt att lära sig?](https://www.oversattning.se/ar-tigrinska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-30 | 697 ord)*
 - [Så hälsar du på tigrinska – lär dig säga "hej" med stolthet och respekt](https://www.oversattning.se/sa-halsar-du-pa-tigrinska-lar-dig-saga-hej-i-eritreas-sprak-av-stolthet-och-respekt/) *(Uppdaterad: 2025-09-30 | 1339 ord)*
 - [Vilka språk talar man i Eritrea?](https://www.oversattning.se/vilka-sprak-talar-man-i-eritrea/) *(Uppdaterad: 2025-09-16 | 1177 ord)*
 - [Översättning från tigrinska till svenska](https://www.oversattning.se/oversattning-fran-tigrinska-till-svenska/) *(Uppdaterad: 2025-09-10 | 886 ord)*
@@ -2577,6 +2578,22 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Hur du säger hej på katalanska: En komplett guide till Kataloniens stolta hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-katalanska-en-komplett-guide-till-kataloniens-stolta-halsningskultur/) *(Uppdaterad: 2025-09-20 | 1014 ord)*
 - [Katalanska ord och fraser som är bra att kunna](https://www.oversattning.se/katalanska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-20 | 1585 ord)*
 
+### Telugu (5 artiklar)
+
+- [Är telugu svårt att lära sig?](https://www.oversattning.se/ar-telugu-svart-att-lara-sig/) *(Uppdaterad: 2026-12-25 | 1447 ord)*
+- [Ord och fraser på telugu som är bra att kunna](https://www.oversattning.se/ord-och-fraser-pa-telugu-som-ar-bra-att-kunna/) *(Uppdaterad: 2026-10-13 | 1044 ord)*
+- [Telugu - Professionell översättning till och från telugu](https://www.oversattning.se/telugu-oversattning-till-och-fran-telugu/) *(Uppdaterad: 2025-09-28 | 734 ord)*
+- [10 intressanta fakta om språket telugu](https://www.oversattning.se/10-intressanta-fakta-om-spraket-telugu/) *(Uppdaterad: 2025-09-28 | 1299 ord)*
+- [Så hälsar du på telugu – lär dig säga "hej" med respekt och kulturförståelse i södra Indien](https://www.oversattning.se/sa-halsar-du-pa-telugu-lar-dig-saga-hej-med-respekt-och-kulturforstaelse-i-sodra-indien/) *(Uppdaterad: 2025-09-28 | 1044 ord)*
+
+### Tibetanska (5 artiklar)
+
+- [Är tibetanska svårt att lära sig?](https://www.oversattning.se/ar-tibetanska-svart-att-lara-sig/) *(Uppdaterad: 2026-12-25 | 1629 ord)*
+- [Tibetanska ord och fraser som är bra att kunna](https://www.oversattning.se/tibetanska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2026-10-14 | 1613 ord)*
+- [Tibetanska - Professionell översättning till och från tibetanska](https://www.oversattning.se/tibetanska-oversattning-till-och-fran-tibetanska/) *(Uppdaterad: 2025-09-29 | 821 ord)*
+- [10 intressanta fakta om det tibetanska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-tibetanska-spraket/) *(Uppdaterad: 2025-09-29 | 1245 ord)*
+- [Så hälsar du på tibetanska – lär dig säga "hej" med vördnad, värme och kulturell insikt](https://www.oversattning.se/sa-halsar-du-pa-tibetanska-lar-dig-saga-hej-med-vordnad-varme-och-kulturell-insikt/) *(Uppdaterad: 2025-09-29 | 1156 ord)*
+
 ### Uiguriska (5 artiklar)
 
 - [Är uiguriska svårt att lära sig?](https://www.oversattning.se/ar-uiguriska-svart-att-lara-sig/) *(Uppdaterad: 2026-12-23 | 1695 ord)*
@@ -2640,22 +2657,6 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [10 intressanta fakta om språket setswana](https://www.oversattning.se/10-intressanta-fakta-om-spraket-setswana/) *(Uppdaterad: 2025-09-27 | 974 ord)*
 - [Är setswana svårt att lära sig?](https://www.oversattning.se/ar-setswana-svart-att-lara-sig/) *(Uppdaterad: 2025-09-27 | 856 ord)*
 - [Ord och fraser på setswana som är bra att kunna](https://www.oversattning.se/ord-och-fraser-pa-setswana-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-27 | 1315 ord)*
-
-### Tibetanska (5 artiklar)
-
-- [Tibetanska ord och fraser som är bra att kunna](https://www.oversattning.se/tibetanska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2026-10-14 | 1613 ord)*
-- [Tibetanska - Professionell översättning till och från tibetanska](https://www.oversattning.se/tibetanska-oversattning-till-och-fran-tibetanska/) *(Uppdaterad: 2025-09-29 | 821 ord)*
-- [10 intressanta fakta om det tibetanska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-tibetanska-spraket/) *(Uppdaterad: 2025-09-29 | 1245 ord)*
-- [Är tibetanska svårt att lära sig?](https://www.oversattning.se/ar-tibetanska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-29 | 829 ord)*
-- [Så hälsar du på tibetanska – lär dig säga "hej" med vördnad, värme och kulturell insikt](https://www.oversattning.se/sa-halsar-du-pa-tibetanska-lar-dig-saga-hej-med-vordnad-varme-och-kulturell-insikt/) *(Uppdaterad: 2025-09-29 | 1156 ord)*
-
-### Telugu (5 artiklar)
-
-- [Ord och fraser på telugu som är bra att kunna](https://www.oversattning.se/ord-och-fraser-pa-telugu-som-ar-bra-att-kunna/) *(Uppdaterad: 2026-10-13 | 1044 ord)*
-- [Telugu - Professionell översättning till och från telugu](https://www.oversattning.se/telugu-oversattning-till-och-fran-telugu/) *(Uppdaterad: 2025-09-28 | 734 ord)*
-- [10 intressanta fakta om språket telugu](https://www.oversattning.se/10-intressanta-fakta-om-spraket-telugu/) *(Uppdaterad: 2025-09-28 | 1299 ord)*
-- [Är telugu svårt att lära sig?](https://www.oversattning.se/ar-telugu-svart-att-lara-sig/) *(Uppdaterad: 2025-09-28 | 730 ord)*
-- [Så hälsar du på telugu – lär dig säga "hej" med respekt och kulturförståelse i södra Indien](https://www.oversattning.se/sa-halsar-du-pa-telugu-lar-dig-saga-hej-med-respekt-och-kulturforstaelse-i-sodra-indien/) *(Uppdaterad: 2025-09-28 | 1044 ord)*
 
 ### Tatariska (5 artiklar)
 
