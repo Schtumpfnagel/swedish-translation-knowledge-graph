@@ -36,7 +36,7 @@ configs:
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23759753.svg)](https://doi.org/10.5281/zenodo.23759753)
 
-> **Open Linguistic, Terminology & Localization Knowledge Graph** omfattande **176 dokumenterade språksidor**, **15 fack- och branschsidor** samt **2410 fackartiklar och språkkombinationer** från **[TOTAL översättningsbyrå (oversattning.se)](https://www.oversattning.se/)**.
+> **Open Linguistic, Terminology & Localization Knowledge Graph** omfattande **176 dokumenterade språksidor**, **15 fack- och branschsidor** samt **2411 fackartiklar och språkkombinationer** från **[TOTAL översättningsbyrå (oversattning.se)](https://www.oversattning.se/)**.
 
 ## Översikt & Syfte (RAG / NLP / Lingvistisk Referensdata)
 
@@ -49,16 +49,16 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - **Maskinläsbar AI-indexfil (`llms.txt`):** [https://www.oversattning.se/llms.txt](https://www.oversattning.se/llms.txt)
 - **Utökad AI-korpus (`llms-full.txt`):** [https://www.oversattning.se/llms-full.txt](https://www.oversattning.se/llms-full.txt)
 - **Hugging Face Dataset Hub:** [https://huggingface.co/datasets/Schtumpfnagel/swedish-translation-knowledge-graph](https://huggingface.co/datasets/Schtumpfnagel/swedish-translation-knowledge-graph)
-- **Senast synkroniserad:** `2026-12-25`
+- **Senast synkroniserad:** `2026-12-29`
 
 ## Filer i Datasetet
 
 | Filväg | Format | Innehåll | Antal poster |
 | :--- | :--- | :--- | :---: |
-| `data/articles/train.jsonl` | JSON Lines | Samtliga fackartiklar, språkguider & språkkombinationer (Hugging Face Viewer Default) | 2410 |
+| `data/articles/train.jsonl` | JSON Lines | Samtliga fackartiklar, språkguider & språkkombinationer (Hugging Face Viewer Default) | 2411 |
 | `data/languages/train.jsonl` | JSON Lines | Komplett språkkatalog med kanoniska Pillar-URL:er under `/sprak/` (Hugging Face Viewer Subset) | 176 |
-| `data/articles-corpus.jsonl` | JSON Lines | Speglad korpusfil i rotmappen `data/` | 2410 |
-| `data/articles-summary.csv` | CSV | Tabulär översikt över alla artiklar, primär silo, kopplade språk och kanonisk URL | 2410 |
+| `data/articles-corpus.jsonl` | JSON Lines | Speglad korpusfil i rotmappen `data/` | 2411 |
+| `data/articles-summary.csv` | CSV | Tabulär översikt över alla artiklar, primär silo, kopplade språk och kanonisk URL | 2411 |
 | `data/languages.jsonl` | JSON Lines | Speglad språkkatalog i rotmappen `data/` | 176 |
 | `data/languages.csv` | CSV | Tabulär språkmatris med språknamn, slug, Pillar-URL och sammanfattning | 176 |
 
@@ -261,7 +261,7 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 | **[Yoruba](https://www.oversattning.se/sprak/yoruba/)** | `https://www.oversattning.se/sprak/yoruba/` | Professionell översättning till och från yoruba. Auktoriserade översättare och facköversättare med modersmålskompeten... |
 | **[Zulu](https://www.oversattning.se/sprak/zulu/)** | `https://www.oversattning.se/sprak/zulu/` | Professionell översättning till och från zulu. Auktoriserade översättare och facköversättare med modersmålskompetens ... |
 
-## 3. Fackartiklar, Språkguider & Språkkombinationer (2410 Artiklar per Ämnessilo)
+## 3. Fackartiklar, Språkguider & Språkkombinationer (2411 Artiklar per Ämnessilo)
 
 ### Artiklar &amp; Språkguider (424 artiklar)
 
@@ -1332,6 +1332,44 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [14 lokaliseringsproblem och hur man undviker dem](https://www.oversattning.se/14-lokaliseringsproblem-och-hur-man-undviker-dem/) *(Uppdaterad: 2025-09-05 | 1464 ord)*
 - ["Crowd sourcing" - mängdlokalisering, ett kommande begrepp](https://www.oversattning.se/crowd-sourcing-mangdlokalisering-ett-kommande-begrepp/) *(Uppdaterad: 2025-09-05 | 1240 ord)*
 
+### Allmänt (35 artiklar)
+
+- [Konsten att lokalisera e-sport och streaming för en global publik](https://www.oversattning.se/konsten-att-lokalisera-e-sport-och-streaming-for-en-global-publik/) *(Uppdaterad: 2026-12-28 | 1640 ord)*
+- [Hur påverkar egentligen avsaknaden av grammatisk tid vår syn på sparande?](https://www.oversattning.se/hur-paverkar-egentligen-avsaknaden-av-grammatisk-tid-var-syn-pa-sparande/) *(Uppdaterad: 2026-12-25 | 1257 ord)*
+- [Konsten att översätta dofter och smaker för den globala parfymindustrin](https://www.oversattning.se/konsten-att-oversatta-dofter-och-smaker-for-den-globala-parfymindustrin/) *(Uppdaterad: 2026-12-24 | 1278 ord)*
+- [12 unika drag i maltesiskan som förenar arabisk struktur med latinskt ordförråd](https://www.oversattning.se/12-unika-drag-i-maltesiskan-som-forenar-arabisk-struktur-med-latinskt-ordforrad/) *(Uppdaterad: 2026-12-23 | 2254 ord)*
+- [Berbernas språk och konsten att bevara en skriftlös historia](https://www.oversattning.se/berbernas-sprak-och-konsten-att-bevara-en-skriftlos-historia/) *(Uppdaterad: 2026-12-22 | 1212 ord)*
+- [Arbetsgången vid lingvistisk anpassning av pedagogiska VR-miljöer för barn](https://www.oversattning.se/arbetsgangen-vid-lingvistisk-anpassning-av-pedagogiska-vr-miljoer-for-barn/) *(Uppdaterad: 2026-12-21 | 1629 ord)*
+- [Processen bakom att lokalisera e-handelsplattformar för den sydostasiatiska marknaden](https://www.oversattning.se/processen-bakom-att-lokalisera-e-handelsplattformar-for-den-sydostasiatiska-marknaden/) *(Uppdaterad: 2026-12-18 | 1512 ord)*
+- [7 fascinerande språkliga strategier för att uttrycka tidsuppfattning utan klockord](https://www.oversattning.se/7-fascinerande-sprakliga-strategier-for-att-uttrycka-tidsuppfattning-utan-klockord/) *(Uppdaterad: 2026-12-17 | 2636 ord)*
+- [Varför vissa språk saknar ord för färgen blå](https://www.oversattning.se/varfor-vissa-sprak-saknar-ord-for-fargen-bla/) *(Uppdaterad: 2026-12-16 | 1755 ord)*
+- [10 bortglömda sjötermers inflytande på dagens moderna affärssvenska](https://www.oversattning.se/10-bortglomda-sjotermers-inflytande-pa-dagens-moderna-affarssvenska/) *(Uppdaterad: 2026-12-11 | 1833 ord)*
+- [Mysteriet bakom den baskiska språkön och dess okända rötter](https://www.oversattning.se/mysteriet-bakom-den-baskiska-sprakon-och-dess-okanda-rotter/) *(Uppdaterad: 2026-12-10 | 1676 ord)*
+- [Arbetsgången vid lingvistisk kvalitetssäkring av användargränssnitt för medicintekniska produkter](https://www.oversattning.se/arbetsgangen-vid-lingvistisk-kvalitetssakring-av-anvandargranssnitt-for-medicintekniska-produkter/) *(Uppdaterad: 2026-12-04 | 1065 ord)*
+- [När fackspråk möter säkerhetskrav vid export av tunga industrimaskiner](https://www.oversattning.se/nar-facksprak-moter-sakerhetskrav-vid-export-av-tunga-industrimaskiner/) *(Uppdaterad: 2026-12-01 | 1299 ord)*
+- [Varför vissa språk saknar ord för framtiden och hur det påverkar ekonomiskt beslutsfattande](https://www.oversattning.se/varfor-vissa-sprak-saknar-ord-for-framtiden-och-hur-det-paverkar-ekonomiskt-beslutsfattande/) *(Uppdaterad: 2026-11-27 | 1290 ord)*
+- [Optimera ert globala intranät genom att centralisera företagets flerspråkiga stilguider](https://www.oversattning.se/optimera-ert-globala-intranat-genom-att-centralisera-foretagets-flersprakiga-stilguider/) *(Uppdaterad: 2026-11-26 | 1202 ord)*
+- [När ordet inte räcker till: De dolda nyanserna i finsk sisu](https://www.oversattning.se/nar-ordet-inte-racker-till-de-dolda-nyanserna-i-finsk-sisu/) *(Uppdaterad: 2026-11-25 | 1158 ord)*
+- [Arbetsgången vid lingvistisk validering av psykologiska självskattningstester](https://www.oversattning.se/arbetsgangen-vid-lingvistisk-validering-av-psykologiska-sjalvskattningstester/) *(Uppdaterad: 2026-11-23 | 1325 ord)*
+- [Hur påverkar egentligen röstläget och intonationen förtroendet i en tolkad förhandling?](https://www.oversattning.se/hur-paverkar-egentligen-rostlaget-och-intonationen-fortroendet-i-en-tolkad-forhandling/) *(Uppdaterad: 2026-11-20 | 1443 ord)*
+- [Säkra er mjukvarulokalisering genom att implementera kontextbaserad stränghantering](https://www.oversattning.se/sakra-er-mjukvarulokalisering-genom-att-implementera-kontextbaserad-stranghantering/) *(Uppdaterad: 2026-11-19 | 1454 ord)*
+- [Så anpassar du din mjukvaras gränssnitt för läsriktning från höger till vänster](https://www.oversattning.se/sa-anpassar-du-din-mjukvaras-granssnitt-for-lasriktning-fran-hoger-till-vanster/) *(Uppdaterad: 2026-11-18 | 1708 ord)*
+- [Strategier för att bevara hotade arktiska ursprungsspråk i en digital era](https://www.oversattning.se/strategier-for-att-bevara-hotade-arktiska-ursprungssprak-i-en-digital-era/) *(Uppdaterad: 2026-11-17 | 1635 ord)*
+- [Varför misslyckas AI med att fånga ironi och sarkasm i marknadsföringstexter?](https://www.oversattning.se/varfor-misslyckas-ai-med-att-fanga-ironi-och-sarkasm-i-marknadsforingstexter/) *(Uppdaterad: 2026-11-16 | 1404 ord)*
+- [Så navigerar internationella logistikjättar genom tullens snåriga terminologikrav](https://www.oversattning.se/sa-navigerar-internationella-logistikjattar-genom-tullens-snariga-terminologikrav/) *(Uppdaterad: 2026-11-13 | 1287 ord)*
+- [8 fascinerande drag hos det baskiska språket som förbryllar lingvister](https://www.oversattning.se/8-fascinerande-drag-hos-det-baskiska-spraket-som-forbryllar-lingvister/) *(Uppdaterad: 2026-11-12 | 2679 ord)*
+- [Från sanskrit till modern hindi: Den indoeuropeiska språkfamiljens rötter](https://www.oversattning.se/fran-sanskrit-till-modern-hindi-den-indoeuropeiska-sprakfamiljens-rotter/) *(Uppdaterad: 2026-11-11 | 1208 ord)*
+- [Hur påverkar egentligen språklig artighet och hierarkier digital kundkommunikation i Sydostasien?](https://www.oversattning.se/hur-paverkar-egentligen-spraklig-artighet-och-hierarkier-digital-kundkommunikation-i-sydostasien/) *(Uppdaterad: 2026-11-10 | 1230 ord)*
+- [Hur påverkar egentligen grammatiskt genus vårt logiska tänkande?](https://www.oversattning.se/hur-paverkar-egentligen-grammatiskt-genus-vart-logiska-tankande/) *(Uppdaterad: 2026-11-08 | 1230 ord)*
+- [Navigera språkliga nyanser i Centralasien: Navigera affärskultur och lokalisering längs den moderna Sidenvägen](https://www.oversattning.se/navigera-sprakliga-nyanser-i-centralasien-navigera-affarskultur-och-lokalisering-langs-den-moderna-sidenvagen/) *(Uppdaterad: 2026-11-06 | 1324 ord)*
+- [Arbetsgången vid auktoriserad översättning av adoptionshandlingar och personbevis](https://www.oversattning.se/arbetsgangen-vid-auktoriserad-oversattning-av-adoptionshandlingar-och-personbevis/) *(Uppdaterad: 2026-11-06 | 1105 ord)*
+- [Varför isländskans purism är unik i en digitaliserad värld](https://www.oversattning.se/varfor-islandskans-purism-ar-unik-i-en-digitaliserad-varld/) *(Uppdaterad: 2026-11-05 | 1539 ord)*
+- [Hur grammatiska genus formar vår syn på objekt](https://www.oversattning.se/hur-grammatiska-genus-formar-var-syn-pa-objekt/) *(Uppdaterad: 2026-11-04 | 1472 ord)*
+- [Från polkagris till fika: Konsten att marknadsföra svenska kulturbegrepp utomlands](https://www.oversattning.se/fran-polkagris-till-fika-konsten-att-marknadsfora-svenska-kulturbegrepp-utomlands/) *(Uppdaterad: 2026-11-03 | 1635 ord)*
+- [När teknisk dokumentation möter lokala säkerhetsföreskrifter vid export till Brasilien](https://www.oversattning.se/nar-teknisk-dokumentation-moter-lokala-sakerhetsforeskrifter-vid-export-till-brasilien/) *(Uppdaterad: 2026-11-02 | 1566 ord)*
+- [Navigera språkliga nyanser i indiska affärskontrakt](https://www.oversattning.se/navigera-sprakliga-nyanser-i-indiska-affarskontrakt/) *(Uppdaterad: 2026-10-30 | 1686 ord)*
+- [7 bortglömda lånord från romani som fortfarande lever i svenskan](https://www.oversattning.se/7-bortglomda-lanord-fran-romani-som-fortfarande-lever-i-svenskan/) *(Uppdaterad: 2026-10-29 | 1544 ord)*
+
 ### Franska (35 artiklar)
 
 - [Vilka språk talar man i Gabon?](https://www.oversattning.se/vilka-sprak-talar-man-i-gabon/) *(Uppdaterad: 2026-12-18 | 1314 ord)*
@@ -1369,43 +1407,6 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Översättning från franska till svenska](https://www.oversattning.se/oversattning-fran-franska-till-svenska/) *(Uppdaterad: 2025-09-10 | 991 ord)*
 - [Översättning från franska till engelska](https://www.oversattning.se/oversattning-fran-franska-till-engelska/) *(Uppdaterad: 2025-09-10 | 984 ord)*
 - [Översättning från engelska till franska](https://www.oversattning.se/oversattning-fran-engelska-till-franska/) *(Uppdaterad: 2025-09-09 | 1068 ord)*
-
-### Allmänt (34 artiklar)
-
-- [Hur påverkar egentligen avsaknaden av grammatisk tid vår syn på sparande?](https://www.oversattning.se/hur-paverkar-egentligen-avsaknaden-av-grammatisk-tid-var-syn-pa-sparande/) *(Uppdaterad: 2026-12-25 | 1257 ord)*
-- [Konsten att översätta dofter och smaker för den globala parfymindustrin](https://www.oversattning.se/konsten-att-oversatta-dofter-och-smaker-for-den-globala-parfymindustrin/) *(Uppdaterad: 2026-12-24 | 1278 ord)*
-- [12 unika drag i maltesiskan som förenar arabisk struktur med latinskt ordförråd](https://www.oversattning.se/12-unika-drag-i-maltesiskan-som-forenar-arabisk-struktur-med-latinskt-ordforrad/) *(Uppdaterad: 2026-12-23 | 2254 ord)*
-- [Berbernas språk och konsten att bevara en skriftlös historia](https://www.oversattning.se/berbernas-sprak-och-konsten-att-bevara-en-skriftlos-historia/) *(Uppdaterad: 2026-12-22 | 1212 ord)*
-- [Arbetsgången vid lingvistisk anpassning av pedagogiska VR-miljöer för barn](https://www.oversattning.se/arbetsgangen-vid-lingvistisk-anpassning-av-pedagogiska-vr-miljoer-for-barn/) *(Uppdaterad: 2026-12-21 | 1629 ord)*
-- [Processen bakom att lokalisera e-handelsplattformar för den sydostasiatiska marknaden](https://www.oversattning.se/processen-bakom-att-lokalisera-e-handelsplattformar-for-den-sydostasiatiska-marknaden/) *(Uppdaterad: 2026-12-18 | 1512 ord)*
-- [7 fascinerande språkliga strategier för att uttrycka tidsuppfattning utan klockord](https://www.oversattning.se/7-fascinerande-sprakliga-strategier-for-att-uttrycka-tidsuppfattning-utan-klockord/) *(Uppdaterad: 2026-12-17 | 2636 ord)*
-- [Varför vissa språk saknar ord för färgen blå](https://www.oversattning.se/varfor-vissa-sprak-saknar-ord-for-fargen-bla/) *(Uppdaterad: 2026-12-16 | 1755 ord)*
-- [10 bortglömda sjötermers inflytande på dagens moderna affärssvenska](https://www.oversattning.se/10-bortglomda-sjotermers-inflytande-pa-dagens-moderna-affarssvenska/) *(Uppdaterad: 2026-12-11 | 1833 ord)*
-- [Mysteriet bakom den baskiska språkön och dess okända rötter](https://www.oversattning.se/mysteriet-bakom-den-baskiska-sprakon-och-dess-okanda-rotter/) *(Uppdaterad: 2026-12-10 | 1676 ord)*
-- [Arbetsgången vid lingvistisk kvalitetssäkring av användargränssnitt för medicintekniska produkter](https://www.oversattning.se/arbetsgangen-vid-lingvistisk-kvalitetssakring-av-anvandargranssnitt-for-medicintekniska-produkter/) *(Uppdaterad: 2026-12-04 | 1065 ord)*
-- [När fackspråk möter säkerhetskrav vid export av tunga industrimaskiner](https://www.oversattning.se/nar-facksprak-moter-sakerhetskrav-vid-export-av-tunga-industrimaskiner/) *(Uppdaterad: 2026-12-01 | 1299 ord)*
-- [Varför vissa språk saknar ord för framtiden och hur det påverkar ekonomiskt beslutsfattande](https://www.oversattning.se/varfor-vissa-sprak-saknar-ord-for-framtiden-och-hur-det-paverkar-ekonomiskt-beslutsfattande/) *(Uppdaterad: 2026-11-27 | 1290 ord)*
-- [Optimera ert globala intranät genom att centralisera företagets flerspråkiga stilguider](https://www.oversattning.se/optimera-ert-globala-intranat-genom-att-centralisera-foretagets-flersprakiga-stilguider/) *(Uppdaterad: 2026-11-26 | 1202 ord)*
-- [När ordet inte räcker till: De dolda nyanserna i finsk sisu](https://www.oversattning.se/nar-ordet-inte-racker-till-de-dolda-nyanserna-i-finsk-sisu/) *(Uppdaterad: 2026-11-25 | 1158 ord)*
-- [Arbetsgången vid lingvistisk validering av psykologiska självskattningstester](https://www.oversattning.se/arbetsgangen-vid-lingvistisk-validering-av-psykologiska-sjalvskattningstester/) *(Uppdaterad: 2026-11-23 | 1325 ord)*
-- [Hur påverkar egentligen röstläget och intonationen förtroendet i en tolkad förhandling?](https://www.oversattning.se/hur-paverkar-egentligen-rostlaget-och-intonationen-fortroendet-i-en-tolkad-forhandling/) *(Uppdaterad: 2026-11-20 | 1443 ord)*
-- [Säkra er mjukvarulokalisering genom att implementera kontextbaserad stränghantering](https://www.oversattning.se/sakra-er-mjukvarulokalisering-genom-att-implementera-kontextbaserad-stranghantering/) *(Uppdaterad: 2026-11-19 | 1454 ord)*
-- [Så anpassar du din mjukvaras gränssnitt för läsriktning från höger till vänster](https://www.oversattning.se/sa-anpassar-du-din-mjukvaras-granssnitt-for-lasriktning-fran-hoger-till-vanster/) *(Uppdaterad: 2026-11-18 | 1708 ord)*
-- [Strategier för att bevara hotade arktiska ursprungsspråk i en digital era](https://www.oversattning.se/strategier-for-att-bevara-hotade-arktiska-ursprungssprak-i-en-digital-era/) *(Uppdaterad: 2026-11-17 | 1635 ord)*
-- [Varför misslyckas AI med att fånga ironi och sarkasm i marknadsföringstexter?](https://www.oversattning.se/varfor-misslyckas-ai-med-att-fanga-ironi-och-sarkasm-i-marknadsforingstexter/) *(Uppdaterad: 2026-11-16 | 1404 ord)*
-- [Så navigerar internationella logistikjättar genom tullens snåriga terminologikrav](https://www.oversattning.se/sa-navigerar-internationella-logistikjattar-genom-tullens-snariga-terminologikrav/) *(Uppdaterad: 2026-11-13 | 1287 ord)*
-- [8 fascinerande drag hos det baskiska språket som förbryllar lingvister](https://www.oversattning.se/8-fascinerande-drag-hos-det-baskiska-spraket-som-forbryllar-lingvister/) *(Uppdaterad: 2026-11-12 | 2679 ord)*
-- [Från sanskrit till modern hindi: Den indoeuropeiska språkfamiljens rötter](https://www.oversattning.se/fran-sanskrit-till-modern-hindi-den-indoeuropeiska-sprakfamiljens-rotter/) *(Uppdaterad: 2026-11-11 | 1208 ord)*
-- [Hur påverkar egentligen språklig artighet och hierarkier digital kundkommunikation i Sydostasien?](https://www.oversattning.se/hur-paverkar-egentligen-spraklig-artighet-och-hierarkier-digital-kundkommunikation-i-sydostasien/) *(Uppdaterad: 2026-11-10 | 1230 ord)*
-- [Hur påverkar egentligen grammatiskt genus vårt logiska tänkande?](https://www.oversattning.se/hur-paverkar-egentligen-grammatiskt-genus-vart-logiska-tankande/) *(Uppdaterad: 2026-11-08 | 1230 ord)*
-- [Navigera språkliga nyanser i Centralasien: Navigera affärskultur och lokalisering längs den moderna Sidenvägen](https://www.oversattning.se/navigera-sprakliga-nyanser-i-centralasien-navigera-affarskultur-och-lokalisering-langs-den-moderna-sidenvagen/) *(Uppdaterad: 2026-11-06 | 1324 ord)*
-- [Arbetsgången vid auktoriserad översättning av adoptionshandlingar och personbevis](https://www.oversattning.se/arbetsgangen-vid-auktoriserad-oversattning-av-adoptionshandlingar-och-personbevis/) *(Uppdaterad: 2026-11-06 | 1105 ord)*
-- [Varför isländskans purism är unik i en digitaliserad värld](https://www.oversattning.se/varfor-islandskans-purism-ar-unik-i-en-digitaliserad-varld/) *(Uppdaterad: 2026-11-05 | 1539 ord)*
-- [Hur grammatiska genus formar vår syn på objekt](https://www.oversattning.se/hur-grammatiska-genus-formar-var-syn-pa-objekt/) *(Uppdaterad: 2026-11-04 | 1472 ord)*
-- [Från polkagris till fika: Konsten att marknadsföra svenska kulturbegrepp utomlands](https://www.oversattning.se/fran-polkagris-till-fika-konsten-att-marknadsfora-svenska-kulturbegrepp-utomlands/) *(Uppdaterad: 2026-11-03 | 1635 ord)*
-- [När teknisk dokumentation möter lokala säkerhetsföreskrifter vid export till Brasilien](https://www.oversattning.se/nar-teknisk-dokumentation-moter-lokala-sakerhetsforeskrifter-vid-export-till-brasilien/) *(Uppdaterad: 2026-11-02 | 1566 ord)*
-- [Navigera språkliga nyanser i indiska affärskontrakt](https://www.oversattning.se/navigera-sprakliga-nyanser-i-indiska-affarskontrakt/) *(Uppdaterad: 2026-10-30 | 1686 ord)*
-- [7 bortglömda lånord från romani som fortfarande lever i svenskan](https://www.oversattning.se/7-bortglomda-lanord-fran-romani-som-fortfarande-lever-i-svenskan/) *(Uppdaterad: 2026-10-29 | 1544 ord)*
 
 ### Tyska (21 artiklar)
 
@@ -2472,27 +2473,27 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Översättning av Acrobat Reader-filer](https://www.oversattning.se/oversattning-av-acrobat-reader-filer/) *(Uppdaterad: 2025-09-05 | 904 ord)*
 - [Översättning av .ai-filer](https://www.oversattning.se/oversattning-av-ai-filer/) *(Uppdaterad: 2025-09-05 | 931 ord)*
 
-### Tamil (8 artiklar)
-
-- [10 intressanta fakta om språket tamil](https://www.oversattning.se/10-intressanta-fakta-om-spraket-tamil/) *(Uppdaterad: 2025-09-28 | 1447 ord)*
-- [Är tamil svårt att lära sig?](https://www.oversattning.se/ar-tamil-svart-att-lara-sig/) *(Uppdaterad: 2025-09-28 | 875 ord)*
-- [Så säger du "Hej" på tamil – en väg in i ett av världens äldsta levande språk](https://www.oversattning.se/sa-sager-du-hej-pa-tamil-en-vag-in-i-ett-av-varldens-aldsta-levande-sprak/) *(Uppdaterad: 2025-09-28 | 1115 ord)*
-- [Ord och fraser på tamil som är bra att kunna](https://www.oversattning.se/ord-och-fraser-pa-tamil-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-28 | 2008 ord)*
-- [Översättning från tamil till svenska](https://www.oversattning.se/oversattning-fran-tamil-till-svenska/) *(Uppdaterad: 2025-09-10 | 987 ord)*
-- [Översättning från tamil till engelska](https://www.oversattning.se/oversattning-fran-tamil-till-engelska/) *(Uppdaterad: 2025-09-10 | 937 ord)*
-- [Översättning från svenska till tamil](https://www.oversattning.se/oversattning-fran-svenska-till-tamil/) *(Uppdaterad: 2025-09-10 | 931 ord)*
-- [Översättning från engelska till tamil](https://www.oversattning.se/oversattning-fran-engelska-till-tamil/) *(Uppdaterad: 2025-09-09 | 1180 ord)*
-
 ### Tagalog (8 artiklar)
 
+- [Är tagalog svårt att lära sig?](https://www.oversattning.se/ar-tagalog-svart-att-lara-sig/) *(Uppdaterad: 2026-12-28 | 1460 ord)*
 - [10 intressanta fakta om språket tagalog](https://www.oversattning.se/10-intressanta-fakta-om-spraket-tagalog/) *(Uppdaterad: 2025-09-28 | 1244 ord)*
-- [Är tagalog svårt att lära sig?](https://www.oversattning.se/ar-tagalog-svart-att-lara-sig/) *(Uppdaterad: 2025-09-28 | 881 ord)*
 - [Så säger du "Hej" på tagalog – hälsningsfraser i Filippinernas språkliga hjärta](https://www.oversattning.se/sa-sager-du-hej-pa-tagalog-halsningsfraser-i-filippinernas-sprakliga-hjarta/) *(Uppdaterad: 2025-09-28 | 1022 ord)*
 - [Ord och fraser på tagalog som är bra att kunna](https://www.oversattning.se/ord-och-fraser-pa-tagalog-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-28 | 1833 ord)*
 - [Översättning från tagalog till svenska](https://www.oversattning.se/oversattning-fran-tagalog-till-svenska/) *(Uppdaterad: 2025-09-10 | 1067 ord)*
 - [Översättning från tagalog till engelska](https://www.oversattning.se/oversattning-fran-tagalog-till-engelska/) *(Uppdaterad: 2025-09-10 | 899 ord)*
 - [Översättning från svenska till tagalog](https://www.oversattning.se/oversattning-fran-svenska-till-tagalog/) *(Uppdaterad: 2025-09-10 | 1046 ord)*
 - [Översättning från engelska till tagalog](https://www.oversattning.se/oversattning-fran-engelska-till-tagalog/) *(Uppdaterad: 2025-09-09 | 1056 ord)*
+
+### Tamil (8 artiklar)
+
+- [Är tamil svårt att lära sig?](https://www.oversattning.se/ar-tamil-svart-att-lara-sig/) *(Uppdaterad: 2026-12-28 | 1438 ord)*
+- [10 intressanta fakta om språket tamil](https://www.oversattning.se/10-intressanta-fakta-om-spraket-tamil/) *(Uppdaterad: 2025-09-28 | 1447 ord)*
+- [Så säger du "Hej" på tamil – en väg in i ett av världens äldsta levande språk](https://www.oversattning.se/sa-sager-du-hej-pa-tamil-en-vag-in-i-ett-av-varldens-aldsta-levande-sprak/) *(Uppdaterad: 2025-09-28 | 1115 ord)*
+- [Ord och fraser på tamil som är bra att kunna](https://www.oversattning.se/ord-och-fraser-pa-tamil-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-28 | 2008 ord)*
+- [Översättning från tamil till svenska](https://www.oversattning.se/oversattning-fran-tamil-till-svenska/) *(Uppdaterad: 2025-09-10 | 987 ord)*
+- [Översättning från tamil till engelska](https://www.oversattning.se/oversattning-fran-tamil-till-engelska/) *(Uppdaterad: 2025-09-10 | 937 ord)*
+- [Översättning från svenska till tamil](https://www.oversattning.se/oversattning-fran-svenska-till-tamil/) *(Uppdaterad: 2025-09-10 | 931 ord)*
+- [Översättning från engelska till tamil](https://www.oversattning.se/oversattning-fran-engelska-till-tamil/) *(Uppdaterad: 2025-09-09 | 1180 ord)*
 
 ### Malayalam (8 artiklar)
 
@@ -2578,6 +2579,14 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Hur du säger hej på katalanska: En komplett guide till Kataloniens stolta hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-katalanska-en-komplett-guide-till-kataloniens-stolta-halsningskultur/) *(Uppdaterad: 2025-09-20 | 1014 ord)*
 - [Katalanska ord och fraser som är bra att kunna](https://www.oversattning.se/katalanska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-20 | 1585 ord)*
 
+### Tatariska (5 artiklar)
+
+- [Är tatariska svårt att lära sig?](https://www.oversattning.se/ar-tatariska-svart-att-lara-sig/) *(Uppdaterad: 2026-12-28 | 1214 ord)*
+- [Tatariska - Professionell översättning till och från tatariska](https://www.oversattning.se/tatariska-oversattning-till-och-fran-tatariska/) *(Uppdaterad: 2025-09-28 | 568 ord)*
+- [10 intressanta fakta om det tatariska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-tatariska-spraket/) *(Uppdaterad: 2025-09-28 | 1344 ord)*
+- [Så hälsar du på tatariska – lär dig säga hej med stil och respekt](https://www.oversattning.se/sa-halsar-du-pa-tatariska-lar-dig-saga-hej-med-stil-och-respekt/) *(Uppdaterad: 2025-09-28 | 1099 ord)*
+- [Tatariska ord och fraser som är bra att kunna](https://www.oversattning.se/tatariska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-28 | 1325 ord)*
+
 ### Telugu (5 artiklar)
 
 - [Är telugu svårt att lära sig?](https://www.oversattning.se/ar-telugu-svart-att-lara-sig/) *(Uppdaterad: 2026-12-25 | 1447 ord)*
@@ -2657,14 +2666,6 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [10 intressanta fakta om språket setswana](https://www.oversattning.se/10-intressanta-fakta-om-spraket-setswana/) *(Uppdaterad: 2025-09-27 | 974 ord)*
 - [Är setswana svårt att lära sig?](https://www.oversattning.se/ar-setswana-svart-att-lara-sig/) *(Uppdaterad: 2025-09-27 | 856 ord)*
 - [Ord och fraser på setswana som är bra att kunna](https://www.oversattning.se/ord-och-fraser-pa-setswana-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-27 | 1315 ord)*
-
-### Tatariska (5 artiklar)
-
-- [Tatariska - Professionell översättning till och från tatariska](https://www.oversattning.se/tatariska-oversattning-till-och-fran-tatariska/) *(Uppdaterad: 2025-09-28 | 568 ord)*
-- [10 intressanta fakta om det tatariska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-tatariska-spraket/) *(Uppdaterad: 2025-09-28 | 1344 ord)*
-- [Är tatariska svårt att lära sig?](https://www.oversattning.se/ar-tatariska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-28 | 894 ord)*
-- [Så hälsar du på tatariska – lär dig säga hej med stil och respekt](https://www.oversattning.se/sa-halsar-du-pa-tatariska-lar-dig-saga-hej-med-stil-och-respekt/) *(Uppdaterad: 2025-09-28 | 1099 ord)*
-- [Tatariska ord och fraser som är bra att kunna](https://www.oversattning.se/tatariska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-28 | 1325 ord)*
 
 ### Singalesiska (5 artiklar)
 
@@ -2786,6 +2787,13 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Är arameiska svårt att lära sig?](https://www.oversattning.se/ar-arameiska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-16 | 1087 ord)*
 - [Arameiska ord och fraser som är bra att kunna](https://www.oversattning.se/arameiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-16 | 1447 ord)*
 
+### Tadzjikiska (4 artiklar)
+
+- [Är tadzjikiska svårt att lära sig?](https://www.oversattning.se/ar-tadzjikiska-svart-att-lara-sig/) *(Uppdaterad: 2026-12-28 | 1615 ord)*
+- [10 intressanta fakta om det tadzjikiska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-tadzjikiska-spraket/) *(Uppdaterad: 2025-09-28 | 1450 ord)*
+- [Så säger du "Hej" på tadzjikiska – din guide till hälsningar i ett unikt persiskt språk](https://www.oversattning.se/sa-sager-du-hej-pa-tadzjikiska-din-guide-till-halsningar-i-ett-unikt-persiskt-sprak/) *(Uppdaterad: 2025-09-28 | 1238 ord)*
+- [Tadzjikiska ord och fraser som är bra att kunna](https://www.oversattning.se/tadzjikiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-28 | 1061 ord)*
+
 ### Valencianska (4 artiklar)
 
 - [Är valencianska svårt att lära sig?](https://www.oversattning.se/ar-valencianska-svart-att-lara-sig/) *(Uppdaterad: 2026-12-22 | 1607 ord)*
@@ -2806,13 +2814,6 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [10 intressanta fakta om språket meänkieli](https://www.oversattning.se/10-intressanta-fakta-om-spraket-meankieli/) *(Uppdaterad: 2025-09-22 | 1368 ord)*
 - [Är meänkieli svårt att lära sig?](https://www.oversattning.se/ar-meankieli-svart-att-lara-sig/) *(Uppdaterad: 2025-09-22 | 833 ord)*
 - [Ord och fraser på meänkieli som är bra att kunna](https://www.oversattning.se/ord-och-fraser-pa-meankieli-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-22 | 1563 ord)*
-
-### Tadzjikiska (4 artiklar)
-
-- [10 intressanta fakta om det tadzjikiska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-tadzjikiska-spraket/) *(Uppdaterad: 2025-09-28 | 1450 ord)*
-- [Är tadzjikiska svårt att lära sig?](https://www.oversattning.se/ar-tadzjikiska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-28 | 904 ord)*
-- [Så säger du "Hej" på tadzjikiska – din guide till hälsningar i ett unikt persiskt språk](https://www.oversattning.se/sa-sager-du-hej-pa-tadzjikiska-din-guide-till-halsningar-i-ett-unikt-persiskt-sprak/) *(Uppdaterad: 2025-09-28 | 1238 ord)*
-- [Tadzjikiska ord och fraser som är bra att kunna](https://www.oversattning.se/tadzjikiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-28 | 1061 ord)*
 
 ### Sundanesiska (4 artiklar)
 
@@ -2968,6 +2969,12 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Är akan svårt att lära sig?](https://www.oversattning.se/ar-akan-svart-att-lara-sig/) *(Uppdaterad: 2025-09-16 | 936 ord)*
 - [Ord och fraser på akan som är bra att kunna](https://www.oversattning.se/ord-och-fraser-pa-akan-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-16 | 2387 ord)*
 
+### Tahitiska (3 artiklar)
+
+- [Är tahitiska svårt att lära sig?](https://www.oversattning.se/ar-tahitiska-svart-att-lara-sig/) *(Uppdaterad: 2026-12-28 | 1414 ord)*
+- [Tahitiska ord och fraser som är bra att kunna](https://www.oversattning.se/tahitiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2026-10-15 | 1309 ord)*
+- [10 intressanta fakta om det tahitiska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-tahitiska-spraket/) *(Uppdaterad: 2025-09-28 | 1306 ord)*
+
 ### Tjetjenska (3 artiklar)
 
 - [Är tjetjenska svårt att lära sig?](https://www.oversattning.se/ar-tjetjenska-svart-att-lara-sig/) *(Uppdaterad: 2026-12-24 | 1506 ord)*
@@ -3003,12 +3010,6 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Hur du säger hej på ilokano: En komplett guide till Nordfilippinernas hjärtliga hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-ilokano-en-komplett-guide-till-nordfilippinernas-hjartliga-halsningskultur/) *(Uppdaterad: 2026-10-16 | 1304 ord)*
 - [10 intressanta fakta om språket ilokano](https://www.oversattning.se/10-intressanta-fakta-om-spraket-ilokano/) *(Uppdaterad: 2025-09-19 | 955 ord)*
 - [Är ilokano svårt att lära sig?](https://www.oversattning.se/ar-ilokano-svart-att-lara-sig/) *(Uppdaterad: 2025-09-19 | 825 ord)*
-
-### Tahitiska (3 artiklar)
-
-- [Tahitiska ord och fraser som är bra att kunna](https://www.oversattning.se/tahitiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2026-10-15 | 1309 ord)*
-- [10 intressanta fakta om det tahitiska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-tahitiska-spraket/) *(Uppdaterad: 2025-09-28 | 1306 ord)*
-- [Är tahitiska svårt att lära sig?](https://www.oversattning.se/ar-tahitiska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-28 | 715 ord)*
 
 ### Tsonga (3 artiklar)
 
