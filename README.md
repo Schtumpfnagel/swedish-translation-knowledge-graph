@@ -36,7 +36,7 @@ configs:
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23759753.svg)](https://doi.org/10.5281/zenodo.23759753)
 
-> **Open Linguistic, Terminology & Localization Knowledge Graph** omfattande **176 dokumenterade språksidor**, **15 fack- och branschsidor** samt **2411 fackartiklar och språkkombinationer** från **[TOTAL översättningsbyrå (oversattning.se)](https://www.oversattning.se/)**.
+> **Open Linguistic, Terminology & Localization Knowledge Graph** omfattande **176 dokumenterade språksidor**, **15 fack- och branschsidor** samt **2412 fackartiklar och språkkombinationer** från **[TOTAL översättningsbyrå (oversattning.se)](https://www.oversattning.se/)**.
 
 ## Översikt & Syfte (RAG / NLP / Lingvistisk Referensdata)
 
@@ -55,10 +55,10 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 
 | Filväg | Format | Innehåll | Antal poster |
 | :--- | :--- | :--- | :---: |
-| `data/articles/train.jsonl` | JSON Lines | Samtliga fackartiklar, språkguider & språkkombinationer (Hugging Face Viewer Default) | 2411 |
+| `data/articles/train.jsonl` | JSON Lines | Samtliga fackartiklar, språkguider & språkkombinationer (Hugging Face Viewer Default) | 2412 |
 | `data/languages/train.jsonl` | JSON Lines | Komplett språkkatalog med kanoniska Pillar-URL:er under `/sprak/` (Hugging Face Viewer Subset) | 176 |
-| `data/articles-corpus.jsonl` | JSON Lines | Speglad korpusfil i rotmappen `data/` | 2411 |
-| `data/articles-summary.csv` | CSV | Tabulär översikt över alla artiklar, primär silo, kopplade språk och kanonisk URL | 2411 |
+| `data/articles-corpus.jsonl` | JSON Lines | Speglad korpusfil i rotmappen `data/` | 2412 |
+| `data/articles-summary.csv` | CSV | Tabulär översikt över alla artiklar, primär silo, kopplade språk och kanonisk URL | 2412 |
 | `data/languages.jsonl` | JSON Lines | Speglad språkkatalog i rotmappen `data/` | 176 |
 | `data/languages.csv` | CSV | Tabulär språkmatris med språknamn, slug, Pillar-URL och sammanfattning | 176 |
 
@@ -261,7 +261,7 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 | **[Yoruba](https://www.oversattning.se/sprak/yoruba/)** | `https://www.oversattning.se/sprak/yoruba/` | Professionell översättning till och från yoruba. Auktoriserade översättare och facköversättare med modersmålskompeten... |
 | **[Zulu](https://www.oversattning.se/sprak/zulu/)** | `https://www.oversattning.se/sprak/zulu/` | Professionell översättning till och från zulu. Auktoriserade översättare och facköversättare med modersmålskompetens ... |
 
-## 3. Fackartiklar, Språkguider & Språkkombinationer (2411 Artiklar per Ämnessilo)
+## 3. Fackartiklar, Språkguider & Språkkombinationer (2412 Artiklar per Ämnessilo)
 
 ### Artiklar &amp; Språkguider (424 artiklar)
 
@@ -1332,8 +1332,9 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [14 lokaliseringsproblem och hur man undviker dem](https://www.oversattning.se/14-lokaliseringsproblem-och-hur-man-undviker-dem/) *(Uppdaterad: 2025-09-05 | 1464 ord)*
 - ["Crowd sourcing" - mängdlokalisering, ett kommande begrepp](https://www.oversattning.se/crowd-sourcing-mangdlokalisering-ett-kommande-begrepp/) *(Uppdaterad: 2025-09-05 | 1240 ord)*
 
-### Allmänt (35 artiklar)
+### Allmänt (36 artiklar)
 
+- [Säkra budskapet genom att använda bakåtöversättning som kvalitetskontroll](https://www.oversattning.se/sakra-budskapet-genom-att-anvanda-bakatoversattning-som-kvalitetskontroll/) *(Uppdaterad: 2026-12-29 | 1091 ord)*
 - [Konsten att lokalisera e-sport och streaming för en global publik](https://www.oversattning.se/konsten-att-lokalisera-e-sport-och-streaming-for-en-global-publik/) *(Uppdaterad: 2026-12-28 | 1640 ord)*
 - [Hur påverkar egentligen avsaknaden av grammatisk tid vår syn på sparande?](https://www.oversattning.se/hur-paverkar-egentligen-avsaknaden-av-grammatisk-tid-var-syn-pa-sparande/) *(Uppdaterad: 2026-12-25 | 1257 ord)*
 - [Konsten att översätta dofter och smaker för den globala parfymindustrin](https://www.oversattning.se/konsten-att-oversatta-dofter-och-smaker-for-den-globala-parfymindustrin/) *(Uppdaterad: 2026-12-24 | 1278 ord)*
@@ -1762,6 +1763,42 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Översättning från polska till engelska](https://www.oversattning.se/oversattning-fran-polska-till-engelska/) *(Uppdaterad: 2025-09-10 | 985 ord)*
 - [Översättning från engelska till polska](https://www.oversattning.se/oversattning-fran-engelska-till-polska/) *(Uppdaterad: 2025-09-09 | 1032 ord)*
 
+### Slovakiska (15 artiklar)
+
+- [Är slovakiska svårt att lära sig?](https://www.oversattning.se/ar-slovakiska-svart-att-lara-sig/) *(Uppdaterad: 2026-12-29 | 1521 ord)*
+- [Översättning av personbevis till slovakiska](https://www.oversattning.se/oversattning-av-personbevis-till-slovakiska/) *(Uppdaterad: 2026-12-04 | 1387 ord)*
+- [Översättning av födelsebevis till slovakiska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-slovakiska/) *(Uppdaterad: 2026-11-25 | 1175 ord)*
+- [Översättning av registerutdrag till slovakiska](https://www.oversattning.se/oversattning-av-registerutdrag-till-slovakiska/) *(Uppdaterad: 2026-11-12 | 1155 ord)*
+- [Översättning av vigselbevis till slovakiska](https://www.oversattning.se/oversattning-av-vigselbevis-till-slovakiska/) *(Uppdaterad: 2026-11-05 | 1213 ord)*
+- [Översättning av pass och ID-kort till slovakiska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-slovakiska/) *(Uppdaterad: 2026-10-28 | 1099 ord)*
+- [Slovakiska - Professionell översättning till och från slovakiska](https://www.oversattning.se/slovakiska-oversattning-till-och-fran-slovakiska/) *(Uppdaterad: 2025-09-28 | 770 ord)*
+- [Vilka språk talar man i Slovakien?](https://www.oversattning.se/vilka-sprak-talar-man-i-slovakien/) *(Uppdaterad: 2025-09-28 | 1021 ord)*
+- [10 intressanta fakta om det slovakiska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-slovakiska-spraket/) *(Uppdaterad: 2025-09-28 | 1181 ord)*
+- [Hur du säger hej på slovakiska: En komplett guide till Slovakiens artiga och hjärtliga hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-slovakiska-en-komplett-guide-till-slovakiens-artiga-och-hjartliga-halsningskultur/) *(Uppdaterad: 2025-09-27 | 1209 ord)*
+- [Slovakiska ord och fraser som är bra att kunna](https://www.oversattning.se/slovakiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-27 | 1375 ord)*
+- [Översättning från svenska till slovakiska](https://www.oversattning.se/oversattning-fran-svenska-till-slovakiska/) *(Uppdaterad: 2025-09-10 | 983 ord)*
+- [Översättning från slovakiska till svenska](https://www.oversattning.se/oversattning-fran-slovakiska-till-svenska/) *(Uppdaterad: 2025-09-10 | 939 ord)*
+- [Översättning från slovakiska till engelska](https://www.oversattning.se/oversattning-fran-slovakiska-till-engelska/) *(Uppdaterad: 2025-09-10 | 1075 ord)*
+- [Översättning från engelska till slovakiska](https://www.oversattning.se/oversattning-fran-engelska-till-slovakiska/) *(Uppdaterad: 2025-09-09 | 924 ord)*
+
+### Somaliska (15 artiklar)
+
+- [Är somaliska svårt att lära sig?](https://www.oversattning.se/ar-somaliska-svart-att-lara-sig/) *(Uppdaterad: 2026-12-29 | 1534 ord)*
+- [Översättning av personbevis till somaliska](https://www.oversattning.se/oversattning-av-personbevis-till-somaliska/) *(Uppdaterad: 2026-12-04 | 1138 ord)*
+- [Översättning av födelsebevis till somaliska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-somaliska/) *(Uppdaterad: 2026-11-25 | 1085 ord)*
+- [Översättning av registerutdrag till somaliska](https://www.oversattning.se/oversattning-av-registerutdrag-till-somaliska/) *(Uppdaterad: 2026-11-13 | 1160 ord)*
+- [Översättning av vigselbevis till somaliska](https://www.oversattning.se/oversattning-av-vigselbevis-till-somaliska/) *(Uppdaterad: 2026-11-05 | 1124 ord)*
+- [Översättning av pass och ID-kort till somaliska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-somaliska/) *(Uppdaterad: 2026-10-28 | 1161 ord)*
+- [Somaliska - Professionell översättning till och från somaliska](https://www.oversattning.se/somaliska-oversattning-till-och-fran-somaliska/) *(Uppdaterad: 2025-09-28 | 923 ord)*
+- [Vilka språk talar man i Somalia?](https://www.oversattning.se/vilka-sprak-talar-man-i-somalia/) *(Uppdaterad: 2025-09-28 | 933 ord)*
+- [10 intressanta fakta om det somaliska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-somaliska-spraket/) *(Uppdaterad: 2025-09-28 | 991 ord)*
+- [Hur du säger hej på somaliska: En komplett guide till Somalias vänliga och respektfulla hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-somaliska-en-komplett-guide-till-somalias-vanliga-och-respektfulla-halsningskultur/) *(Uppdaterad: 2025-09-28 | 1567 ord)*
+- [Somaliska ord och fraser som är bra att kunna](https://www.oversattning.se/somaliska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-28 | 1065 ord)*
+- [Översättning från svenska till somaliska](https://www.oversattning.se/oversattning-fran-svenska-till-somaliska/) *(Uppdaterad: 2025-09-10 | 1134 ord)*
+- [Översättning från somaliska till svenska](https://www.oversattning.se/oversattning-fran-somaliska-till-svenska/) *(Uppdaterad: 2025-09-10 | 868 ord)*
+- [Översättning från somaliska till engelska](https://www.oversattning.se/oversattning-fran-somaliska-till-engelska/) *(Uppdaterad: 2025-09-10 | 839 ord)*
+- [Översättning från engelska till somaliska](https://www.oversattning.se/oversattning-fran-engelska-till-somaliska/) *(Uppdaterad: 2025-09-09 | 1037 ord)*
+
 ### Tjeckiska (15 artiklar)
 
 - [Är tjeckiska svårt att lära sig?](https://www.oversattning.se/ar-tjeckiska-svart-att-lara-sig/) *(Uppdaterad: 2026-12-25 | 1714 ord)*
@@ -1924,42 +1961,6 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Översättning från litauiska till engelska](https://www.oversattning.se/oversattning-fran-litauiska-till-engelska/) *(Uppdaterad: 2025-09-10 | 832 ord)*
 - [Översättning från engelska till litauiska](https://www.oversattning.se/oversattning-fran-engelska-till-litauiska/) *(Uppdaterad: 2025-09-09 | 930 ord)*
 
-### Slovakiska (15 artiklar)
-
-- [Översättning av personbevis till slovakiska](https://www.oversattning.se/oversattning-av-personbevis-till-slovakiska/) *(Uppdaterad: 2026-12-04 | 1387 ord)*
-- [Översättning av födelsebevis till slovakiska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-slovakiska/) *(Uppdaterad: 2026-11-25 | 1175 ord)*
-- [Översättning av registerutdrag till slovakiska](https://www.oversattning.se/oversattning-av-registerutdrag-till-slovakiska/) *(Uppdaterad: 2026-11-12 | 1155 ord)*
-- [Översättning av vigselbevis till slovakiska](https://www.oversattning.se/oversattning-av-vigselbevis-till-slovakiska/) *(Uppdaterad: 2026-11-05 | 1213 ord)*
-- [Översättning av pass och ID-kort till slovakiska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-slovakiska/) *(Uppdaterad: 2026-10-28 | 1099 ord)*
-- [Slovakiska - Professionell översättning till och från slovakiska](https://www.oversattning.se/slovakiska-oversattning-till-och-fran-slovakiska/) *(Uppdaterad: 2025-09-28 | 770 ord)*
-- [Vilka språk talar man i Slovakien?](https://www.oversattning.se/vilka-sprak-talar-man-i-slovakien/) *(Uppdaterad: 2025-09-28 | 1021 ord)*
-- [10 intressanta fakta om det slovakiska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-slovakiska-spraket/) *(Uppdaterad: 2025-09-28 | 1181 ord)*
-- [Är slovakiska svårt att lära sig?](https://www.oversattning.se/ar-slovakiska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-27 | 985 ord)*
-- [Hur du säger hej på slovakiska: En komplett guide till Slovakiens artiga och hjärtliga hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-slovakiska-en-komplett-guide-till-slovakiens-artiga-och-hjartliga-halsningskultur/) *(Uppdaterad: 2025-09-27 | 1209 ord)*
-- [Slovakiska ord och fraser som är bra att kunna](https://www.oversattning.se/slovakiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-27 | 1375 ord)*
-- [Översättning från svenska till slovakiska](https://www.oversattning.se/oversattning-fran-svenska-till-slovakiska/) *(Uppdaterad: 2025-09-10 | 983 ord)*
-- [Översättning från slovakiska till svenska](https://www.oversattning.se/oversattning-fran-slovakiska-till-svenska/) *(Uppdaterad: 2025-09-10 | 939 ord)*
-- [Översättning från slovakiska till engelska](https://www.oversattning.se/oversattning-fran-slovakiska-till-engelska/) *(Uppdaterad: 2025-09-10 | 1075 ord)*
-- [Översättning från engelska till slovakiska](https://www.oversattning.se/oversattning-fran-engelska-till-slovakiska/) *(Uppdaterad: 2025-09-09 | 924 ord)*
-
-### Somaliska (15 artiklar)
-
-- [Översättning av personbevis till somaliska](https://www.oversattning.se/oversattning-av-personbevis-till-somaliska/) *(Uppdaterad: 2026-12-04 | 1138 ord)*
-- [Översättning av födelsebevis till somaliska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-somaliska/) *(Uppdaterad: 2026-11-25 | 1085 ord)*
-- [Översättning av registerutdrag till somaliska](https://www.oversattning.se/oversattning-av-registerutdrag-till-somaliska/) *(Uppdaterad: 2026-11-13 | 1160 ord)*
-- [Översättning av vigselbevis till somaliska](https://www.oversattning.se/oversattning-av-vigselbevis-till-somaliska/) *(Uppdaterad: 2026-11-05 | 1124 ord)*
-- [Översättning av pass och ID-kort till somaliska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-somaliska/) *(Uppdaterad: 2026-10-28 | 1161 ord)*
-- [Somaliska - Professionell översättning till och från somaliska](https://www.oversattning.se/somaliska-oversattning-till-och-fran-somaliska/) *(Uppdaterad: 2025-09-28 | 923 ord)*
-- [Vilka språk talar man i Somalia?](https://www.oversattning.se/vilka-sprak-talar-man-i-somalia/) *(Uppdaterad: 2025-09-28 | 933 ord)*
-- [10 intressanta fakta om det somaliska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-somaliska-spraket/) *(Uppdaterad: 2025-09-28 | 991 ord)*
-- [Är somaliska svårt att lära sig?](https://www.oversattning.se/ar-somaliska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-28 | 912 ord)*
-- [Hur du säger hej på somaliska: En komplett guide till Somalias vänliga och respektfulla hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-somaliska-en-komplett-guide-till-somalias-vanliga-och-respektfulla-halsningskultur/) *(Uppdaterad: 2025-09-28 | 1567 ord)*
-- [Somaliska ord och fraser som är bra att kunna](https://www.oversattning.se/somaliska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-28 | 1065 ord)*
-- [Översättning från svenska till somaliska](https://www.oversattning.se/oversattning-fran-svenska-till-somaliska/) *(Uppdaterad: 2025-09-10 | 1134 ord)*
-- [Översättning från somaliska till svenska](https://www.oversattning.se/oversattning-fran-somaliska-till-svenska/) *(Uppdaterad: 2025-09-10 | 868 ord)*
-- [Översättning från somaliska till engelska](https://www.oversattning.se/oversattning-fran-somaliska-till-engelska/) *(Uppdaterad: 2025-09-10 | 839 ord)*
-- [Översättning från engelska till somaliska](https://www.oversattning.se/oversattning-fran-engelska-till-somaliska/) *(Uppdaterad: 2025-09-09 | 1037 ord)*
-
 ### Maskinöversättning (15 artiklar)
 
 - [Vetenskapsmännen som knäckte Google Översätt för valsång](https://www.oversattning.se/vetenskapsmannen-som-knackte-google-oversatt-for-valsang/) *(Uppdaterad: 2025-09-09 | 2043 ord)*
@@ -2077,6 +2078,21 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Översättning från amhariska till svenska](https://www.oversattning.se/oversattning-fran-amhariska-till-svenska/) *(Uppdaterad: 2025-09-09 | 868 ord)*
 - [Översättning från amhariska till engelska](https://www.oversattning.se/oversattning-fran-amhariska-till-engelska/) *(Uppdaterad: 2025-09-09 | 1075 ord)*
 
+### Swahili (12 artiklar)
+
+- [Är swahili svårt att lära sig?](https://www.oversattning.se/ar-swahili-svart-att-lara-sig/) *(Uppdaterad: 2026-12-29 | 1530 ord)*
+- [Swahili på frammarsch: Från handelslingua till digitalt storstöd](https://www.oversattning.se/swahili-pa-frammarsch-fran-handelslingua-till-digitalt-storstod/) *(Uppdaterad: 2026-10-13 | 3015 ord)*
+- [Vilka språk talar man i Kenya?](https://www.oversattning.se/vilka-sprak-talar-man-i-kenya/) *(Uppdaterad: 2025-09-28 | 988 ord)*
+- [Vilka språk talar man i Tanzania?](https://www.oversattning.se/vilka-sprak-talar-man-i-tanzania/) *(Uppdaterad: 2025-09-28 | 1059 ord)*
+- [Vilka språk talar man i Uganda?](https://www.oversattning.se/vilka-sprak-talar-man-i-uganda/) *(Uppdaterad: 2025-09-28 | 1035 ord)*
+- [10 intressanta fakta om språket swahili](https://www.oversattning.se/10-intressanta-fakta-om-spraket-swahili/) *(Uppdaterad: 2025-09-28 | 1146 ord)*
+- [Så säger du "Hej" på swahili – en levande hälsningskultur från Östafrikas hjärta](https://www.oversattning.se/sa-sager-du-hej-pa-swahili-en-levande-halsningskultur-fran-ostafrikas-hjarta/) *(Uppdaterad: 2025-09-28 | 1217 ord)*
+- [Ord och fraser på swahili som är bra att kunna](https://www.oversattning.se/ord-och-fraser-pa-swahili-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-28 | 1434 ord)*
+- [Översättning från swahili till svenska](https://www.oversattning.se/oversattning-fran-swahili-till-svenska/) *(Uppdaterad: 2025-09-10 | 1054 ord)*
+- [Översättning från swahili till engelska](https://www.oversattning.se/oversattning-fran-swahili-till-engelska/) *(Uppdaterad: 2025-09-10 | 856 ord)*
+- [Översättning från svenska till swahili](https://www.oversattning.se/oversattning-fran-svenska-till-swahili/) *(Uppdaterad: 2025-09-10 | 1019 ord)*
+- [Översättning från engelska till swahili](https://www.oversattning.se/oversattning-fran-engelska-till-swahili/) *(Uppdaterad: 2025-09-09 | 1039 ord)*
+
 ### Tigrinska (12 artiklar)
 
 - [Är tigrinska svårt att lära sig?](https://www.oversattning.se/ar-tigrinska-svart-att-lara-sig/) *(Uppdaterad: 2026-12-25 | 1524 ord)*
@@ -2091,21 +2107,6 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Översättning från tigrinja till engelska](https://www.oversattning.se/oversattning-fran-tigrinja-till-engelska/) *(Uppdaterad: 2025-09-10 | 902 ord)*
 - [Översättning från svenska till tigrinska](https://www.oversattning.se/oversattning-fran-svenska-till-tigrinska/) *(Uppdaterad: 2025-09-10 | 902 ord)*
 - [Översättning från engelska till tigrinska](https://www.oversattning.se/oversattning-fran-engelska-till-tigrinska/) *(Uppdaterad: 2025-09-10 | 984 ord)*
-
-### Swahili (12 artiklar)
-
-- [Swahili på frammarsch: Från handelslingua till digitalt storstöd](https://www.oversattning.se/swahili-pa-frammarsch-fran-handelslingua-till-digitalt-storstod/) *(Uppdaterad: 2026-10-13 | 3015 ord)*
-- [Vilka språk talar man i Kenya?](https://www.oversattning.se/vilka-sprak-talar-man-i-kenya/) *(Uppdaterad: 2025-09-28 | 988 ord)*
-- [Vilka språk talar man i Tanzania?](https://www.oversattning.se/vilka-sprak-talar-man-i-tanzania/) *(Uppdaterad: 2025-09-28 | 1059 ord)*
-- [Vilka språk talar man i Uganda?](https://www.oversattning.se/vilka-sprak-talar-man-i-uganda/) *(Uppdaterad: 2025-09-28 | 1035 ord)*
-- [10 intressanta fakta om språket swahili](https://www.oversattning.se/10-intressanta-fakta-om-spraket-swahili/) *(Uppdaterad: 2025-09-28 | 1146 ord)*
-- [Är swahili svårt att lära sig?](https://www.oversattning.se/ar-swahili-svart-att-lara-sig/) *(Uppdaterad: 2025-09-28 | 794 ord)*
-- [Så säger du "Hej" på swahili – en levande hälsningskultur från Östafrikas hjärta](https://www.oversattning.se/sa-sager-du-hej-pa-swahili-en-levande-halsningskultur-fran-ostafrikas-hjarta/) *(Uppdaterad: 2025-09-28 | 1217 ord)*
-- [Ord och fraser på swahili som är bra att kunna](https://www.oversattning.se/ord-och-fraser-pa-swahili-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-28 | 1434 ord)*
-- [Översättning från swahili till svenska](https://www.oversattning.se/oversattning-fran-swahili-till-svenska/) *(Uppdaterad: 2025-09-10 | 1054 ord)*
-- [Översättning från swahili till engelska](https://www.oversattning.se/oversattning-fran-swahili-till-engelska/) *(Uppdaterad: 2025-09-10 | 856 ord)*
-- [Översättning från svenska till swahili](https://www.oversattning.se/oversattning-fran-svenska-till-swahili/) *(Uppdaterad: 2025-09-10 | 1019 ord)*
-- [Översättning från engelska till swahili](https://www.oversattning.se/oversattning-fran-engelska-till-swahili/) *(Uppdaterad: 2025-09-09 | 1039 ord)*
 
 ### Indonesiska (12 artiklar)
 
@@ -2221,6 +2222,19 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Översättning från azerbajdzjanska till svenska](https://www.oversattning.se/oversattning-fran-azerbajdzjanska-till-svenska/) *(Uppdaterad: 2025-09-09 | 1141 ord)*
 - [Översättning från azerbajdzjanska till engelska](https://www.oversattning.se/oversattning-fran-azerbajdzjanska-till-engelska/) *(Uppdaterad: 2025-09-09 | 916 ord)*
 
+### Slovenska (10 artiklar)
+
+- [Är slovenska svårt att lära sig?](https://www.oversattning.se/ar-slovenska-svart-att-lara-sig/) *(Uppdaterad: 2026-12-29 | 1566 ord)*
+- [Slovenska - Professionell översättning till och från slovenska](https://www.oversattning.se/slovenska-oversattning-till-och-fran-slovenska/) *(Uppdaterad: 2025-09-28 | 687 ord)*
+- [Vilka språk talar man i Slovenien?](https://www.oversattning.se/vilka-sprak-talar-man-i-slovenien/) *(Uppdaterad: 2025-09-28 | 946 ord)*
+- [10 intressanta fakta om det slovenska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-slovenska-spraket/) *(Uppdaterad: 2025-09-28 | 1166 ord)*
+- [Hur du säger hej på slovenska: En komplett guide till Sloveniens varma och respektfulla hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-slovenska-en-komplett-guide-till-sloveniens-varma-och-respektfulla-halsningskultur/) *(Uppdaterad: 2025-09-28 | 1079 ord)*
+- [Slovenska ord och fraser som är bra att kunna](https://www.oversattning.se/slovenska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-28 | 1591 ord)*
+- [Översättning från svenska till slovenska](https://www.oversattning.se/oversattning-fran-svenska-till-slovenska/) *(Uppdaterad: 2025-09-10 | 1119 ord)*
+- [Översättning från slovenska till svenska](https://www.oversattning.se/oversattning-fran-slovenska-till-svenska/) *(Uppdaterad: 2025-09-10 | 858 ord)*
+- [Översättning från slovenska till engelska](https://www.oversattning.se/oversattning-fran-slovenska-till-engelska/) *(Uppdaterad: 2025-09-10 | 933 ord)*
+- [Översättning från engelska till slovenska](https://www.oversattning.se/oversattning-fran-engelska-till-slovenska/) *(Uppdaterad: 2025-09-09 | 1125 ord)*
+
 ### Vietnamesiska (10 artiklar)
 
 - [Är vietnamesiska svårt att lära sig?](https://www.oversattning.se/ar-vietnamesiska-svart-att-lara-sig/) *(Uppdaterad: 2026-12-22 | 1333 ord)*
@@ -2272,19 +2286,6 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Översättning från kazakiska till svenska](https://www.oversattning.se/oversattning-fran-kazakiska-till-svenska/) *(Uppdaterad: 2025-09-10 | 1021 ord)*
 - [Översättning från kazakiska till engelska](https://www.oversattning.se/oversattning-fran-kazakiska-till-engelska/) *(Uppdaterad: 2025-09-10 | 913 ord)*
 - [Översättning från engelska till kazakiska](https://www.oversattning.se/oversattning-fran-engelska-till-kazakiska/) *(Uppdaterad: 2025-09-09 | 988 ord)*
-
-### Slovenska (10 artiklar)
-
-- [Slovenska - Professionell översättning till och från slovenska](https://www.oversattning.se/slovenska-oversattning-till-och-fran-slovenska/) *(Uppdaterad: 2025-09-28 | 687 ord)*
-- [Vilka språk talar man i Slovenien?](https://www.oversattning.se/vilka-sprak-talar-man-i-slovenien/) *(Uppdaterad: 2025-09-28 | 946 ord)*
-- [10 intressanta fakta om det slovenska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-slovenska-spraket/) *(Uppdaterad: 2025-09-28 | 1166 ord)*
-- [Är slovenska svårt att lära sig?](https://www.oversattning.se/ar-slovenska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-28 | 953 ord)*
-- [Hur du säger hej på slovenska: En komplett guide till Sloveniens varma och respektfulla hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-slovenska-en-komplett-guide-till-sloveniens-varma-och-respektfulla-halsningskultur/) *(Uppdaterad: 2025-09-28 | 1079 ord)*
-- [Slovenska ord och fraser som är bra att kunna](https://www.oversattning.se/slovenska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-28 | 1591 ord)*
-- [Översättning från svenska till slovenska](https://www.oversattning.se/oversattning-fran-svenska-till-slovenska/) *(Uppdaterad: 2025-09-10 | 1119 ord)*
-- [Översättning från slovenska till svenska](https://www.oversattning.se/oversattning-fran-slovenska-till-svenska/) *(Uppdaterad: 2025-09-10 | 858 ord)*
-- [Översättning från slovenska till engelska](https://www.oversattning.se/oversattning-fran-slovenska-till-engelska/) *(Uppdaterad: 2025-09-10 | 933 ord)*
-- [Översättning från engelska till slovenska](https://www.oversattning.se/oversattning-fran-engelska-till-slovenska/) *(Uppdaterad: 2025-09-09 | 1125 ord)*
 
 ### Pashto (10 artiklar)
 
@@ -2787,6 +2788,13 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Är arameiska svårt att lära sig?](https://www.oversattning.se/ar-arameiska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-16 | 1087 ord)*
 - [Arameiska ord och fraser som är bra att kunna](https://www.oversattning.se/arameiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-16 | 1447 ord)*
 
+### Sundanesiska (4 artiklar)
+
+- [Är sundanesiska svårt att lära sig?](https://www.oversattning.se/ar-sundanesiska-svart-att-lara-sig/) *(Uppdaterad: 2026-12-29 | 1543 ord)*
+- [10 intressanta fakta om det sundanesiska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-sundanesiska-spraket/) *(Uppdaterad: 2025-09-28 | 1275 ord)*
+- [Hur du säger hej på sundanesiska: En komplett guide till Sundas artiga och varma hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-sundanesiska-en-komplett-guide-till-sundas-artiga-och-varma-halsningskultur/) *(Uppdaterad: 2025-09-28 | 1318 ord)*
+- [Sundanesiska ord och fraser som är bra att kunna](https://www.oversattning.se/sundanesiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-28 | 1297 ord)*
+
 ### Tadzjikiska (4 artiklar)
 
 - [Är tadzjikiska svårt att lära sig?](https://www.oversattning.se/ar-tadzjikiska-svart-att-lara-sig/) *(Uppdaterad: 2026-12-28 | 1615 ord)*
@@ -2814,13 +2822,6 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [10 intressanta fakta om språket meänkieli](https://www.oversattning.se/10-intressanta-fakta-om-spraket-meankieli/) *(Uppdaterad: 2025-09-22 | 1368 ord)*
 - [Är meänkieli svårt att lära sig?](https://www.oversattning.se/ar-meankieli-svart-att-lara-sig/) *(Uppdaterad: 2025-09-22 | 833 ord)*
 - [Ord och fraser på meänkieli som är bra att kunna](https://www.oversattning.se/ord-och-fraser-pa-meankieli-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-22 | 1563 ord)*
-
-### Sundanesiska (4 artiklar)
-
-- [10 intressanta fakta om det sundanesiska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-sundanesiska-spraket/) *(Uppdaterad: 2025-09-28 | 1275 ord)*
-- [Är sundanesiska svårt att lära sig?](https://www.oversattning.se/ar-sundanesiska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-28 | 728 ord)*
-- [Hur du säger hej på sundanesiska: En komplett guide till Sundas artiga och varma hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-sundanesiska-en-komplett-guide-till-sundas-artiga-och-varma-halsningskultur/) *(Uppdaterad: 2025-09-28 | 1318 ord)*
-- [Sundanesiska ord och fraser som är bra att kunna](https://www.oversattning.se/sundanesiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-28 | 1297 ord)*
 
 ### Sindhi (4 artiklar)
 
