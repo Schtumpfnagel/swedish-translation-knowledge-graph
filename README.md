@@ -36,7 +36,7 @@ configs:
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23759753.svg)](https://doi.org/10.5281/zenodo.23759753)
 
-> **Open Linguistic, Terminology & Localization Knowledge Graph** omfattande **176 dokumenterade språksidor**, **15 fack- och branschsidor** samt **2414 fackartiklar och språkkombinationer** från **[TOTAL översättningsbyrå (oversattning.se)](https://www.oversattning.se/)**.
+> **Open Linguistic, Terminology & Localization Knowledge Graph** omfattande **176 dokumenterade språksidor**, **15 fack- och branschsidor** samt **2415 fackartiklar och språkkombinationer** från **[TOTAL översättningsbyrå (oversattning.se)](https://www.oversattning.se/)**.
 
 ## Översikt & Syfte (RAG / NLP / Lingvistisk Referensdata)
 
@@ -49,16 +49,16 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - **Maskinläsbar AI-indexfil (`llms.txt`):** [https://www.oversattning.se/llms.txt](https://www.oversattning.se/llms.txt)
 - **Utökad AI-korpus (`llms-full.txt`):** [https://www.oversattning.se/llms-full.txt](https://www.oversattning.se/llms-full.txt)
 - **Hugging Face Dataset Hub:** [https://huggingface.co/datasets/Schtumpfnagel/swedish-translation-knowledge-graph](https://huggingface.co/datasets/Schtumpfnagel/swedish-translation-knowledge-graph)
-- **Senast synkroniserad:** `2026-12-31`
+- **Senast synkroniserad:** `2027-01-01`
 
 ## Filer i Datasetet
 
 | Filväg | Format | Innehåll | Antal poster |
 | :--- | :--- | :--- | :---: |
-| `data/articles/train.jsonl` | JSON Lines | Samtliga fackartiklar, språkguider & språkkombinationer (Hugging Face Viewer Default) | 2414 |
+| `data/articles/train.jsonl` | JSON Lines | Samtliga fackartiklar, språkguider & språkkombinationer (Hugging Face Viewer Default) | 2415 |
 | `data/languages/train.jsonl` | JSON Lines | Komplett språkkatalog med kanoniska Pillar-URL:er under `/sprak/` (Hugging Face Viewer Subset) | 176 |
-| `data/articles-corpus.jsonl` | JSON Lines | Speglad korpusfil i rotmappen `data/` | 2414 |
-| `data/articles-summary.csv` | CSV | Tabulär översikt över alla artiklar, primär silo, kopplade språk och kanonisk URL | 2414 |
+| `data/articles-corpus.jsonl` | JSON Lines | Speglad korpusfil i rotmappen `data/` | 2415 |
+| `data/articles-summary.csv` | CSV | Tabulär översikt över alla artiklar, primär silo, kopplade språk och kanonisk URL | 2415 |
 | `data/languages.jsonl` | JSON Lines | Speglad språkkatalog i rotmappen `data/` | 176 |
 | `data/languages.csv` | CSV | Tabulär språkmatris med språknamn, slug, Pillar-URL och sammanfattning | 176 |
 
@@ -261,7 +261,7 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 | **[Yoruba](https://www.oversattning.se/sprak/yoruba/)** | `https://www.oversattning.se/sprak/yoruba/` | Professionell översättning till och från yoruba. Auktoriserade översättare och facköversättare med modersmålskompeten... |
 | **[Zulu](https://www.oversattning.se/sprak/zulu/)** | `https://www.oversattning.se/sprak/zulu/` | Professionell översättning till och från zulu. Auktoriserade översättare och facköversättare med modersmålskompetens ... |
 
-## 3. Fackartiklar, Språkguider & Språkkombinationer (2414 Artiklar per Ämnessilo)
+## 3. Fackartiklar, Språkguider & Språkkombinationer (2415 Artiklar per Ämnessilo)
 
 ### Artiklar &amp; Språkguider (424 artiklar)
 
@@ -1251,8 +1251,9 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Internationell företagskommunikation: Därför räcker inte engelska alltid till](https://www.oversattning.se/internationell-foretagskommunikation-darfor-racker-inte-engelska-alltid-till/) *(Uppdaterad: 2025-09-08 | 1408 ord)*
 - [Din webbutik på engelska: Så ökar du försäljningen genom smart översättning](https://www.oversattning.se/din-webbutik-pa-engelska-sa-okar-du-forsaljningen-genom-smart-oversattning/) *(Uppdaterad: 2025-09-06 | 1280 ord)*
 
-### Allmänt (38 artiklar)
+### Allmänt (39 artiklar)
 
+- [Navigera språkliga hierarkier vid etablering på den thailändska marknaden](https://www.oversattning.se/navigera-sprakliga-hierarkier-vid-etablering-pa-den-thailandska-marknaden/) *(Uppdaterad: 2027-01-01 | 1353 ord)*
 - [Varför vissa språk väljer att uttrycka känslor genom kroppsdelar](https://www.oversattning.se/varfor-vissa-sprak-valjer-att-uttrycka-kanslor-genom-kroppsdelar/) *(Uppdaterad: 2026-12-31 | 1489 ord)*
 - [Strategier för att implementera flerspråkig röststyrning i moderna IoT-lösningar](https://www.oversattning.se/strategier-for-att-implementera-flersprakig-roststyrning-i-moderna-iot-losningar/) *(Uppdaterad: 2026-12-30 | 1680 ord)*
 - [Säkra budskapet genom att använda bakåtöversättning som kvalitetskontroll](https://www.oversattning.se/sakra-budskapet-genom-att-anvanda-bakatoversattning-som-kvalitetskontroll/) *(Uppdaterad: 2026-12-29 | 1091 ord)*
@@ -1483,6 +1484,29 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Vanligaste språkmissarna på svenska företags hemsidor – har du gjort dessa fel?](https://www.oversattning.se/vanligaste-sprakmissarna-pa-svenska-foretags-hemsidor-har-du-gjort-dessa-fel/) *(Uppdaterad: 2025-09-09 | 1933 ord)*
 - [Översättning från engelska till svenska](https://www.oversattning.se/oversattning-fran-engelska-till-svenska/) *(Uppdaterad: 2025-09-09 | 1007 ord)*
 
+### Rumänska (20 artiklar)
+
+- [Är rumänska svårt att lära sig?](https://www.oversattning.se/ar-rumanska-svart-att-lara-sig/) *(Uppdaterad: 2027-01-01 | 1479 ord)*
+- [Översättning av personbevis till rumänska](https://www.oversattning.se/oversattning-av-personbevis-till-rumanska/) *(Uppdaterad: 2026-12-10 | 1090 ord)*
+- [Översättning av födelsebevis till rumänska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-rumanska/) *(Uppdaterad: 2026-11-23 | 1299 ord)*
+- [Översättning av registerutdrag till rumänska](https://www.oversattning.se/oversattning-av-registerutdrag-till-rumanska/) *(Uppdaterad: 2026-11-11 | 1112 ord)*
+- [Översättning av vigselbevis till rumänska](https://www.oversattning.se/oversattning-av-vigselbevis-till-rumanska/) *(Uppdaterad: 2026-11-04 | 1533 ord)*
+- [Översättning av pass och ID-kort till rumänska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-rumanska/) *(Uppdaterad: 2026-10-27 | 1118 ord)*
+- [Rumänska - Professionell översättning till och från rumänska](https://www.oversattning.se/rumanska-oversattning-till-och-fran-rumanska/) *(Uppdaterad: 2025-09-26 | 802 ord)*
+- [Vilka språk talar man i Moldavien?](https://www.oversattning.se/vilka-sprak-talar-man-i-moldavien/) *(Uppdaterad: 2025-09-26 | 972 ord)*
+- [Vilka språk talar man i Rumänien?](https://www.oversattning.se/vilka-sprak-talar-man-i-rumanien/) *(Uppdaterad: 2025-09-26 | 941 ord)*
+- [10 intressanta fakta om det rumänska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-rumanska-spraket/) *(Uppdaterad: 2025-09-26 | 1191 ord)*
+- [Hur du säger hej på rumänska: En komplett guide till Rumäniens varma och respektfulla hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-rumanska-en-komplett-guide-till-rumaniens-varma-och-respektfulla-halsningskultur/) *(Uppdaterad: 2025-09-26 | 1100 ord)*
+- [Rumänska ord och fraser som är bra att kunna](https://www.oversattning.se/rumanska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-26 | 1099 ord)*
+- [Översättning från svenska till rumänska](https://www.oversattning.se/oversattning-fran-svenska-till-rumanska/) *(Uppdaterad: 2025-09-10 | 1014 ord)*
+- [Översättning från svenska till moldaviska](https://www.oversattning.se/oversattning-fran-svenska-till-moldaviska/) *(Uppdaterad: 2025-09-10 | 999 ord)*
+- [Översättning från rumänska till svenska](https://www.oversattning.se/oversattning-fran-rumanska-till-svenska/) *(Uppdaterad: 2025-09-10 | 776 ord)*
+- [Översättning från rumänska till engelska](https://www.oversattning.se/oversattning-fran-rumanska-till-engelska/) *(Uppdaterad: 2025-09-10 | 986 ord)*
+- [Översättning från moldaviska till svenska](https://www.oversattning.se/oversattning-fran-moldaviska-till-svenska/) *(Uppdaterad: 2025-09-10 | 1103 ord)*
+- [Översättning från moldaviska till engelska](https://www.oversattning.se/oversattning-fran-moldaviska-till-engelska/) *(Uppdaterad: 2025-09-10 | 908 ord)*
+- [Översättning från engelska till rumänska](https://www.oversattning.se/oversattning-fran-engelska-till-rumanska/) *(Uppdaterad: 2025-09-09 | 1047 ord)*
+- [Översättning från engelska till moldaviska](https://www.oversattning.se/oversattning-fran-engelska-till-moldaviska/) *(Uppdaterad: 2025-09-09 | 1076 ord)*
+
 ### Kinesiska (20 artiklar)
 
 - [Översättning av personbevis till kinesiska](https://www.oversattning.se/oversattning-av-personbevis-till-kinesiska/) *(Uppdaterad: 2026-12-11 | 1103 ord)*
@@ -1505,29 +1529,6 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Översättning från kinesiska till engelska](https://www.oversattning.se/oversattning-fran-kinesiska-till-engelska/) *(Uppdaterad: 2025-09-10 | 1120 ord)*
 - [Översättning från engelska till kinesiska](https://www.oversattning.se/oversattning-fran-engelska-till-kinesiska/) *(Uppdaterad: 2025-09-09 | 984 ord)*
 - [Brist på engelska, kinesiska och arabiska tolkar och översättare i EU](https://www.oversattning.se/brist-pa-engelska-kinesiska-och-arabiska-tolkar-och-oversattare-i-eu/) *(Uppdaterad: 2025-09-06 | 437 ord)*
-
-### Rumänska (20 artiklar)
-
-- [Översättning av personbevis till rumänska](https://www.oversattning.se/oversattning-av-personbevis-till-rumanska/) *(Uppdaterad: 2026-12-10 | 1090 ord)*
-- [Översättning av födelsebevis till rumänska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-rumanska/) *(Uppdaterad: 2026-11-23 | 1299 ord)*
-- [Översättning av registerutdrag till rumänska](https://www.oversattning.se/oversattning-av-registerutdrag-till-rumanska/) *(Uppdaterad: 2026-11-11 | 1112 ord)*
-- [Översättning av vigselbevis till rumänska](https://www.oversattning.se/oversattning-av-vigselbevis-till-rumanska/) *(Uppdaterad: 2026-11-04 | 1533 ord)*
-- [Översättning av pass och ID-kort till rumänska](https://www.oversattning.se/oversattning-av-pass-och-id-kort-till-rumanska/) *(Uppdaterad: 2026-10-27 | 1118 ord)*
-- [Rumänska - Professionell översättning till och från rumänska](https://www.oversattning.se/rumanska-oversattning-till-och-fran-rumanska/) *(Uppdaterad: 2025-09-26 | 802 ord)*
-- [Vilka språk talar man i Moldavien?](https://www.oversattning.se/vilka-sprak-talar-man-i-moldavien/) *(Uppdaterad: 2025-09-26 | 972 ord)*
-- [Vilka språk talar man i Rumänien?](https://www.oversattning.se/vilka-sprak-talar-man-i-rumanien/) *(Uppdaterad: 2025-09-26 | 941 ord)*
-- [10 intressanta fakta om det rumänska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-rumanska-spraket/) *(Uppdaterad: 2025-09-26 | 1191 ord)*
-- [Är rumänska svårt att lära sig?](https://www.oversattning.se/ar-rumanska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-26 | 923 ord)*
-- [Hur du säger hej på rumänska: En komplett guide till Rumäniens varma och respektfulla hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-rumanska-en-komplett-guide-till-rumaniens-varma-och-respektfulla-halsningskultur/) *(Uppdaterad: 2025-09-26 | 1100 ord)*
-- [Rumänska ord och fraser som är bra att kunna](https://www.oversattning.se/rumanska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-26 | 1099 ord)*
-- [Översättning från svenska till rumänska](https://www.oversattning.se/oversattning-fran-svenska-till-rumanska/) *(Uppdaterad: 2025-09-10 | 1014 ord)*
-- [Översättning från svenska till moldaviska](https://www.oversattning.se/oversattning-fran-svenska-till-moldaviska/) *(Uppdaterad: 2025-09-10 | 999 ord)*
-- [Översättning från rumänska till svenska](https://www.oversattning.se/oversattning-fran-rumanska-till-svenska/) *(Uppdaterad: 2025-09-10 | 776 ord)*
-- [Översättning från rumänska till engelska](https://www.oversattning.se/oversattning-fran-rumanska-till-engelska/) *(Uppdaterad: 2025-09-10 | 986 ord)*
-- [Översättning från moldaviska till svenska](https://www.oversattning.se/oversattning-fran-moldaviska-till-svenska/) *(Uppdaterad: 2025-09-10 | 1103 ord)*
-- [Översättning från moldaviska till engelska](https://www.oversattning.se/oversattning-fran-moldaviska-till-engelska/) *(Uppdaterad: 2025-09-10 | 908 ord)*
-- [Översättning från engelska till rumänska](https://www.oversattning.se/oversattning-fran-engelska-till-rumanska/) *(Uppdaterad: 2025-09-09 | 1047 ord)*
-- [Översättning från engelska till moldaviska](https://www.oversattning.se/oversattning-fran-engelska-till-moldaviska/) *(Uppdaterad: 2025-09-09 | 1076 ord)*
 
 ### Persiska (19 artiklar)
 
@@ -1575,6 +1576,7 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 
 ### Ryska (17 artiklar)
 
+- [Är ryska svårt att lära sig?](https://www.oversattning.se/ar-ryska-svart-att-lara-sig/) *(Uppdaterad: 2027-01-01 | 1596 ord)*
 - [Översättning av personbevis till ryska](https://www.oversattning.se/oversattning-av-personbevis-till-ryska/) *(Uppdaterad: 2026-12-10 | 1303 ord)*
 - [Översättning av födelsebevis till ryska](https://www.oversattning.se/oversattning-av-fodelsebevis-till-ryska/) *(Uppdaterad: 2026-11-23 | 1207 ord)*
 - [Översättning av registerutdrag till ryska](https://www.oversattning.se/oversattning-av-registerutdrag-till-ryska/) *(Uppdaterad: 2026-11-11 | 1152 ord)*
@@ -1584,7 +1586,6 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Ryska - Professionell översättning till och från ryska](https://www.oversattning.se/ryska-oversattning-till-och-fran-ryska/) *(Uppdaterad: 2025-09-26 | 740 ord)*
 - [Vilka språk talar man i Tadzjikistan?](https://www.oversattning.se/vilka-sprak-talar-man-i-tadzjikistan/) *(Uppdaterad: 2025-09-26 | 996 ord)*
 - [10 intressanta fakta om det ryska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-ryska-spraket/) *(Uppdaterad: 2025-09-26 | 1292 ord)*
-- [Är ryska svårt att lära sig?](https://www.oversattning.se/ar-ryska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-26 | 988 ord)*
 - [Hur du säger hej på ryska: En komplett guide till Rysslands artiga och traditionsrika hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-ryska-en-komplett-guide-till-rysslands-artiga-och-traditionsrika-halsningskultur/) *(Uppdaterad: 2025-09-26 | 1219 ord)*
 - [Ryska ord och fraser som är bra att kunna](https://www.oversattning.se/ryska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-26 | 1644 ord)*
 - [Vilka språk talar man i Ryssland?](https://www.oversattning.se/vilka-sprak-talar-man-i-ryssland/) *(Uppdaterad: 2025-09-16 | 924 ord)*
@@ -2582,6 +2583,22 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Hur du säger hej på katalanska: En komplett guide till Kataloniens stolta hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-katalanska-en-komplett-guide-till-kataloniens-stolta-halsningskultur/) *(Uppdaterad: 2025-09-20 | 1014 ord)*
 - [Katalanska ord och fraser som är bra att kunna](https://www.oversattning.se/katalanska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-20 | 1585 ord)*
 
+### Romani (5 artiklar)
+
+- [Är romani svårt att lära sig?](https://www.oversattning.se/ar-romani-svart-att-lara-sig/) *(Uppdaterad: 2027-01-01 | 1186 ord)*
+- [8 bortglömda lånord från romani som fortfarande lever i svenskan](https://www.oversattning.se/8-bortglomda-lanord-fran-romani-som-fortfarande-lever-i-svenskan/) *(Uppdaterad: 2026-10-16 | 1101 ord)*
+- [10 intressanta fakta om språket romani](https://www.oversattning.se/10-intressanta-fakta-om-spraket-romani/) *(Uppdaterad: 2025-09-26 | 1263 ord)*
+- [Hur du säger hej på romani: En komplett guide till romernas varma och traditionsrika hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-romani-en-komplett-guide-till-romernas-varma-och-traditionsrika-halsningskultur/) *(Uppdaterad: 2025-09-26 | 1045 ord)*
+- [Ord och fraser på romani som är bra att kunna](https://www.oversattning.se/ord-och-fraser-pa-romani-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-26 | 1467 ord)*
+
+### Rwanda (5 artiklar)
+
+- [Är rwanda svårt att lära sig?](https://www.oversattning.se/ar-rwanda-svart-att-lara-sig/) *(Uppdaterad: 2027-01-01 | 1684 ord)*
+- [Vilka språk talar man i Rwanda?](https://www.oversattning.se/vilka-sprak-talar-man-i-rwanda/) *(Uppdaterad: 2025-09-26 | 922 ord)*
+- [10 intressanta fakta om språket rwanda](https://www.oversattning.se/10-intressanta-fakta-om-spraket-rwanda/) *(Uppdaterad: 2025-09-26 | 903 ord)*
+- [Hur du säger hej på rwandiska (kinyarwanda): En komplett guide till Rwandas varma och respektfulla hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-rwandiska-kinyarwanda-en-komplett-guide-till-rwandas-varma-och-respektfulla-halsningskultur/) *(Uppdaterad: 2025-09-26 | 1020 ord)*
+- [Ord och fraser på rwanda som är bra att kunna](https://www.oversattning.se/ord-och-fraser-pa-rwanda-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-26 | 1355 ord)*
+
 ### Samoanska (5 artiklar)
 
 - [Är samoanska svårt att lära sig?](https://www.oversattning.se/ar-samoanska-svart-att-lara-sig/) *(Uppdaterad: 2026-12-31 | 1567 ord)*
@@ -2670,14 +2687,6 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Är flamländska svårt att lära sig?](https://www.oversattning.se/ar-flamlandska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-19 | 922 ord)*
 - [Flamländska ord och fraser som är bra att kunna](https://www.oversattning.se/flamlandska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-19 | 1211 ord)*
 
-### Romani (5 artiklar)
-
-- [8 bortglömda lånord från romani som fortfarande lever i svenskan](https://www.oversattning.se/8-bortglomda-lanord-fran-romani-som-fortfarande-lever-i-svenskan/) *(Uppdaterad: 2026-10-16 | 1101 ord)*
-- [10 intressanta fakta om språket romani](https://www.oversattning.se/10-intressanta-fakta-om-spraket-romani/) *(Uppdaterad: 2025-09-26 | 1263 ord)*
-- [Är romani svårt att lära sig?](https://www.oversattning.se/ar-romani-svart-att-lara-sig/) *(Uppdaterad: 2025-09-26 | 908 ord)*
-- [Hur du säger hej på romani: En komplett guide till romernas varma och traditionsrika hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-romani-en-komplett-guide-till-romernas-varma-och-traditionsrika-halsningskultur/) *(Uppdaterad: 2025-09-26 | 1045 ord)*
-- [Ord och fraser på romani som är bra att kunna](https://www.oversattning.se/ord-och-fraser-pa-romani-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-26 | 1467 ord)*
-
 ### Malagassiska (5 artiklar)
 
 - [Hur du säger hej på malagassiska: En komplett guide till Madagaskars vänliga och traditionsrika hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-malagassiska-en-komplett-guide-till-madagaskars-vanliga-och-traditionsrika-halsningskultur/) *(Uppdaterad: 2026-10-15 | 1521 ord)*
@@ -2685,14 +2694,6 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [10 intressanta fakta om det malagassiska språket](https://www.oversattning.se/10-intressanta-fakta-om-det-malagassiska-spraket/) *(Uppdaterad: 2025-09-22 | 1165 ord)*
 - [Är malagassiska svårt att lära sig?](https://www.oversattning.se/ar-malagassiska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-22 | 878 ord)*
 - [Malagassiska ord och fraser som är bra att kunna](https://www.oversattning.se/malagassiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-22 | 1333 ord)*
-
-### Rwanda (5 artiklar)
-
-- [Vilka språk talar man i Rwanda?](https://www.oversattning.se/vilka-sprak-talar-man-i-rwanda/) *(Uppdaterad: 2025-09-26 | 922 ord)*
-- [10 intressanta fakta om språket rwanda](https://www.oversattning.se/10-intressanta-fakta-om-spraket-rwanda/) *(Uppdaterad: 2025-09-26 | 903 ord)*
-- [Är rwanda svårt att lära sig?](https://www.oversattning.se/ar-rwanda-svart-att-lara-sig/) *(Uppdaterad: 2025-09-26 | 719 ord)*
-- [Hur du säger hej på rwandiska (kinyarwanda): En komplett guide till Rwandas varma och respektfulla hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-rwandiska-kinyarwanda-en-komplett-guide-till-rwandas-varma-och-respektfulla-halsningskultur/) *(Uppdaterad: 2025-09-26 | 1020 ord)*
-- [Ord och fraser på rwanda som är bra att kunna](https://www.oversattning.se/ord-och-fraser-pa-rwanda-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-26 | 1355 ord)*
 
 ### Oriya (5 artiklar)
 
@@ -2790,6 +2791,13 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [Är arameiska svårt att lära sig?](https://www.oversattning.se/ar-arameiska-svart-att-lara-sig/) *(Uppdaterad: 2025-09-16 | 1087 ord)*
 - [Arameiska ord och fraser som är bra att kunna](https://www.oversattning.se/arameiska-ord-och-fraser-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-16 | 1447 ord)*
 
+### Quechua (4 artiklar)
+
+- [Är quechua svårt att lära sig?](https://www.oversattning.se/ar-quechua-svart-att-lara-sig/) *(Uppdaterad: 2027-01-01 | 1395 ord)*
+- [10 intressanta fakta om språket quechua](https://www.oversattning.se/10-intressanta-fakta-om-spraket-quechua/) *(Uppdaterad: 2025-09-26 | 1210 ord)*
+- [Hur du säger hej på quechua: En komplett guide till Andernas varma och respektfulla hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-quechua-en-komplett-guide-till-andernas-varma-och-respektfulla-halsningskultur/) *(Uppdaterad: 2025-09-26 | 1018 ord)*
+- [Ord och fraser på quechua som är bra att kunna](https://www.oversattning.se/ord-och-fraser-pa-quechua-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-26 | 1849 ord)*
+
 ### Samiska (4 artiklar)
 
 - [Är samiska svårt att lära sig?](https://www.oversattning.se/ar-samiska-svart-att-lara-sig/) *(Uppdaterad: 2026-12-31 | 1403 ord)*
@@ -2845,13 +2853,6 @@ Detta öppna dataset är utformat för språkteknologisk forskning, Retrieval-Au
 - [10 intressanta fakta om språket meänkieli](https://www.oversattning.se/10-intressanta-fakta-om-spraket-meankieli/) *(Uppdaterad: 2025-09-22 | 1368 ord)*
 - [Är meänkieli svårt att lära sig?](https://www.oversattning.se/ar-meankieli-svart-att-lara-sig/) *(Uppdaterad: 2025-09-22 | 833 ord)*
 - [Ord och fraser på meänkieli som är bra att kunna](https://www.oversattning.se/ord-och-fraser-pa-meankieli-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-22 | 1563 ord)*
-
-### Quechua (4 artiklar)
-
-- [10 intressanta fakta om språket quechua](https://www.oversattning.se/10-intressanta-fakta-om-spraket-quechua/) *(Uppdaterad: 2025-09-26 | 1210 ord)*
-- [Är quechua svårt att lära sig?](https://www.oversattning.se/ar-quechua-svart-att-lara-sig/) *(Uppdaterad: 2025-09-26 | 815 ord)*
-- [Hur du säger hej på quechua: En komplett guide till Andernas varma och respektfulla hälsningskultur](https://www.oversattning.se/hur-du-sager-hej-pa-quechua-en-komplett-guide-till-andernas-varma-och-respektfulla-halsningskultur/) *(Uppdaterad: 2025-09-26 | 1018 ord)*
-- [Ord och fraser på quechua som är bra att kunna](https://www.oversattning.se/ord-och-fraser-pa-quechua-som-ar-bra-att-kunna/) *(Uppdaterad: 2025-09-26 | 1849 ord)*
 
 ### Oromo (4 artiklar)
 
